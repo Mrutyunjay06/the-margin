@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper" data-font="serif" data-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <script>
+    try {
+      const s = JSON.parse(localStorage.getItem('the_margin_state_v1') || '{}');
+      if (s.theme) document.documentElement.dataset.theme = s.theme;
+      if (s.font) document.documentElement.dataset.font = s.font;
+      if (s.size) document.documentElement.dataset.size = s.size;
+    } catch (_) {}
+  </script>
+  <meta name="description" content="Calm, zero-ad UPSC current affairs reader exclusively from The Hindu and The Indian Express." />
+  <meta name="theme-color" content="#FAF9F5" id="themeColorMeta" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="The Margin" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <title>The Margin — The Hindu &amp; Indian Express for UPSC</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1 class="brand-title">The Margin</h1>
+        <span class="brand-sub">The Hindu · Indian Express</span>
+      </div>
+
+      <div class="progress-meta" id="progressMeta" aria-live="polite">
+        <span id="progressText">0/0 read</span>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="seg-group" id="sourceGroup" role="group" aria-label="Filter newspaper source">
+          <button type="button" class="seg-btn" data-source="all" aria-pressed="true">Both</button>
+          <button type="button" class="seg-btn" data-source="TH" aria-pressed="false" title="The Hindu only">TH</button>
+          <button type="button" class="seg-btn" data-source="IE" aria-pressed="false" title="Indian Express only">IE</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="appearanceBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearanceMenu" aria-label="Reading appearance settings" title="Appearance (Theme, Font, Size)">Aa</button>
+
+        <button type="button" class="icon-btn" id="exportBtn" aria-label="Export saved briefs as Markdown" title="Export Saved Notes (.md)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12"></path>
+            <path d="m7 10 5 5 5-5"></path>
+            <path d="M5 21h14"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </header>
+
+  <div id="appearanceMenu" class="appearance-menu" role="dialog" aria-label="Appearance settings" hidden>
+    <div class="pop-header">
+      <p class="pop-title" style="margin:0">Appearance</p>
+      <button type="button" class="pop-close" id="appearanceCloseBtn" aria-label="Close appearance menu">×</button>
+    </div>
+
+    <div class="pop-section">
+      <p class="pop-title">Theme</p>
+      <div class="pop-grid-3" role="group" aria-label="Color theme">
+        <button type="button" class="choice-btn" data-theme-choice="paper" aria-pressed="true">
+          <span class="swatch" style="background:#FAF9F5"></span>
+          <span>Paper</span>
+        </button>
+        <button type="button" class="choice-btn" data-theme-choice="crisp" aria-pressed="false">
+          <span class="swatch" style="background:#FFFFFF"></span>
+          <span>Crisp</span>
+        </button>
+        <button type="button" class="choice-btn" data-theme-choice="night" aria-pressed="false">
+          <span class="swatch" style="background:#1A1917"></span>
+          <span>Night</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="pop-section">
+      <p class="pop-title">Typography</p>
+      <div class="pop-grid-2" role="group" aria-label="Font style">
+        <button type="button" class="choice-btn" data-font-choice="serif" aria-pressed="true" style="font-family:var(--font-serif)">
+          <span style="font-size:1rem;font-weight:600">Aa</span>
+          <span>Editorial Serif</span>
+        </button>
+        <button type="button" class="choice-btn" data-font-choice="sans" aria-pressed="false" style="font-family:var(--font-sans)">
+          <span style="font-size:1rem;font-weight:600">Aa</span>
+          <span>Modern Sans</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="pop-section">
+      <div class="pop-title-row">
+        <p class="pop-title">Text Size</p>
+        <span class="pop-readout" id="sizeReadout">Medium · 16px</span>
+      </div>
+      <div class="pop-grid-4" role="group" aria-label="Reading text size">
+        <button type="button" class="choice-btn" data-size-choice="sm" aria-pressed="false">S</button>
+        <button type="button" class="choice-btn" data-size-choice="md" aria-pressed="true">M</button>
+        <button type="button" class="choice-btn" data-size-choice="lg" aria-pressed="false">L</button>
+        <button type="button" class="choice-btn" data-size-choice="xl" aria-pressed="false">XL</button>
+      </div>
+      <div class="size-preview" aria-hidden="true">Cooperative federalism requires constitutional balance.</div>
+    </div>
+
+    <div class="pop-section">
+      <p class="pop-title">Layout (iPad / Desktop)</p>
+      <div class="pop-grid-2" role="group" aria-label="Reading layout">
+        <button type="button" class="choice-btn" data-layout-choice="split" aria-pressed="true">Split View</button>
+        <button type="button" class="choice-btn" data-layout-choice="focus" aria-pressed="false">Focus Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="tabs-bar" aria-label="UPSC subject filters">
+    <div class="tabs-scroll" role="tablist" id="subjectTabs">
+      <button type="button" class="tab-btn" role="tab" data-cat="must-read" aria-selected="true">Must-Read</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="all" aria-selected="false">All</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="GS-1" aria-selected="false">GS-1</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="GS-2" aria-selected="false">GS-2</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="GS-3" aria-selected="false">GS-3</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="GS-4" aria-selected="false">GS-4</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="Prelims" aria-selected="false">Prelims</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="Editorial" aria-selected="false">Editorial</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="Explained" aria-selected="false">Explained</button>
+      <button type="button" class="tab-btn" role="tab" data-cat="saved" aria-selected="false">Saved <span class="tab-count" id="savedCount">(0)</span></button>
+    </div>
+  </nav>
+
+  <main class="workspace" id="workspace" data-layout="split" data-view="list">
+    <section class="list-pane" aria-label="Filtered news briefs">
+      <div class="list-toolbar">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Search topic, article, Act, committee…" aria-label="Search briefs" />
+        </div>
+        <div class="edition-strip">
+          <span id="editionLabel">Loading edition…</span>
+          <span id="resultCount">0 briefs</span>
+        </div>
+      </div>
+      <ul class="story-list" id="storyList" role="list"></ul>
+    </section>
+
+    <article class="reader-pane" id="readerPane" aria-label="Selected brief detail">
+      <div class="reader-inner" id="readerInner"></div>
+    </article>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js?v=2" defer></script>
+</body>
+</html>

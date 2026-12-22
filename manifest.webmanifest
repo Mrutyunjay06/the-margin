@@ -1,0 +1,19 @@
+{
+  "name": "The Margin — UPSC Current Affairs",
+  "short_name": "The Margin",
+  "description": "Calm, ad-free UPSC current affairs reader exclusively from The Hindu and The Indian Express.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF9F5",
+  "theme_color": "#FAF9F5",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

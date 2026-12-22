@@ -1,0 +1,279 @@
+{
+  "editionLabel": "Preview Edition · Sample UPSC Briefs",
+  "generatedAt": "2026-12-22T06:30:00+05:30",
+  "sources": ["The Hindu", "The Indian Express"],
+  "briefs": [
+    {
+      "id": "fed-art200",
+      "title": "Governor’s Assent Power Under Article 200 and Cooperative Federalism",
+      "hook": "Constitutional limits on withholding assent to State Bills; interplay with Article 142 and legislative sovereignty.",
+      "paper": "GS-2",
+      "tags": ["Editorial", "Prelims"],
+      "priority": "must-read",
+      "readMins": 3,
+      "syllabus": "GS-2 · Indian Constitution — Federalism & Powers of Governor",
+      "sources": [
+        { "code": "TH", "label": "The Hindu · Editorial", "url": "https://www.thehindu.com/opinion/editorial/" },
+        { "code": "IE", "label": "Indian Express · Explained", "url": "https://indianexpress.com/section/explained/" }
+      ],
+      "bullets": [
+        "Revisits the three constitutional courses available to a Governor under Article 200 when a Bill is presented: grant assent, withhold assent, or reserve for the President.",
+        "Clarifies that the first proviso obligates returning a non-Money Bill \"as soon as possible\" with a message—it does not grant a pocket veto.",
+        "Both editorials underscore the Sarkaria and Punchhi Commission warnings against partisan gubernatorial delays stalling elected State legislatures."
+      ],
+      "why": "Frequently asked in both Prelims (discretionary vs. aid-and-advice powers) and Mains (friction points in Centre–State relations). Merge both papers’ arguments on constitutional morality and judicial timelines when framing answers.",
+      "prelims": [
+        { "k": "Article 200", "v": "Assent to Bills passed by a State Legislature; Money Bills cannot be returned." },
+        { "k": "Article 201", "v": "Procedure when a Bill is reserved for consideration of the President." },
+        { "k": "Sarkaria (1988)", "v": "Recommended Governor should not be an active politician; consultation with CM." },
+        { "k": "Punchhi (2010)", "v": "Suggested a 6-month timeline to decide on State Bills presented under Art. 200." }
+      ],
+      "mainsQ": "Critically examine how judicial interpretation of Article 200 balances the constitutional discretion of the Governor with the mandate of an elected State legislature. (150 words / 10 marks)",
+      "keywords": ["Constitutional Morality", "Cooperative Federalism", "Pocket Veto", "Punchhi Commission", "Aid & Advice"]
+    },
+    {
+      "id": "rbi-mpc-inflation",
+      "title": "Flexible Inflation Targeting: Food Prices vs. Core Growth Trade-off",
+      "hook": "How supply-side food shocks test the RBI MPC’s 4% CPI mandate and monetary transmission in India.",
+      "paper": "GS-3",
+      "tags": ["Explained", "Editorial"],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-3 · Indian Economy — Monetary Policy & Inflation",
+      "sources": [
+        { "code": "IE", "label": "Indian Express · Economy", "url": "https://indianexpress.com/section/business/economy/" },
+        { "code": "TH", "label": "The Hindu · Business", "url": "https://www.thehindu.com/business/" }
+      ],
+      "bullets": [
+        "Highlights the policy dilemma between anchoring headline CPI inflation at 4% (±2%) and supporting GDP momentum amid uneven urban demand.",
+        "Explains why food accounts for nearly 46% of India’s CPI basket—making supply-side weather shocks quickly spill into inflation expectations.",
+        "Debates the case for retaining headline CPI versus switching to core inflation, noting households experience food prices directly."
+      ],
+      "why": "Core GS-3 theme and recurring Prelims favourite. Aspirants should clearly distinguish repo rate transmission mechanisms from fiscal/supply-side inflation control tools.",
+      "prelims": [
+        { "k": "MPC Composition", "v": "6 members: 3 from RBI (incl. Governor with casting vote) + 3 Govt nominees." },
+        { "k": "Target Band", "v": "4% headline CPI ± 2% tolerance band (2%–6%), revised every 5 years." },
+        { "k": "CPI vs. WPI", "v": "CPI includes services & retail prices; WPI excludes services, tracks bulk goods." },
+        { "k": "RBI Act, 1934", "v": "Amended in 2016 (Section 45ZB) to give statutory backing to the MPC." }
+      ],
+      "mainsQ": "Should India’s Monetary Policy Committee target core inflation instead of headline CPI? Justify your view with reference to household welfare and policy credibility. (250 words / 15 marks)",
+      "keywords": ["Inflation Targeting", "Supply-side Shock", "Policy Transmission", "CPI-Combined", "Anchor Expectations"]
+    },
+    {
+      "id": "western-ghats-esa",
+      "title": "Western Ghats Eco-Sensitive Areas: Conservation vs. Livelihoods",
+      "hook": "Balancing biodiversity protection across six states with community rights and climate-disaster mitigation.",
+      "paper": "GS-3",
+      "tags": ["Prelims", "Explained"],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-3 · Environment — Conservation, EIA & Disaster Management",
+      "sources": [
+        { "code": "TH", "label": "The Hindu · Sci-Tech & Env", "url": "https://www.thehindu.com/sci-tech/energy-and-environment/" }
+      ],
+      "bullets": [
+        "Reviews state-level objections around demarcating Eco-Sensitive Areas (ESAs) under the Environment (Protection) Act, 1986.",
+        "Contrasts the Gadgil Panel’s stricter ecological zoning (64% area) with the Kasturirangan Panel’s narrower cultural-landscape approach (37% area).",
+        "Links unregulated slope cutting and quarrying to rising landslide vulnerability during extreme monsoon spells."
+      ],
+      "why": "High-yield overlap across GS-1 (physiography/monsoon), GS-3 (biodiversity & landslides), and Prelims (protected area terms, committees, endemic species).",
+      "prelims": [
+        { "k": "Six States", "v": "Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu." },
+        { "k": "Statutory Basis", "v": "Eco-Sensitive Zones notified under Environment (Protection) Act, 1986." },
+        { "k": "UNESCO Status", "v": "World Heritage Site (2012); one of the world’s 8 hottest biodiversity hotspots." },
+        { "k": "Key Fauna", "v": "Lion-tailed macaque, Nilgiri tahr, Malabar civet, Great Indian hornbill." }
+      ],
+      "mainsQ": "Why has notifying Eco-Sensitive Areas in the Western Ghats remained contentious? Suggest a participatory governance model that reconciles ecology with livelihoods. (150 words / 10 marks)",
+      "keywords": ["Gadgil vs. Kasturirangan", "Biodiversity Hotspot", "EPA 1986", "Landslide Risk", "Gram Sabha Consent"]
+    },
+    {
+      "id": "ai-dpdp-rules",
+      "title": "Operationalising the DPDP Act: Consent Fatigue & Algorithmic Bias",
+      "hook": "Key compliance gaps in India’s Digital Personal Data Protection framework and child-safety verification rules.",
+      "paper": "GS-2",
+      "tags": ["Editorial", "Explained"],
+      "priority": "must-read",
+      "readMins": 3,
+      "syllabus": "GS-2 · Governance — Regulatory Bodies & Data Privacy",
+      "sources": [
+        { "code": "IE", "label": "Indian Express · Explained", "url": "https://indianexpress.com/section/explained/" },
+        { "code": "TH", "label": "The Hindu · Opinion", "url": "https://www.thehindu.com/opinion/" }
+      ],
+      "bullets": [
+        "Assesses how Consent Managers, notice languages (Eighth Schedule), and verifiable parental consent will function on the ground.",
+        "Flags wide exemptions granted to state agencies under Section 17 and debates the independence of the Data Protection Board of India.",
+        "Highlights the tension between domestic innovation in open-weight AI models and strict purpose-limitation data rules."
+      ],
+      "why": "Essential for GS-2 (Fundamental Right to Privacy under Puttaswamy judgment) and GS-3 (Cybersecurity & AI ecosystem).",
+      "prelims": [
+        { "k": "Puttaswamy (2017)", "v": "9-judge bench held Right to Privacy intrinsic to Article 21." },
+        { "k": "DPDP Act, 2023", "v": "Applies to digital personal data; imposes penalties up to ₹250 crore." },
+        { "k": "Eighth Schedule", "v": "Data Fiduciaries must provide notices in English or any of 22 languages." },
+        { "k": "DPBI", "v": "Adjudicatory body for data breaches; appeals lie with TDSAT." }
+      ],
+      "mainsQ": "Evaluate India’s Digital Personal Data Protection Act against the proportionality test laid down in the Puttaswamy judgment. (250 words / 15 marks)",
+      "keywords": ["Puttaswamy Test", "Consent Manager", "Data Fiduciary", "Informational Privacy", "TDSAT"]
+    },
+    {
+      "id": "ind-asean-maritime",
+      "title": "India–ASEAN Maritime Connectivity and the Act East Architecture",
+      "hook": "Strengthening Indo-Pacific supply chains, SAGAR vision, and blue-economy cooperation beyond trade deficits.",
+      "paper": "GS-2",
+      "tags": ["Editorial"],
+      "priority": "good",
+      "readMins": 2,
+      "syllabus": "GS-2 · International Relations — India & Extended Neighbourhood",
+      "sources": [
+        { "code": "TH", "label": "The Hindu · International", "url": "https://www.thehindu.com/news/international/" }
+      ],
+      "bullets": [
+        "Reviews the push to upgrade the ASEAN–India Trade in Goods Agreement (AITIGA) to address India’s persistent trade deficit.",
+        "Emphasizes maritime domain awareness, UNCLOS rules-based order, and humanitarian assistance & disaster relief (HADR) exercises.",
+        "Notes growing convergence on digital public infrastructure (UPI linkages) and resilient semiconductor supply chains."
+      ],
+      "why": "A staple IR topic for Mains GS-2. Linking Act East, Indo-Pacific Oceans Initiative (IPOI), and digital diplomacy elevates answers.",
+      "prelims": [
+        { "k": "ASEAN Founding", "v": "Bangkok Declaration (1967); 10 member states (Timor-Leste observer/accession track)." },
+        { "k": "AITIGA", "v": "Signed in 2009, effective 2010; currently under review." },
+        { "k": "IPOI Pillars", "v": "7 pillars launched at East Asia Summit (2019), incl. Maritime Security & Ecology." },
+        { "k": "Quad vs. ASEAN", "v": "India reiterates \"ASEAN Centrality\" within the broader Indo-Pacific vision." }
+      ],
+      "mainsQ": "To what extent has India’s Act East Policy transitioned from strategic rhetoric to substantive economic and maritime integration with ASEAN? (150 words / 10 marks)",
+      "keywords": ["ASEAN Centrality", "AITIGA Review", "IPOI", "UNCLOS", "SAGAR"]
+    },
+    {
+      "id": "care-economy-gs1",
+      "title": "India’s Unpaid Care Economy and Declining Rural Fertility Shifts",
+      "hook": "Time-Use Survey findings on women’s labour force participation and the demographic dividend window.",
+      "paper": "GS-1",
+      "tags": ["Explained"],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-1 · Indian Society — Role of Women & Population Dynamics",
+      "sources": [
+        { "code": "IE", "label": "Indian Express · India", "url": "https://indianexpress.com/section/india/" }
+      ],
+      "bullets": [
+        "Shows how disproportionate unpaid domestic and caregiving work constrains female transitions from informal rural work to formal employment.",
+        "Connects rising female education and falling Total Fertility Rate (TFR below replacement 2.1 in most states) with changing household structures.",
+        "Advocates investment in public crèches, geriatric care, and safe urban transit to convert demographic gains into inclusive growth."
+      ],
+      "why": "Direct ammunition for GS-1 Society, Essay paper, and GS-3 Inclusive Growth answers. Always cite the \"3Rs\" framework: Recognise, Reduce, Redistribute.",
+      "prelims": [
+        { "k": "Time-Use Survey", "v": "Conducted by National Statistics Office (NSO) under MoSPI." },
+        { "k": "Replacement TFR", "v": "2.1 children per woman; NFHS-5 recorded India’s TFR at 2.0." },
+        { "k": "PLFS", "v": "Periodic Labour Force Survey tracks LFPR, WPR, and Unemployment Rate." }
+      ],
+      "mainsQ": "Investing in the care economy is not merely a social welfare measure but a macroeconomic imperative for India. Discuss. (150 words / 10 marks)",
+      "keywords": ["3Rs Framework", "Care Economy", "Demographic Dividend", "FLFPR", "Time-Use Survey"]
+    },
+    {
+      "id": "green-hydrogen-carbon",
+      "title": "Carbon Credit Trading Scheme & Green Hydrogen Decarbonisation",
+      "hook": "How compliance markets aim to decarbonise steel, cement, and fertilisers while staying CBAM-ready.",
+      "paper": "GS-3",
+      "tags": ["Prelims", "Explained"],
+      "priority": "good",
+      "readMins": 2,
+      "syllabus": "GS-3 · Environment & Energy — Climate Change Mitigation",
+      "sources": [
+        { "code": "TH", "label": "The Hindu · Sci-Tech & Env", "url": "https://www.thehindu.com/sci-tech/energy-and-environment/" },
+        { "code": "IE", "label": "Indian Express · Explained", "url": "https://indianexpress.com/section/explained/" }
+      ],
+      "bullets": [
+        "Traces India’s shift from the PAT (Perform, Achieve and Trade) energy-efficiency scheme toward a broader domestic Carbon Credit Trading Scheme (CCTS).",
+        "Outlines hard-to-abate sectors—steel, cement, aluminium, petrochemicals—where green hydrogen offers a viable low-carbon pathway.",
+        "Examines export competitiveness pressures arising from the EU’s Carbon Border Adjustment Mechanism (CBAM)."
+      ],
+      "why": "High probability Prelims fact cluster (statutory agency, nodal ministry, EU CBAM, National Green Hydrogen Mission targets).",
+      "prelims": [
+        { "k": "Energy Conservation Act", "v": "2022 amendment empowered the Centre to notify the Carbon Credit Trading Scheme." },
+        { "k": "Implementing Body", "v": "Bureau of Energy Efficiency (BEE) under Ministry of Power." },
+        { "k": "NGHM Target", "v": "5 MMT per annum green hydrogen production capacity by 2030." },
+        { "k": "Green vs. Blue H2", "v": "Green uses renewable electrolysis; Blue uses natural gas + carbon capture." }
+      ],
+      "mainsQ": "How can India’s Carbon Credit Trading Scheme accelerate industrial decarbonisation while insulating exports from external carbon border taxes? (150 words / 10 marks)",
+      "keywords": ["CCTS", "CBAM", "Hard-to-Abate Sectors", "BEE", "Panchamrit Targets"]
+    },
+    {
+      "id": "ethics-whistleblower",
+      "title": "Administrative Silence, Whistleblowing & Probity in Public Life",
+      "hook": "Why institutional protection of dissent strengthens accountability and public trust in governance.",
+      "paper": "GS-4",
+      "tags": ["Editorial"],
+      "priority": "good",
+      "readMins": 2,
+      "syllabus": "GS-4 · Ethics — Probity in Governance & Public Service Values",
+      "sources": [
+        { "code": "TH", "label": "The Hindu · Opinion", "url": "https://www.thehindu.com/opinion/" }
+      ],
+      "bullets": [
+        "Explores the ethical dilemma faced by civil servants between hierarchical loyalty and duty toward constitutional integrity and public interest.",
+        "Notes that while the Whistle Blowers Protection Act was enacted in 2014, operational gaps weaken safe internal reporting.",
+        "Connects Nolan Committee’s Seven Principles of Public Life—especially Integrity, Objectivity, and Accountability—to institutional culture."
+      ],
+      "why": "Golden material for GS-4 theory answers and Case Studies. Using real legal hooks + philosophical anchors (Kant’s duty ethics, Gandhi’s Seven Sins) makes responses stand out.",
+      "prelims": [
+        { "k": "Nolan Principles", "v": "Selflessness, Integrity, Objectivity, Accountability, Openness, Honesty, Leadership." },
+        { "k": "WBPA, 2014", "v": "Provides mechanism to receive complaints relating to corruption/wilful misuse of power." },
+        { "k": "CVC Role", "v": "Designated agency under PIDPI Resolution (2004) to protect whistleblowers." }
+      ],
+      "mainsQ": "“Loyalty to a superior must never override fidelity to the Constitution.” Discuss this principle in the context of ethical dilemmas in civil services. (150 words / 10 marks)",
+      "keywords": ["Nolan Principles", "Probity", "PIDPI Resolution", "Moral Courage", "Constitutional Duty"]
+    },
+    {
+      "id": "monsoon-iod-gs1",
+      "title": "Ocean-Atmosphere Coupling: Indian Ocean Dipole & Monsoon Variability",
+      "hook": "Why a positive IOD can cushion El Niño deficits while triggering localized cloudbursts along the west coast.",
+      "paper": "GS-1",
+      "tags": ["Prelims", "Explained"],
+      "priority": "good",
+      "readMins": 2,
+      "syllabus": "GS-1 · Geography — Climatology & Indian Monsoon",
+      "sources": [
+        { "code": "IE", "label": "Indian Express · Explained", "url": "https://indianexpress.com/section/explained/" }
+      ],
+      "bullets": [
+        "Explains the sea-surface temperature gradient between the western Arabian Sea and eastern equatorial Indian Ocean near Sumatra.",
+        "Distinguishes a positive IOD (warmer west, supportive of Indian southwest monsoon) from a negative IOD (cooler west, drier tendency).",
+        "Notes rising frequency of short-duration, high-intensity rain events requiring hyper-local IMD Doppler radar forecasting."
+      ],
+      "why": "Classic Prelims conceptual trap: students often mix up western vs. eastern Indian Ocean warming in positive IOD.",
+      "prelims": [
+        { "k": "Positive IOD", "v": "Western Indian Ocean warmer than eastern → generally aids southwest monsoon." },
+        { "k": "El Niño", "v": "Abnormal warming of central/eastern equatorial Pacific → suppresses monsoon." },
+        { "k": "MJO", "v": "Madden–Julian Oscillation: eastward-moving tropical rain belt (30–60 day cycle)." }
+      ],
+      "mainsQ": "Explain the mechanism of the Indian Ocean Dipole (IOD) and evaluate how it interacts with ENSO to shape inter-annual variability in the Indian monsoon. (150 words / 10 marks)",
+      "keywords": ["Positive IOD", "ENSO", "Sea-Surface Temperature", "Doppler Radar", "Orographic Rainfall"]
+    },
+    {
+      "id": "prelims-rapid-box",
+      "title": "Prelims Radar: Ramsar Wetlands, Constitutional Writs & GI Tags",
+      "hook": "Quick high-yield factual recall compiled from the week’s science, ecology, and polity pages.",
+      "paper": "Prelims",
+      "tags": ["Prelims"],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "Prelims · Environment, Polity & Culture Quick Recall",
+      "sources": [
+        { "code": "TH", "label": "The Hindu · National", "url": "https://www.thehindu.com/news/national/" },
+        { "code": "IE", "label": "Indian Express · India", "url": "https://indianexpress.com/section/india/" }
+      ],
+      "bullets": [
+        "Ramsar Convention (1971): Montreux Record lists wetlands undergoing adverse ecological change—currently Loktak Lake (Manipur) and Keoladeo National Park (Rajasthan) from India.",
+        "Writs comparison: Mandamus cannot be issued against a private individual or the President/Governor; Quo Warranto checks legality of holding a public office.",
+        "GI Tags: Administered by the Geographical Indications Registry (Chennai) under the GI of Goods (Registration and Protection) Act, 1999; valid for 10 years, renewable."
+      ],
+      "why": "Designed as a 90-second spaced-repetition card to prevent silly elimination mistakes in Prelims Paper-I.",
+      "prelims": [
+        { "k": "Habeas Corpus", "v": "Available against both public authorities and private individuals." },
+        { "k": "Certiorari vs. Prohibition", "v": "Prohibition is preventive (during proceedings); Certiorari is both preventive and curative." },
+        { "k": "Montreux Record", "v": "Chilika Lake was removed from the record in 2002 after successful restoration." },
+        { "k": "GI Validity", "v": "10 years at a time; first Indian GI tag was Darjeeling Tea (2004–05)." }
+      ],
+      "mainsQ": "Prelims-focused brief — try writing down 2 examples of Ramsar sites in your home state and one constitutional writ distinction from memory.",
+      "keywords": ["Montreux Record", "Quo Warranto", "Mandamus", "GI Act 1999", "Wise Use"]
+    }
+  ]
+}
