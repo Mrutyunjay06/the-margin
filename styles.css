@@ -297,8 +297,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   white-space: nowrap;
 }
 .tab-btn:hover { color: var(--text); }
-.tab-btn[aria-selected="true"] { color: var(--accent-text); }
-.tab-btn[aria-selected="true"]::after {
+.tab-btn[aria-pressed="true"] { color: var(--accent-text); }
+.tab-btn[aria-pressed="true"]::after {
   content: "";
   position: absolute;
   inset: auto 8px 0 8px;
@@ -478,13 +478,13 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   min-height: calc(100dvh - var(--topbar-h) - var(--tabbar-h) - 3px);
 }
 
-@media (min-width: 860px) {
+@media (min-width: 744px) and (min-height: 600px) {
   body:has(.workspace[data-layout="split"]) {
     height: 100dvh;
     overflow: hidden;
   }
   .workspace[data-layout="split"] {
-    grid-template-columns: minmax(320px, 385px) minmax(0, 1fr);
+    grid-template-columns: minmax(290px, 36%) minmax(0, 1fr);
     flex: 1;
     min-height: 0;
     overflow: hidden;
@@ -507,7 +507,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .workspace[data-layout="focus"][data-view="reader"] .list-pane { display: none; }
 .workspace[data-layout="focus"][data-view="reader"] .reader-pane { display: block; }
 
-@media (max-width: 859px) {
+@media (max-width: 743px), (max-height: 599px) {
   .workspace .reader-pane { display: none; }
   .workspace[data-view="reader"] .list-pane { display: none; }
   .workspace[data-view="reader"] .reader-pane { display: block; }
@@ -617,6 +617,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .meta-spacer { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); font-size: 0.7rem; font-variant-numeric: tabular-nums; }
 
 .story-title {
+  display: block;
   font-family: var(--font-heading);
   font-size: var(--feed-title-size);
   font-weight: 600;
@@ -640,7 +641,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 
 .reader-pane { background: var(--bg); padding-bottom: max(48px, env(safe-area-inset-bottom, 0px)); }
 .reader-inner { max-width: 68ch; margin-inline: auto; padding: 20px max(20px, env(safe-area-inset-left, 0px)) 40px max(20px, env(safe-area-inset-right, 0px)); }
-@media (min-width: 860px) { .reader-inner { padding: 34px 40px 56px; } }
+@media (min-width: 744px) and (min-height: 600px) { .reader-inner { padding: 34px 40px 56px; } }
 
 .mobile-back { margin-bottom: 14px; padding: 6px 10px 6px 4px; min-width: auto; font-size: 0.85rem; font-weight: 500; color: var(--accent-text); }
 .reader-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 0.78rem; color: var(--text-muted); }
@@ -746,4 +747,22 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; }
+}
+
+.muted-note { font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); margin: 0 0 24px; }
+.list-pane { padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+/* Touch devices: 44pt targets, and 16px inputs so iOS does not zoom on focus */
+@media (pointer: coarse) {
+  .seg-btn { min-height: 40px; min-width: 40px; }
+  .icon-btn, .pop-close { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+  .weekly-pill, .archive-select, .search-input, .src-link, .action-pill, .nav-btn, .mobile-back, .choice-btn-wide { min-height: 44px; }
+  .search-input, .archive-select { font-size: 16px; }
+  .note-area { font-size: max(16px, calc(var(--read-size) * 0.92)); }
+}
+@media (max-width: 420px) {
+  .brand-title { font-size: 1.05rem; }
+  .topbar-actions { gap: 4px; }
+  .seg-btn { min-width: 34px; padding: 0 5px; }
+  .icon-btn { width: 40px; min-width: 40px; }
 }

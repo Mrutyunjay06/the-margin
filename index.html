@@ -2,15 +2,9 @@
 <html lang="en" data-theme="paper" data-font="serif" data-size="md">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <script>
-    try {
-      const s = JSON.parse(localStorage.getItem('the_margin_state_v1') || '{}');
-      if (s.theme) document.documentElement.dataset.theme = s.theme;
-      if (s.font) document.documentElement.dataset.font = s.font;
-      if (s.size) document.documentElement.dataset.size = s.size;
-    } catch (_) {}
-  </script>
+  <script src="theme.js?v=4"></script>
   <meta name="description" content="Calm, zero-ad UPSC current affairs reader exclusively from The Hindu and The Indian Express." />
   <meta name="theme-color" content="#FAF9F5" id="themeColorMeta" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -18,12 +12,12 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="The Margin" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="icon" type="image/svg+xml" href="icons/icon.svg?v=3" />
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=3" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg?v=4" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=4" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
   <title>The Margin — The Hindu &amp; Indian Express for UPSC</title>
 </head>
 <body>
@@ -144,17 +138,17 @@
   </div>
 
   <nav class="tabs-bar" aria-label="UPSC subject filters">
-    <div class="tabs-scroll" role="tablist" id="subjectTabs">
-      <button type="button" class="tab-btn" role="tab" data-cat="must-read" aria-selected="true">Must-Read</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="all" aria-selected="false">All</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="GS-1" aria-selected="false">GS-1</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="GS-2" aria-selected="false">GS-2</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="GS-3" aria-selected="false">GS-3</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="GS-4" aria-selected="false">GS-4</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="Prelims" aria-selected="false">Prelims</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="Editorial" aria-selected="false">Editorial</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="Explained" aria-selected="false">Explained</button>
-      <button type="button" class="tab-btn" role="tab" data-cat="saved" aria-selected="false">Saved <span class="tab-count" id="savedCount">(0)</span></button>
+    <div class="tabs-scroll" role="group" aria-label="Subjects" id="subjectTabs">
+      <button type="button" class="tab-btn" data-cat="must-read" aria-pressed="true">Must-Read</button>
+      <button type="button" class="tab-btn" data-cat="all" aria-pressed="false">All</button>
+      <button type="button" class="tab-btn" data-cat="GS-1" aria-pressed="false">GS-1</button>
+      <button type="button" class="tab-btn" data-cat="GS-2" aria-pressed="false">GS-2</button>
+      <button type="button" class="tab-btn" data-cat="GS-3" aria-pressed="false">GS-3</button>
+      <button type="button" class="tab-btn" data-cat="GS-4" aria-pressed="false">GS-4</button>
+      <button type="button" class="tab-btn" data-cat="Prelims" aria-pressed="false">Prelims</button>
+      <button type="button" class="tab-btn" data-cat="Editorial" aria-pressed="false">Editorial</button>
+      <button type="button" class="tab-btn" data-cat="Explained" aria-pressed="false">Explained</button>
+      <button type="button" class="tab-btn" data-cat="saved" aria-pressed="false">Saved <span class="tab-count" id="savedCount">(0)</span></button>
     </div>
   </nav>
 
@@ -190,6 +184,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=3" defer></script>
+  <script src="app.js?v=4" defer></script>
 </body>
 </html>

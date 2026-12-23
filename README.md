@@ -12,7 +12,8 @@ No App Store fee. No Mac required. Built for **iPhone**, **iPad**, **Android**, 
 - **Smart Deduplication** — stories covered by both papers merge into one card with `TH` + `IE` links.
 - **Toggleable Claude-inspired UI (`Aa`)** — **Paper / Crisp / Night** themes, **Editorial Serif (`Newsreader`) / Modern Sans (`Inter`)**, **S / M / L / XL** scaling, and **Split View / Focus Mode**.
 - **Student Revision Tools (zero login, stored privately on your device)** — Mark Read, Save/Bookmark, collapsible Mains practice question & keywords, 1-line personal revision note, and one-tap **Export `.md`**.
-- **Offline-first** — Service Worker caches the app shell and keeps the latest edition readable offline.
+- **Offline-first** — Service Worker caches the app shell and the latest edition. Saved briefs are stored on the device and outlive the daily edition.
+- **Grounded by design** — if a feed item has only a headline, no summary is invented. A feed outage keeps the last good edition.
 
 ---
 
@@ -49,6 +50,9 @@ python3 scripts/fetch_and_curate.py
 
 # Refresh with optional Gemini enrichment
 GEMINI_API_KEY="your-key" python3 scripts/fetch_and_curate.py
+
+# Run tests
+python3 -m unittest discover -s tests
 
 # Preview locally
 python3 -m http.server 8000

@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -31,9 +32,11 @@ OUT_PATH = DATA_DIR / "edition.json"
 ARCHIVE_DIR = DATA_DIR / "archive"
 ARCHIVE_INDEX_PATH = ARCHIVE_DIR / "index.json"
 
-MAX_AGE_HOURS = 60  # Include last ~2.5 days so early morning/weekend editions stay rich
-MAX_TOTAL_BRIEFS = 26
-TARGET_MUST_READ = 12
+MAX_AGE_HOURS = 36  # "Today's news": since yesterday morning
+MAX_TOTAL_BRIEFS = 18
+TARGET_MUST_READ = 8
+MIN_PUBLISHABLE_ITEMS = 8  # fewer than this means the feeds are broken; keep the last good edition
+CARD_VERSION = 2
 ARCHIVE_RETENTION_DAYS = 14
 RESOLVE_TIMEOUT_SEC = 5
 RESOLVE_WORKERS = 4
@@ -79,19 +82,20 @@ SPORTS_POLICY_ALLOW = re.compile(
 # Strict UPSC Hard-Drop Noise Filter
 NOISE_PATTERNS = re.compile(
     r"("
+    r"\blive\s+(?:updates?|blog)\b|\bupdates?\s+live\b|"
     # Sports match scores / entertainment / lifestyle
     r"\b(?:cricket|ipl|wpl|t20|odi|test match|ranji|bcci selection|fifa|football|premier league|la liga|"
-    r"tennis|wimbledon|us open|french open|badminton|hockey match|live score|playing xi|centurion|wicket|"
+    r"tennis|wimbledon|badminton|hockey match|live score|playing xi|centurion|wicket|"
     r"box office|bollywood|tollywood|kollywood|mollywood|hollywood|ott release|netflix|amazon prime|"
-    r"trailer|teaser|movie review|film review|actor|actress|celebrity|wedding|divorce|breakup|"
-    r"gta\s*6|video game|gaming|esports|horoscope|astrology|recipe|fashion|beauty|skincare|bigg boss)\b|"
+    r"movie trailer|teaser|movie review|film review|actress|celebrity|wedding|divorce|breakup|"
+    r"gta\s*6|esports|horoscope|astrology|recipe|fashion|beauty|skincare|bigg boss)\b|"
     # Daily market tickers / commodity prices
     r"\b(?:stock(?:s)? to watch|stocks to buy|sensex|nifty|share price|target price|dividend alert|"
     r"ipo allotment|ipo subscription|gmp today|closing bell|market wrap|dalal street|"
-    r"gold (?:price|rate)|silver (?:price|rate)|petrol (?:price|rate)|diesel (?:price|rate)|"
+    r"gold (?:price|rate)s? today|silver (?:price|rate)s? today|petrol (?:price|rate)|diesel (?:price|rate)|"
     r"rupee\s+(?:rises|falls|slips|gains|drops|edges|opens|closes|weakens|strengthens))\b|"
     # Routine crime / accidents
-    r"\b(?:murder(?:ed)?|stabbed|robbery|theft|burglary|chain snatch|road accident|crash kills|"
+    r"\b(?:stabbed|robbery|burglary|chain snatch|road accident|crash kills|"
     r"drowns|missing boy|missing girl|suicide|molest|gang[\s-]?rape accused|arrested with|ganja seized|"
     r"smuggling gold|brawl|hit[\s-]?and[\s-]?run|booked for cheating|cyber fraud loses)\b|"
     # Hyper-local civic squabbles
@@ -104,8 +108,8 @@ NOISE_PATTERNS = re.compile(
     r"\b(?:election rally|campaign trail|roadshow|war of words|blame game|seat[\s-]?sharing|"
     r"slams|takes a dig|hits out at|mocks|taunts|flays|lashes out|trade[sd]? barbs|"
     r"liquor\s+policy|liquor\s+lobby|defects to|joins bjp|joins congress|manifesto war)\b|"
-    r"\b(?:udf|ldf|bjp|congress|aap|tmc|dmk|sp|bsp|rjd|jdu|ncp|shiv sena)\s+"
-    r"(?:supports|slams|attacks|opposes|criticises|blames|accuses|mocks|targets)\b"
+    r"\b(?:udf|ldf|bjp|congress|aap|tmc|dmk|bsp|rjd|jdu|ncp|shiv sena)\s+"
+    r"(?:slams|attacks|opposes|criticises|blames|accuses|mocks|targets)\b"
     r")",
     re.IGNORECASE,
 )
@@ -139,8 +143,8 @@ TAXONOMY: dict[str, dict[str, Any]] = {
             "election commission": 5, "eci": 5, "cag": 5, "finance commission": 5, "niti aayog": 4,
             "federalism": 5, "delimitation": 4, "panchayat": 3, "municipality": 3, "governance": 3,
             "tribunal": 3, "judicial": 3, "cji": 4, "pil": 3, "citizenship": 4, "ordinance": 5,
-            "bilateral": 4, "diplomacy": 3, "treaty": 4, "summit": 4, "unsc": 4, "who": 3, "wto": 4,
-            "asean": 4, "brics": 4, "quad": 4, "g20": 4, "g7": 4, "indo-pacific": 4, "nato": 3,
+            "bilateral": 4, "diplomacy": 3, "treaty": 4, "summit": 4, "unsc": 4, "wto": 4,
+            "world health organization": 3, "asean": 4, "brics": 4, "quad": 4, "g20": 4, "g7": 4, "indo-pacific": 4, "nato": 3,
             "pakistan": 2, "china": 2, "bangladesh": 3, "nepal": 3, "sri lanka": 3, "myanmar": 3,
             "iran": 3, "israel": 3, "russia": 2, "ukraine": 2, "sanctions": 3, "defence ties": 3,
             "fta": 4, "health": 2, "education": 2, "welfare": 3, "reservation": 4, "minority": 3,
@@ -149,9 +153,9 @@ TAXONOMY: dict[str, dict[str, Any]] = {
             "law and order": 3, "nomination": 3, "nominations": 3, "foreigner": 3, "visa": 2,
         },
         "subtopics": [
-            (r"supreme court|high court|cji|judicial|tribunal|bail|verdict|contempt|constitutional bench", "GS-2 · Judiciary & Constitutional Law"),
-            (r"governor|lieutenant governor|federal|assembly|parliament|election|eci|delimitation|nomination|ordinance|concurrent list|seventh schedule", "GS-2 · Federalism, Legislature & Constitutional Bodies"),
-            (r"china|pakistan|bangladesh|nepal|sri lanka|myanmar|asean|brics|quad|bilateral|summit|unsc|wto|treaty|embassy|diploma|sanction|iran|israel|russia|ukraine|g20|g7|indo-pacific|nato", "GS-2 · International Relations & Multilateralism"),
+            (r"supreme court|high court|cji\b|judicial|tribunal|bail\b|verdict|contempt|constitutional bench", "GS-2 · Judiciary & Constitutional Law"),
+            (r"governor|lieutenant governor|federal|assembly|parliament|election|eci\b|delimitation|nomination|ordinance|concurrent list|seventh schedule", "GS-2 · Federalism, Legislature & Constitutional Bodies"),
+            (r"china|pakistan|bangladesh|nepal|sri lanka|myanmar|asean|brics|quad|bilateral|summit|unsc|wto\b|treaty|embassy|diploma|sanction|iran\b|israel|russia|ukraine|g20\b|g7\b|indo-pacific|nato", "GS-2 · International Relations & Multilateralism"),
             (r"health|education|welfare|nutrition|tribal|minority|reservation|child|disability|social justice|scheme", "GS-2 · Social Justice, Welfare & Governance"),
         ],
     },
@@ -177,10 +181,10 @@ TAXONOMY: dict[str, dict[str, Any]] = {
         },
         "subtopics": [
             (r"missile|defence|drdo|army|navy|air force|border|security|insurgency|naxal|terror|drone|military|intercept|patriot", "GS-3 · Internal Security & Defence"),
-            (r"rbi|mpc|repo rate|inflation|gdp|fiscal|tax|gst|trade|export|fdi|forex|bank|write-off|irdai|sebi|budget|economy|tariff|loan|credit|msme", "GS-3 · Indian Economy & Financial Regulation"),
+            (r"rbi\b|mpc\b|repo rate|inflation|gdp|fiscal|tax\b|gst\b|trade|export|fdi\b|forex|bank|write-off|irdai|sebi|budget|economy|tariff|loan|credit|msme", "GS-3 · Indian Economy & Financial Regulation"),
             (r"isro|satellite|quantum|artificial intelligence|\bai\b|cyber|biotech|genome|ccmb|space|science|vaccine|semiconductor|nuclear", "GS-3 · Science, Technology & Innovation"),
-            (r"agriculture|msp|farmer|crop|fertiliser|irrigation|food security", "GS-3 · Agriculture & Rural Economy"),
-            (r"climate|carbon|aravalli|forest|wildlife|wetland|ramsar|pollution|aqi|environment|biodiversity|ecology|conservation|mining|species|renewable|hydrogen|net zero|cop", "GS-3 · Environment, Ecology & Climate Change"),
+            (r"agriculture|msp\b|farmer|crop|fertiliser|irrigation|food security", "GS-3 · Agriculture & Rural Economy"),
+            (r"climate|carbon|aravalli|forest|wildlife|wetland|ramsar|pollution|aqi|environment|biodiversity|ecology|conservation|mining|species|renewable|hydrogen|net zero|cop\b", "GS-3 · Environment, Ecology & Climate Change"),
         ],
     },
     "GS-1": {
@@ -188,7 +192,7 @@ TAXONOMY: dict[str, dict[str, Any]] = {
         "why": "Links current affairs to static GS-1 foundations—heritage conservation, monsoon and geophysical phenomena, demographic shifts, urbanisation, or Indian society.",
         "mains": "Discuss the historical, geographical, or social dimensions underlying this development and how contemporary policy addresses them. (150 words / 10 marks)",
         "keywords": {
-            "heritage": 4, "archaeolog": 4, "asi": 4, "unesco": 4, "monument": 4, "museum": 3,
+            "heritage": 4, "archaeology": 4, "archaeological": 4, "flood": 3, "cyclone": 3, "asi": 4, "unesco": 4, "monument": 4, "museum": 3,
             "history": 3, "freedom": 3, "colonial": 4, "inscription": 4, "excavation": 4,
             "culture": 3, "classical language": 5, "handloom": 3, "monsoon": 5, "el nino": 5,
             "iod": 5, "earthquake": 4, "volcano": 4, "river": 3, "delta": 3, "mountain": 3,
@@ -197,8 +201,8 @@ TAXONOMY: dict[str, dict[str, Any]] = {
             "poverty": 3, "inequality": 3, "labour": 2, "tribe": 3, "women": 2,
         },
         "subtopics": [
-            (r"heritage|archaeolog|asi|unesco|monument|history|colonial|inscription|excavation|culture|classical|museum", "GS-1 · Art, Culture & Modern History"),
-            (r"monsoon|el nino|iod|earthquake|volcano|river|delta|mountain|glacier|cyclone|flood", "GS-1 · Geography & Geophysical Phenomena"),
+            (r"heritage|archaeolog|asi\b|unesco|monument|history|colonial|inscription|excavation|culture|classical|museum", "GS-1 · Art, Culture & Modern History"),
+            (r"monsoon|el nino|iod\b|earthquake|volcano|river|delta|mountain|glacier|cyclone|flood", "GS-1 · Geography & Geophysical Phenomena"),
             (r"census|fertility|population|ageing|migration|gender|caste|urban|secular|inequality|women|poverty", "GS-1 · Indian Society & Demographics"),
         ],
     },
@@ -238,7 +242,7 @@ ENTITY_PATTERNS = [
 ]
 
 BOILERPLATE_PATTERNS = [
-    re.compile(r"\b(?:read more|click here|also read|watch video|follow us on|subscribe now|stay updated)\b.*$", re.IGNORECASE),
+    re.compile(r"(?:\b(?:read more|click here|watch video|follow us on|subscribe now|stay updated)\b|\balso read\s*[:|]).*$", re.IGNORECASE),
     re.compile(r"\s*[-–|•]\s*(?:The Indian Express|The Hindu|Indian Express|Express News Service|PTI|ANI|Reuters)\s*$", re.IGNORECASE),
     re.compile(r"\s*\|\s*[^|]{0,30}News\s*$", re.IGNORECASE),
 ]
@@ -247,6 +251,13 @@ BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
+
+
+def keyword_pattern(kw: str) -> str:
+    """Whole-word match that also accepts plurals (flood/floods, emission/emissions)."""
+    if kw.endswith("y"):
+        return r"\b" + re.escape(kw[:-1]) + r"(?:y|ies)\b"
+    return r"\b" + re.escape(kw) + r"(?:s|es)?\b"
 
 
 def clean_text(raw: str) -> str:
@@ -429,7 +440,7 @@ def fetch_th_items(now: dt.datetime) -> list[dict[str, Any]]:
 def fetch_ie_items(now: dt.datetime) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     # 1. Try direct official RSS first
-    direct_ok = False
+    direct_ok = 0
     for section, url, boost in IE_DIRECT_FEEDS:
         try:
             root = ET.fromstring(fetch_xml(url, timeout=8))
@@ -457,15 +468,17 @@ def fetch_ie_items(now: dt.datetime) -> list[dict[str, Any]]:
                 })
                 found += 1
             if found > 0:
-                direct_ok = True
-        except Exception:
+                direct_ok += 1
+        except Exception as e:
+            print(f"[WARN] IE direct {section} failed: {e}", file=sys.stderr)
             break
 
-    if direct_ok:
+    if direct_ok == len(IE_DIRECT_FEEDS):
         print(f"[INFO] IE direct RSS succeeded ({len(items)} raw items)")
         return items
 
     # 2. Fallback: official Google News RSS strictly scoped to site:indianexpress.com
+    items = []
     print("[INFO] IE direct RSS returned 403/unavailable; using Google News RSS scoped strictly to indianexpress.com")
     for section, url, boost in IE_GNEWS_FEEDS:
         try:
@@ -526,6 +539,23 @@ def resolve_selected_ie_links(clusters: list[dict[str, Any]]) -> tuple[int, int]
     return resolved_ok, len(targets)
 
 
+def canonical_url(url: str) -> str:
+    """Drop query strings and Indian Express page suffixes (.../slug-123/2)."""
+    clean = (url or "").split("?")[0].split("#")[0].rstrip("/")
+    return re.sub(r"(-\d{6,})/\d+$", r"\1", clean) + ("/" if "indianexpress.com" in clean else "")
+
+
+def url_key(url: str) -> str:
+    """Identity of an article, stable across retitles and slug edits."""
+    u = canonical_url(url)
+    m = re.search(r"article(\d+)\.ece", u) or re.search(r"indianexpress\.com/.*-(\d{6,})/$", u)
+    return m.group(1) if m else u.rstrip("/").lower()
+
+
+def stable_id(urls: list[str]) -> str:
+    return hashlib.sha1(url_key(urls[0]).encode("utf-8")).hexdigest()[:12]
+
+
 def tokenize(text: str) -> set[str]:
     cleaned = re.sub(r"[^a-z0-9\s]", " ", text.lower())
     out = set()
@@ -557,7 +587,7 @@ def score_article(item: dict[str, Any]) -> dict[str, Any] | None:
     for paper, cfg in TAXONOMY.items():
         p_score = 0
         for kw, w in cfg["keywords"].items():
-            pat = r"\b" + re.escape(kw) + r"\b"
+            pat = keyword_pattern(kw)
             in_title = bool(re.search(pat, title_low))
             in_desc = bool(desc_low and re.search(pat, desc_low))
             if in_title:
@@ -589,13 +619,13 @@ def score_article(item: dict[str, Any]) -> dict[str, Any] | None:
     syllabus = TAXONOMY[best_paper]["syllabus"]
     matched_sub = False
     for pat, sub in TAXONOMY[best_paper]["subtopics"]:
-        if re.search(pat, title_low):
+        if re.search(r"\b(?:" + pat + r")", title_low):
             syllabus = sub
             matched_sub = True
             break
     if not matched_sub:
         for pat, sub in TAXONOMY[best_paper]["subtopics"]:
-            if re.search(pat, low):
+            if re.search(r"\b(?:" + pat + r")", low):
                 syllabus = sub
                 break
 
@@ -635,6 +665,31 @@ def similarity(a: set[str], b: set[str]) -> float:
     return max(jaccard, contain * 0.78)
 
 
+def is_same_story(art: dict[str, Any], cl: dict[str, Any]) -> bool:
+    if any(url_key(art["url"]) == url_key(a["url"]) for a in cl["articles"]):
+        return True
+    # Compare against each headline, not the growing union, to avoid chain merges
+    for a in cl["articles"] + cl["echoes"]:
+        score = similarity(art["tokens"], a["tokens"])
+        if score >= 0.42 or (score >= 0.34 and len(art["tokens"] & a["tokens"]) >= 4):
+            return True
+    return False
+
+
+def absorb(target: dict[str, Any], other: dict[str, Any]) -> None:
+    """Fold cluster `other` into `target`, keeping one link per newspaper."""
+    for art in other["articles"]:
+        if art["source_code"] not in target["source_codes"]:
+            target["articles"].append(art)
+            target["source_codes"].add(art["source_code"])
+            target["primary"]["score"] += 5  # Strong cross-paper signal
+            for t in art["tags"]:
+                if t not in target["primary"]["tags"]:
+                    target["primary"]["tags"].append(t)
+        else:
+            target["echoes"].append(art)
+
+
 def deduplicate_and_merge(scored: list[dict[str, Any]]) -> list[dict[str, Any]]:
     ordered = sorted(
         scored,
@@ -642,32 +697,13 @@ def deduplicate_and_merge(scored: list[dict[str, Any]]) -> list[dict[str, Any]]:
         reverse=True,
     )
     clusters: list[dict[str, Any]] = []
-
     for art in ordered:
-        matched_cluster = None
-        for cl in clusters:
-            if similarity(art["tokens"], cl["tokens"]) >= 0.44:
-                matched_cluster = cl
-                break
-        if matched_cluster is None:
-            clusters.append({
-                "primary": art,
-                "articles": [art],
-                "tokens": set(art["tokens"]),
-                "source_codes": {art["source_code"]},
-            })
+        single = {"primary": art, "articles": [art], "echoes": [], "source_codes": {art["source_code"]}}
+        match = next((cl for cl in clusters if is_same_story(art, cl)), None)
+        if match is None:
+            clusters.append(single)
         else:
-            if not any(a["url"] == art["url"] for a in matched_cluster["articles"]):
-                if art["source_code"] not in matched_cluster["source_codes"]:
-                    matched_cluster["articles"].append(art)
-                    matched_cluster["source_codes"].add(art["source_code"])
-                    matched_cluster["primary"]["score"] += 5  # Strong cross-paper signal
-                    if not matched_cluster["primary"]["desc"] and art["desc"]:
-                        matched_cluster["primary"]["desc"] = art["desc"]
-                    matched_cluster["tokens"] |= art["tokens"]
-                    for t in art["tags"]:
-                        if t not in matched_cluster["primary"]["tags"]:
-                            matched_cluster["primary"]["tags"].append(t)
+            absorb(match, single)
     return clusters
 
 
@@ -713,77 +749,42 @@ def split_sentences(text: str) -> list[str]:
     return out
 
 
-def build_brief(cluster: dict[str, Any], is_must_read: bool) -> dict[str, Any]:
+def build_brief(cluster: dict[str, Any]) -> dict[str, Any]:
     p = cluster["primary"]
     arts = cluster["articles"]
-    paper = p["paper"]
-    cfg = TAXONOMY[paper]
-
-    combined_text = " ".join(filter(None, [p["title"], p["desc"]]))
-    desc = p["desc"].strip()
-
-    # Strictly grounded 3 crisp bullets (never invent dates/figures)
-    bullets: list[str] = []
-    if desc:
-        bullets.extend(split_sentences(desc)[:2])
-    if not bullets:
-        bullets.append(p["title"])
-
-    bullets.append(f"Syllabus anchor: {p['syllabus']}.")
-
-    if len(arts) > 1:
-        bullets.append("Covered by both The Hindu and The Indian Express — compare institutional framing and arguments across both original links.")
-    else:
-        src_name = "The Hindu" if p["source_code"] == "TH" else "The Indian Express"
-        bullets.append(f"Read the original {src_name} ({p['section']}) piece for full official data, statements, and context.")
-
-    bullets = bullets[:3]
-
-    prelims_items = extract_prelims(combined_text)
-    if prelims_items:
-        prelims_hook = f"{prelims_items[0]['k']} — {prelims_items[0]['v']}"
-    else:
-        prelims_hook = f"Map this headline to static {paper} concepts ({p['syllabus'].split('·')[-1].strip()}) and verify the nodal ministry or treaty."
-
-    if desc:
-        hook = desc
-    else:
-        src_name = "The Hindu" if p["source_code"] == "TH" else "The Indian Express"
-        hook = f"{p['syllabus']} — {src_name} {p['section']} brief. Open original for full report."
-    if len(hook) > 155:
-        hook = hook[:152].rsplit(" ", 1)[0] + "…"
-
-    uid_src = f"{p['source_code']}:{p['title']}"
-    bid = hashlib.sha1(uid_src.encode("utf-8")).hexdigest()[:12]
-
-    sources = [
-        {
-            "code": a["source_code"],
-            "label": a["source_label"],
-            "url": a["url"],
-        }
-        for a in arts
-    ]
+    # Use the richest real snippet available, from either paper
+    snippet = max((a["desc"].strip() for a in arts + cluster.get("echoes", [])), key=len, default="")
+    bullets = split_sentences(snippet)[:3]
+    prelims_items = extract_prelims(" ".join(filter(None, [p["title"], snippet])))[:3]
+    hook = bullets[0] if bullets else ""
+    if len(hook) > 180:
+        hook = hook[:177].rsplit(" ", 1)[0] + "…"
 
     return {
-        "id": bid,
+        "id": stable_id([a["url"] for a in arts]),
+        "v": CARD_VERSION,
         "title": p["title"],
         "hook": hook,
-        "paper": paper,
+        "headlineOnly": not snippet,
+        "paper": p["paper"],
         "tags": p["tags"],
-        "priority": "must-read" if is_must_read else "good",
-        "readMins": 3 if len(sources) > 1 or "Editorial" in p["tags"] or "Explained" in p["tags"] else 2,
+        "priority": "good",
+        "readMins": 2 if snippet else 1,
         "syllabus": p["syllabus"],
         "publishedLabel": format_ist_label(p["pub"]),
         "publishedIso": p["pub"].isoformat() if p["pub"] else "",
         "score": p["score"],
-        "sources": sources,
+        "sources": [
+            {"code": a["source_code"], "label": a["source_label"], "url": canonical_url(a["url"])}
+            for a in arts
+        ],
         "bullets": bullets,
-        "why": cfg["why"],
-        "prelimsHook": prelims_hook,
+        "why": "",
+        "prelimsHook": prelims_items[0]["k"] if prelims_items else "",
         "prelims": prelims_items,
-        "mainsQ": cfg["mains"],
+        "mainsQ": "",
         "keywords": p["keywords"][:4],
+        "_snippet": snippet,  # private: sent to Gemini, stripped before publishing
     }
 
 
@@ -792,6 +793,21 @@ GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() o
 GEMINI_ENDPOINT = os.environ.get("GEMINI_ENDPOINT", "https://generativelanguage.googleapis.com/v1/interactions").strip()
 ALLOWED_PAPERS = {"GS-1", "GS-2", "GS-3", "GS-4"}
 ALLOWED_TAGS = {"Editorial", "Explained", "Prelims"}
+
+# Fixed syllabus lines. The model picks one; it cannot invent or mis-file them.
+SYLLABUS_TOPICS = {
+    "History & Culture": "GS-1", "Indian Society": "GS-1", "Geography & Disasters": "GS-1",
+    "Polity & Constitution": "GS-2", "Parliament & Legislatures": "GS-2", "Judiciary": "GS-2",
+    "Federalism": "GS-2", "Governance": "GS-2", "Social Justice & Welfare": "GS-2",
+    "India & Neighbourhood": "GS-2", "International Relations": "GS-2",
+    "Economy & Budget": "GS-3", "Agriculture": "GS-3", "Environment & Ecology": "GS-3",
+    "Science & Technology": "GS-3", "Internal Security & Defence": "GS-3",
+    "Ethics & Integrity": "GS-4",
+}
+
+
+def numbers_in(text: str) -> set[str]:
+    return set(re.findall(r"\d+(?:\.\d+)?", text.replace(",", "")))
 
 
 def extract_interaction_text(payload: dict[str, Any]) -> str:
@@ -811,162 +827,189 @@ def extract_interaction_text(payload: dict[str, Any]) -> str:
     return ""
 
 
+def call_gemini(body: dict[str, Any], api_key: str, attempts: int = 3) -> dict[str, Any]:
+    """POST with backoff on rate limits, server errors and timeouts."""
+    for attempt in range(1, attempts + 1):
+        req = urllib.request.Request(
+            GEMINI_ENDPOINT,
+            data=json.dumps(body).encode("utf-8"),
+            method="POST",
+            headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == attempts:
+                detail = e.read().decode("utf-8", errors="ignore")[:240].replace("\n", " ")
+                raise RuntimeError(f"HTTP {e.code}: {detail or e.reason}") from e
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == attempts:
+                raise
+        time.sleep(20 * attempt)
+    raise RuntimeError("unreachable")
+
+
+def apply_ai(brief: dict[str, Any], ai: dict[str, Any]) -> dict[str, Any]:
+    """Merge one model result into a rule brief, enforcing grounding in code."""
+    def text(key: str) -> str:
+        return str(ai.get(key) or "").strip()
+
+    out = dict(brief)
+    topic = text("topic")
+    if topic in SYLLABUS_TOPICS:
+        out["paper"] = SYLLABUS_TOPICS[topic]
+        out["syllabus"] = f"{out['paper']} \u00b7 {topic}"
+    if isinstance(ai.get("tags"), list):
+        # Editorial/Explained come from the newspaper section; the model only decides Prelims
+        kept = [t for t in brief["tags"] if t != "Prelims"]
+        out["tags"] = kept + (["Prelims"] if "Prelims" in ai["tags"] else [])
+
+    source_text = f"{brief['title']} {brief.get('_snippet', '')}"
+    allowed = numbers_in(source_text)
+    if not brief["headlineOnly"]:
+        bullets = [str(x).strip() for x in (ai.get("bullets") or []) if str(x).strip()]
+        bullets = [b for b in bullets if numbers_in(b) <= allowed][:3]
+        if bullets:
+            out["bullets"] = bullets
+        hook = text("hook")
+        if hook and numbers_in(hook) <= allowed and len(hook) <= 180:
+            out["hook"] = hook
+
+    prelims = [
+        {"k": str(x.get("k", "")).strip(), "v": str(x.get("v", "")).strip()}
+        for x in (ai.get("prelims") or [])
+        if isinstance(x, dict) and str(x.get("k", "")).strip() and str(x.get("v", "")).strip()
+    ][:3]
+    out["prelims"] = prelims or brief["prelims"]
+    out["prelimsHook"] = text("prelimsHook") or brief["prelimsHook"]
+    out["why"] = text("why")
+    out["mainsQ"] = text("mainsQ")
+    out["keywords"] = [str(k).strip() for k in (ai.get("keywords") or []) if str(k).strip()][:4] or brief["keywords"]
+    out["aiEnriched"] = True
+    return out
+
+
 def enrich_with_gemini(briefs: list[dict[str, Any]], api_key: str) -> tuple[list[dict[str, Any]], int]:
     """
     Enrich rule-curated RSS briefs using the Gemini v1 Interactions API.
     Uses headline + public RSS snippet only (never scrapes paywalled bodies).
-    Raises descriptive errors on HTTP/API failure so callers never fail silently.
+    Also scores exam relevance and flags same-story duplicates.
     """
     compact_input = [
         {
             "id": b["id"],
             "title": b["title"],
-            "summary": b["hook"],
+            "snippet": b.get("_snippet", ""),
             "sources": [s["label"] for s in b["sources"]],
-            "currentPaper": b["paper"],
-            "currentTags": b["tags"],
         }
         for b in briefs
     ]
-
-    schema = {
+    string = {"type": "string"}
+    item_schema = {
         "type": "object",
         "properties": {
-            "items": {
+            "id": string,
+            "topic": {"type": "string", "enum": list(SYLLABUS_TOPICS)},
+            "relevance": {"type": "integer"},
+            "duplicateOf": string,
+            "tags": {"type": "array", "items": {"type": "string", "enum": ["Prelims"]}},
+            "hook": string,
+            "bullets": {"type": "array", "items": string},
+            "why": string,
+            "prelimsHook": string,
+            "prelims": {
                 "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "id": {"type": "string"},
-                        "paper": {"type": "string", "enum": ["GS-1", "GS-2", "GS-3", "GS-4"]},
-                        "syllabus": {"type": "string"},
-                        "tags": {
-                            "type": "array",
-                            "items": {"type": "string", "enum": ["Editorial", "Explained", "Prelims"]},
-                        },
-                        "hook": {"type": "string"},
-                        "bullets": {"type": "array", "items": {"type": "string"}},
-                        "why": {"type": "string"},
-                        "prelimsHook": {"type": "string"},
-                        "prelims": {
-                            "type": "array",
-                            "items": {
-                                "type": "object",
-                                "properties": {
-                                    "k": {"type": "string"},
-                                    "v": {"type": "string"},
-                                },
-                                "required": ["k", "v"],
-                            },
-                        },
-                        "mainsQ": {"type": "string"},
-                        "keywords": {"type": "array", "items": {"type": "string"}},
-                    },
-                    "required": ["id", "paper", "syllabus", "bullets", "why", "prelimsHook", "mainsQ", "keywords"],
-                },
-            }
+                "items": {"type": "object", "properties": {"k": string, "v": string}, "required": ["k", "v"]},
+            },
+            "mainsQ": string,
+            "keywords": {"type": "array", "items": string},
         },
+        "required": ["id", "topic", "relevance", "why", "prelimsHook", "mainsQ", "keywords"],
+    }
+    schema = {
+        "type": "object",
+        "properties": {"items": {"type": "array", "items": item_schema}},
         "required": ["items"],
     }
-
     system_instruction = (
-        "You are a strict, accurate UPSC CSE current affairs editor curating ONLY "
-        "The Hindu and The Indian Express RSS metadata (headline + RSS snippet). "
-        "GROUNDING RULE: Never invent news figures, dates, quotes, verdicts, or events not in the input. "
-        "You may link to established static UPSC syllabus knowledge (constitutional Articles, Acts, "
-        "statutory/constitutional bodies, committees, species, treaties, geographic locations). "
-        "TAGGING RUBRIC: Assign primary paper strictly as GS-1 (History, Culture, Society, Geography), "
-        "GS-2 (Polity, Governance, Social Justice, IR), GS-3 (Economy, Agriculture, Environment, Sci-Tech, Security), "
-        "or GS-4 (Ethics/Governance dilemmas). Secondary tags only from: Prelims, Editorial, Explained. "
-        "EXAM-READY OUTPUT per item: "
-        "(1) exactly 3 crisp bullet takeaways grounded in the headline/snippet, "
-        "(2) 1 exact syllabus micro-topic line (e.g. 'GS-2 · Federalism & Governor'), "
-        "(3) 1 crisp 'prelimsHook' naming the key body, species, location, report, or constitutional provision to revise (plus 1-3 'prelims' k/v pointers), "
-        "(4) 1-2 line 'why' explaining exam relevance, "
-        "(5) 1 'mainsQ' practice question using UPSC directives (Discuss / Critically examine / Evaluate), "
-        "(6) 3-4 concise answer-writing 'keywords'. "
-        "Return valid JSON strictly matching the schema."
+        "You are a strict UPSC CSE current affairs editor. Input is only a headline and, sometimes, "
+        "an RSS snippet from The Hindu or The Indian Express. "
+        "GROUNDING: every statement about the news must come from that text. Never add figures, dates, "
+        "names, mechanisms, outcomes or motives. If snippet is empty, return no bullets and no hook. "
+        "bullets: 1 to 3 short factual points, only as many as the snippet supports; no filler. "
+        "hook: one plain sentence saying what happened. "
+        "prelims and prelimsHook: well-established static syllabus facts only (Articles, Acts, bodies, "
+        "places, treaties); omit anything you are unsure of or that may have changed. "
+        "why: one specific line on the exam angle. mainsQ: one question with a UPSC directive. "
+        "relevance: 5 = likely to matter in the exam, 1 = political chatter, routine or trivia. "
+        "duplicateOf: id of an earlier item reporting the same event, otherwise empty."
     )
-
     body = {
         "model": GEMINI_MODEL,
         "store": False,
         "system_instruction": system_instruction,
         "input": json.dumps(compact_input, ensure_ascii=False),
-        "response_format": {
-            "type": "text",
-            "mime_type": "application/json",
-            "schema": schema,
-        },
+        "response_format": {"type": "text", "mime_type": "application/json", "schema": schema},
     }
-
-    req = urllib.request.Request(
-        GEMINI_ENDPOINT,
-        data=json.dumps(body).encode("utf-8"),
-        method="POST",
-        headers={
-            "x-goog-api-key": api_key,
-            "Content-Type": "application/json",
-        },
-    )
-
-    try:
-        with urllib.request.urlopen(req, timeout=75) as resp:
-            raw_resp = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        detail = ""
-        try:
-            detail = e.read().decode("utf-8", errors="ignore")[:240].replace("\n", " ")
-        except Exception:
-            pass
-        raise RuntimeError(f"HTTP {e.code}: {detail or e.reason}") from e
-
-    text = extract_interaction_text(raw_resp)
+    text = extract_interaction_text(call_gemini(body, api_key))
     if not text:
         raise ValueError("Empty model_output text from Gemini API")
-
-    parsed = json.loads(text)
     by_id = {
         item["id"]: item
-        for item in (parsed.get("items") or [])
+        for item in (json.loads(text).get("items") or [])
         if isinstance(item, dict) and item.get("id")
     }
 
     updated: list[dict[str, Any]] = []
-    enriched_count = 0
+    kept: dict[str, dict[str, Any]] = {}
+    count = 0
     for b in briefs:
         ai = by_id.get(b["id"])
         if not ai:
             updated.append(b)
+            kept[b["id"]] = b
             continue
-        paper = ai.get("paper") if ai.get("paper") in ALLOWED_PAPERS else b["paper"]
-        tags = list(dict.fromkeys([t for t in (ai.get("tags") or b["tags"]) if t in ALLOWED_TAGS]))
-        bullets = [str(x).strip() for x in (ai.get("bullets") or []) if str(x).strip()][:3]
-        prelims = [
-            {"k": str(p.get("k", "")).strip(), "v": str(p.get("v", "")).strip()}
-            for p in (ai.get("prelims") or [])
-            if isinstance(p, dict) and str(p.get("k", "")).strip() and str(p.get("v", "")).strip()
-        ][:4]
-        prelims_hook = str(ai.get("prelimsHook") or b.get("prelimsHook") or "").strip()
-        keywords = [str(k).strip() for k in (ai.get("keywords") or []) if str(k).strip()][:4]
+        count += 1
+        first = kept.get(str(ai.get("duplicateOf") or ""))
+        if first is not None:
+            have = {s["code"] for s in first["sources"]}
+            first["sources"] += [s for s in b["sources"] if s["code"] not in have]
+            continue
+        card = apply_ai(b, ai)
+        relevance = ai.get("relevance")
+        if isinstance(relevance, int):
+            if relevance <= 1:
+                continue
+            card["score"] = b["score"] + 4 * min(relevance, 5)
+        updated.append(card)
+        kept[b["id"]] = card
 
-        updated.append({
-            **b,
-            "paper": paper,
-            "syllabus": str(ai.get("syllabus") or b["syllabus"]).strip()[:96],
-            "tags": tags,
-            "hook": str(ai.get("hook") or b["hook"]).strip()[:160],
-            "bullets": bullets if bullets else b["bullets"],
-            "why": str(ai.get("why") or b["why"]).strip(),
-            "prelimsHook": prelims_hook,
-            "prelims": prelims if prelims else b["prelims"],
-            "mainsQ": str(ai.get("mainsQ") or b["mainsQ"]).strip(),
-            "keywords": keywords if keywords else b["keywords"],
-            "aiEnriched": True,
-        })
-        enriched_count += 1
+    return updated, count
 
-    return updated, enriched_count
+
+def load_json(path: Path) -> dict[str, Any]:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def carry_forward(briefs: list[dict[str, Any]], previous: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Keep the same id (and earlier AI notes) for a story already published."""
+    by_key = {url_key(s["url"]): old for old in previous for s in old.get("sources", [])}
+    out = []
+    for b in briefs:
+        old = next((by_key[k] for k in (url_key(s["url"]) for s in b["sources"]) if k in by_key), None)
+        if old:
+            b = {**b, "id": old["id"]}
+            if old.get("aiEnriched") and old.get("v") == CARD_VERSION and not b.get("aiEnriched"):
+                for f in ("hook", "bullets", "why", "prelimsHook", "prelims", "mainsQ",
+                          "keywords", "paper", "syllabus", "aiEnriched"):
+                    b[f] = old[f]
+        out.append(b)
+    return out
 
 
 def atomic_write_json(path: Path, payload: dict[str, Any]) -> None:
@@ -982,7 +1025,18 @@ def update_archive(now: dt.datetime, edition: dict[str, Any]) -> tuple[Path, int
     today_date = now.date()
     today_str = today_date.isoformat()
     snapshot_path = ARCHIVE_DIR / f"{today_str}.json"
-    atomic_write_json(snapshot_path, edition)
+    earlier = load_json(snapshot_path).get("briefs") or []
+    ids = {b["id"] for b in edition["briefs"]}
+    keys = {url_key(s["url"]) for b in edition["briefs"] for s in b["sources"]}
+    extra = [
+        b for b in earlier
+        if b.get("v") == CARD_VERSION and b["id"] not in ids
+        and not any(url_key(s["url"]) in keys for s in b.get("sources", []))
+    ]
+    merged = edition["briefs"] + extra
+    stats = {**edition["stats"], "total": len(merged),
+             "mustRead": sum(1 for b in merged if b.get("priority") == "must-read")}
+    atomic_write_json(snapshot_path, {**edition, "briefs": merged, "stats": stats})
 
     cutoff = today_date - dt.timedelta(days=ARCHIVE_RETENTION_DAYS - 1)
     pruned = 0
@@ -1056,6 +1110,10 @@ def main() -> int:
     ie_items = fetch_ie_items(now)
     print(f"[INFO] Raw items -> TH: {len(th_items)}, IE: {len(ie_items)}")
 
+    if len(th_items) + len(ie_items) < MIN_PUBLISHABLE_ITEMS:
+        print("::error::Feeds returned too little; keeping the previous edition", file=sys.stderr)
+        return 1
+
     scored: list[dict[str, Any]] = []
     for item in th_items + ie_items:
         s = score_article(item)
@@ -1063,72 +1121,62 @@ def main() -> int:
             scored.append(s)
 
     print(f"[INFO] UPSC-relevant items after noise filter -> {len(scored)}")
+    if not scored:
+        print("::error::Nothing relevant found; keeping the previous edition", file=sys.stderr)
+        return 1
 
-    clusters = deduplicate_and_merge(scored)
-    clusters.sort(
-        key=lambda c: (
-            len(c["source_codes"]) > 1,
-            c["primary"]["score"],
-            c["primary"]["pub"].timestamp() if c["primary"]["pub"] else 0,
-        ),
-        reverse=True,
-    )
+    def rank(c: dict[str, Any]) -> tuple[int, float]:
+        pub = c["primary"]["pub"]
+        return (c["primary"]["score"], pub.timestamp() if pub else 0)
 
-    # Balanced selection: merged TH+IE first, then interleave TH and IE evenly
-    merged_cls = [c for c in clusters if len(c["source_codes"]) > 1]
-    th_only = [c for c in clusters if c["source_codes"] == {"TH"}]
-    ie_only = [c for c in clusters if c["source_codes"] == {"IE"}]
-
+    clusters = sorted(deduplicate_and_merge(scored), key=rank, reverse=True)
+    # Neither paper may take more than 60% of the list while the other has stories
+    per_paper_cap = int(MAX_TOTAL_BRIEFS * 0.6)
+    used = {"TH": 0, "IE": 0}
     selected: list[dict[str, Any]] = []
-    for cl in merged_cls[:MAX_TOTAL_BRIEFS]:
-        selected.append(cl)
+    for cl in clusters:
+        code = cl["primary"]["source_code"]
+        if len(selected) < MAX_TOTAL_BRIEFS and used[code] < per_paper_cap:
+            selected.append(cl)
+            used[code] += 1
+    selected += [c for c in clusters if c not in selected][: MAX_TOTAL_BRIEFS - len(selected)]
+    selected.sort(key=rank, reverse=True)
 
-    ti = 0
-    ii = 0
-    while len(selected) < MAX_TOTAL_BRIEFS and (ti < len(th_only) or ii < len(ie_only)):
-        if ti < len(th_only):
-            selected.append(th_only[ti])
-            ti += 1
-        if len(selected) >= MAX_TOTAL_BRIEFS:
-            break
-        if ii < len(ie_only):
-            selected.append(ie_only[ii])
-            ii += 1
-
-    # Resolve Google News redirect URLs for final selected IE items only
+    # Resolve Google News redirect URLs for final selected IE items only (before ids are made)
     ie_resolved, ie_attempted = resolve_selected_ie_links(selected)
     if ie_attempted:
         print(f"[INFO] IE direct URL resolution -> {ie_resolved}/{ie_attempted} resolved")
 
-    th_count = sum(1 for c in selected if "TH" in c["source_codes"])
-    ie_count = sum(1 for c in selected if "IE" in c["source_codes"])
-
-    # Assign Must-Read to top scoring items capped at TARGET_MUST_READ (12/day)
-    briefs = [
-        build_brief(cl, is_must_read=(idx < TARGET_MUST_READ))
-        for idx, cl in enumerate(selected)
-    ]
+    previous = load_json(OUT_PATH).get("briefs") or []
+    previous += load_json(ARCHIVE_DIR / f"{now.date().isoformat()}.json").get("briefs") or []
+    briefs = carry_forward([build_brief(cl) for cl in selected], previous)
 
     ai_enriched = 0
-    last_error = "none"
+    last_error = "GEMINI_API_KEY not set"
     if api_key:
-        print(f"[INFO] Enriching {len(briefs)} briefs via Gemini ({GEMINI_MODEL} @ {GEMINI_ENDPOINT})...")
+        print(f"[INFO] Enriching {len(briefs)} briefs via Gemini ({GEMINI_MODEL})...")
         try:
             briefs, ai_enriched = enrich_with_gemini(briefs, api_key)
-            if ai_enriched == 0:
-                last_error = "Gemini returned 0 matching brief IDs"
+            last_error = "none" if ai_enriched else "Gemini returned 0 matching brief IDs"
         except Exception as e:
             last_error = f"{type(e).__name__}: {e}"
-            print(f"[WARN] AI enrichment failed ({last_error}); keeping rule-based briefs", file=sys.stderr)
+        if not ai_enriched:
+            print(f"::warning::AI enrichment failed ({last_error})", file=sys.stderr)
     elif use_ai_flag:
         last_error = "--ai passed without GEMINI_API_KEY"
-        print(f"[WARN] {last_error}; keeping rule-based briefs", file=sys.stderr)
-    else:
-        last_error = "GEMINI_API_KEY not set"
 
-    rule_fallback = len(briefs) - ai_enriched
-    enrichment_mode = "ai" if ai_enriched > 0 else "rules"
-    print(f"[SUMMARY] AI enriched: {ai_enriched}/{len(briefs)} | Rule fallback: {rule_fallback} | Last error: {last_error}")
+    briefs.sort(key=lambda b: b["score"], reverse=True)
+    for idx, b in enumerate(briefs):
+        b["priority"] = "must-read" if idx < TARGET_MUST_READ else "good"
+        b.pop("_snippet", None)
+
+    ai_cards = sum(1 for b in briefs if b.get("aiEnriched"))
+    rule_fallback = len(briefs) - ai_cards
+    enrichment_mode = "ai" if ai_cards else "rules"
+    print(f"[SUMMARY] AI enriched now: {ai_enriched} | AI cards: {ai_cards}/{len(briefs)} | Last error: {last_error}")
+    th_count = sum(1 for b in briefs if any(x["code"] == "TH" for x in b["sources"]))
+    ie_count = sum(1 for b in briefs if any(x["code"] == "IE" for x in b["sources"]))
+    missing = [name for name, items in (("The Hindu", th_items), ("The Indian Express", ie_items)) if not items]
 
     merged_count = sum(1 for b in briefs if len(b["sources"]) > 1)
     by_paper: dict[str, int] = {}
@@ -1157,10 +1205,11 @@ def main() -> int:
             "withIndianExpress": ie_count,
             "ieDirectResolved": ie_resolved,
             "ieGnewsAttempted": ie_attempted,
-            "aiEnriched": ai_enriched,
+            "aiEnriched": ai_cards,
             "ruleFallback": rule_fallback,
             "byPaper": by_paper,
         },
+        "sourceWarning": f"{missing[0]} feeds were unavailable for this update." if missing else "",
         "note": (
             f"Curated exclusively from official The Hindu & The Indian Express feeds using {mode_label}. "
             "No paywalled text is scraped — tap source badges to read full articles."
