@@ -122,6 +122,18 @@ class Tests(unittest.TestCase):
             out, count = fc.enrich_with_gemini(briefs, "key")
         self.assertEqual((count, len(out), sizes), (12, 12, [12, 5, 5]))
 
+    def test_repealed_law_and_reworded_duplicates(self):
+        card = {"prelims": [{"k": "Statute", "v": "Foreigners Act, 1946"}, {"k": "Article", "v": "Article 14"}],
+                "prelimsHook": "Set up under the Foreigners (Tribunals) Order, 1964."}
+        out = fc.scrub_repealed(card)
+        self.assertEqual(([x["k"] for x in out["prelims"]], out["prelimsHook"]), (["Article"], ""))
+        cards = [{"id": "a", "title": "Government agrees to debate tribal protests", "sources": [{"code": "TH"}]},
+                 {"id": "b", "title": "Government to discuss tribal issues Monday", "sources": [{"code": "IE"}]},
+                 {"id": "c", "title": "ISRO tests parachute", "sources": [{"code": "IE"}]}]
+        out = fc.merge_cards(cards, {"b": "a", "c": "a"})
+        self.assertEqual([x["id"] for x in out], ["a", "c"])
+        self.assertEqual(len(out[0]["sources"]), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

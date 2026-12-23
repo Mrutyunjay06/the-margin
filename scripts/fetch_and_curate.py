@@ -233,14 +233,6 @@ STOPWORDS = {
     "his", "her", "their", "about", "against", "between", "around", "near", "onto",
 }
 
-ENTITY_PATTERNS = [
-    (r"\bArticle\s+(\d+[A-Z]?)\b", "Article", "Constitutional provision cited — revise its scope, exceptions, and landmark judgments."),
-    (r"\bSection\s+(\d+[A-Z]?)\b", "Section", "Statutory provision referenced — check the parent Act and implementing authority."),
-    (r"\b(RBI|MPC|SEBI|IRDAI|TRAI|CVC|CAG|NHRC|ECI|NGT|CPCB|BEE|ISRO|DRDO|CCMB|NITI Aayog|NABARD|IMF|WTO|WHO|UNESCO|UNCLOS|ASEAN|BRICS|QUAD|FATF|Finance Commission)\b", "Institution", "Revise constitutional vs. statutory status, parent ministry, mandate, and composition."),
-    (r"\b([A-Z][A-Za-z& ]{2,26}\sAct,?\s*(?:\d{4})?)\b", "Legislation", "Key Act referenced — review nodal ministry, regulatory mechanism, and recent amendments."),
-    (r"\b(Aravalli|Western Ghats|Ladakh|J&K|Lakshadweep|Andaman|Siachen|Sunderbans|Chilika|Loktak|Kaziranga|Morocco|Strait of Hormuz|Red Sea|South China Sea|Persian Gulf|Kuwait|Bangladesh|Myanmar)\b", "Geography / Map", "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."),
-]
-
 BOILERPLATE_PATTERNS = [
     re.compile(r"(?:\b(?:read more|click here|watch video|follow us on|subscribe now|stay updated)\b|\balso read\s*[:|]).*$", re.IGNORECASE),
     re.compile(r"\s*[-–|•]\s*(?:The Indian Express|The Hindu|Indian Express|Express News Service|PTI|ANI|Reuters)\s*$", re.IGNORECASE),
@@ -323,8 +315,15 @@ def fetch_xml(url: str, timeout: int = 12) -> bytes:
             "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    for attempt in (1, 2, 3):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == 3:
+                raise
+            time.sleep(5 * attempt)
+    raise RuntimeError("unreachable")
 
 
 def host_allowed(url: str, expected_code: str) -> bool:
@@ -707,21 +706,6 @@ def deduplicate_and_merge(scored: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return clusters
 
 
-def extract_prelims(text: str) -> list[dict[str, str]]:
-    found: list[dict[str, str]] = []
-    seen: set[str] = set()
-    for pattern, kind, hint in ENTITY_PATTERNS:
-        for m in re.finditer(pattern, text):
-            val = m.group(0).strip(" ,.;:")
-            if len(val) < 2 or val.lower() in seen:
-                continue
-            seen.add(val.lower())
-            found.append({"k": f"{kind}: {val}", "v": hint})
-            if len(found) >= 4:
-                return found
-    return found
-
-
 _ABBREV_END = re.compile(
     r"(?:\b(?:Mr|Ms|Mrs|Dr|Prof|Sen|Rep|Gov|Pres|Gen|Col|Capt|Sgt|St|Sr|Jr|No|Rs|vs|etc|e\.g|i\.e|govt|dept|approx|Jan|Feb|Mar|Apr|Aug|Sept|Sep|Oct|Nov|Dec|[A-Z])|\b[A-Z]\.[A-Z])\.$",
     re.IGNORECASE,
@@ -755,7 +739,6 @@ def build_brief(cluster: dict[str, Any]) -> dict[str, Any]:
     # Use the richest real snippet available, from either paper
     snippet = max((a["desc"].strip() for a in arts + cluster.get("echoes", [])), key=len, default="")
     bullets = split_sentences(snippet)[:3]
-    prelims_items = extract_prelims(" ".join(filter(None, [p["title"], snippet])))[:3]
     hook = bullets[0] if bullets else ""
     if len(hook) > 180:
         hook = hook[:177].rsplit(" ", 1)[0] + "…"
@@ -780,8 +763,8 @@ def build_brief(cluster: dict[str, Any]) -> dict[str, Any]:
         ],
         "bullets": bullets,
         "why": "",
-        "prelimsHook": prelims_items[0]["k"] if prelims_items else "",
-        "prelims": prelims_items,
+        "prelimsHook": "",
+        "prelims": [],
         "mainsQ": "",
         "keywords": p["keywords"][:4],
         "_snippet": snippet,  # private: sent to Gemini, stripped before publishing
@@ -804,6 +787,22 @@ SYLLABUS_TOPICS = {
     "Science & Technology": "GS-3", "Internal Security & Defence": "GS-3",
     "Ethics & Integrity": "GS-4",
 }
+
+
+REPEALED_LAW = re.compile(
+    r"Foreigners Act,? 1946|Foreigners \(Tribunals?\) Order,? 1964|Passport \(Entry into India\) Act|"
+    r"Registration of Foreigners Act|Indian Penal Code|Code of Criminal Procedure|Indian Evidence Act",
+    re.IGNORECASE,
+)
+
+
+def scrub_repealed(brief: dict[str, Any]) -> dict[str, Any]:
+    """Drop static pointers that cite replaced statutes. News text from the feed is untouched."""
+    out = dict(brief)
+    out["prelims"] = [x for x in brief.get("prelims", []) if not REPEALED_LAW.search(f"{x['k']} {x['v']}")]
+    if REPEALED_LAW.search(brief.get("prelimsHook", "")):
+        out["prelimsHook"] = ""
+    return out
 
 
 def numbers_in(text: str) -> set[str]:
@@ -881,8 +880,8 @@ def apply_ai(brief: dict[str, Any], ai: dict[str, Any]) -> dict[str, Any]:
         for x in (ai.get("prelims") or [])
         if isinstance(x, dict) and str(x.get("k", "")).strip() and str(x.get("v", "")).strip()
     ][:3]
-    out["prelims"] = prelims or brief["prelims"]
-    out["prelimsHook"] = text("prelimsHook") or brief["prelimsHook"]
+    out["prelims"] = prelims
+    out["prelimsHook"] = text("prelimsHook")
     out["why"] = text("why")
     out["mainsQ"] = text("mainsQ")
     out["keywords"] = [str(k).strip() for k in (ai.get("keywords") or []) if str(k).strip()][:4] or brief["keywords"]
@@ -1008,6 +1007,48 @@ def enrich_with_gemini(briefs: list[dict[str, Any]], api_key: str) -> tuple[list
         kept[b["id"]] = card
 
     return updated, count
+
+
+def merge_cards(briefs: list[dict[str, Any]], pairs: dict[str, str]) -> list[dict[str, Any]]:
+    """Fold each duplicate id into the card it repeats. Unrelated headlines are never merged."""
+    kept: dict[str, dict[str, Any]] = {}
+    out = []
+    for b in briefs:
+        first = kept.get(pairs.get(b["id"], ""))
+        if first is not None and tokenize(first["title"]) & tokenize(b["title"]):
+            have = {s["code"] for s in first["sources"]}
+            first["sources"] = first["sources"] + [s for s in b["sources"] if s["code"] not in have]
+            continue
+        kept[b["id"]] = b
+        out.append(b)
+    return out
+
+
+def drop_duplicates(briefs: list[dict[str, Any]], api_key: str) -> list[dict[str, Any]]:
+    string = {"type": "string"}
+    body = {
+        "model": GEMINI_MODEL,
+        "store": False,
+        "system_instruction": (
+            "Find items that report the same news event, even when worded differently. For each repeat, "
+            "return its id and duplicateOf = id of the earliest item about that event. Related but separate "
+            "events are not duplicates. Return an empty list if there are none."
+        ),
+        "input": json.dumps([{"id": b["id"], "title": b["title"], "summary": b["hook"]} for b in briefs], ensure_ascii=False),
+        "response_format": {
+            "type": "text",
+            "mime_type": "application/json",
+            "schema": {"type": "object", "required": ["items"], "properties": {"items": {"type": "array", "items": {
+                "type": "object", "properties": {"id": string, "duplicateOf": string},
+                "required": ["id", "duplicateOf"]}}}},
+        },
+    }
+    try:
+        rows = json.loads(extract_interaction_text(call_gemini(body, api_key))).get("items") or []
+        return merge_cards(briefs, {r["id"]: r["duplicateOf"] for r in rows if isinstance(r, dict)})
+    except Exception as e:
+        print(f"[WARN] duplicate check failed: {e}", file=sys.stderr)
+        return briefs
 
 
 def load_json(path: Path) -> dict[str, Any]:
@@ -1187,6 +1228,9 @@ def main() -> int:
     elif use_ai_flag:
         last_error = "--ai passed without GEMINI_API_KEY"
 
+    if api_key and ai_enriched:
+        briefs = drop_duplicates(briefs, api_key)
+    briefs = [scrub_repealed(b) for b in briefs]
     briefs.sort(key=lambda b: b["score"], reverse=True)
     for idx, b in enumerate(briefs):
         b["priority"] = "must-read" if idx < TARGET_MUST_READ else "good"

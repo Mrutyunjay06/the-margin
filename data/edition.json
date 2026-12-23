@@ -12,19 +12,19 @@
     "The Indian Express"
   ],
   "stats": {
-    "total": 17,
+    "total": 16,
     "mustRead": 8,
     "mergedDuplicates": 3,
     "withTheHindu": 10,
     "withIndianExpress": 10,
     "ieDirectResolved": 11,
     "ieGnewsAttempted": 11,
-    "aiEnriched": 17,
+    "aiEnriched": 16,
     "ruleFallback": 0,
     "byPaper": {
-      "GS-2": 11,
-      "GS-3": 5,
-      "GS-1": 1
+      "GS-1": 1,
+      "GS-2": 10,
+      "GS-3": 5
     }
   },
   "sourceWarning": "",
@@ -282,13 +282,8 @@
         "The court pulled up the tribunal for recording observations not supported by the actual cross-examination."
       ],
       "why": "Important for understanding judicial oversight over quasi-judicial bodies like Foreigners Tribunals.",
-      "prelimsHook": "Foreigners Tribunals are quasi-judicial bodies set up under the Foreigners (Tribunals) Order, 1964.",
-      "prelims": [
-        {
-          "k": "Statute",
-          "v": "Foreigners Act, 1946"
-        }
-      ],
+      "prelimsHook": "",
+      "prelims": [],
       "mainsQ": "Examine the role and functioning of Foreigners Tribunals in adjudicating citizenship disputes in India.",
       "keywords": [
         "Gauhati High Court",
@@ -328,13 +323,8 @@
         "The conflict escalated following U.S.-Israeli strikes on Iran, placing Gulf states in the crossfire."
       ],
       "why": "Important for tracking West Asian geopolitics and the security of Indian diaspora and energy supplies in the Gulf.",
-      "prelimsHook": "Geography / Map: Kuwait",
-      "prelims": [
-        {
-          "k": "Geography / Map: Kuwait",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
-        }
-      ],
+      "prelimsHook": "",
+      "prelims": [],
       "mainsQ": "Analyze the implications of escalating conflicts in West Asia for India's strategic and economic interests.",
       "keywords": [
         "Kuwait",
@@ -683,39 +673,6 @@
         "Delimitation",
         "Youth",
         "Federalism"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3d6f501fc3a8",
-      "v": 2,
-      "title": "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
-      "hook": "",
-      "headlineOnly": true,
-      "paper": "GS-2",
-      "tags": [],
-      "priority": "good",
-      "readMins": 1,
-      "syllabus": "GS-2 · Governance",
-      "publishedLabel": "22 Dec, 12:53 PM IST",
-      "publishedIso": "2026-12-22T12:53:42+05:30",
-      "score": 21,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · India",
-          "url": "https://indianexpress.com/article/india/kiren-rijiju-lok-sabha-tribal-issues-parliament-debate-stalemate-opposition-congress-11016164/"
-        }
-      ],
-      "bullets": [],
-      "why": "Routine political news with negligible exam significance.",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "Discuss the institutional mechanisms available for addressing tribal issues in India.",
-      "keywords": [
-        "Lok Sabha",
-        "tribal issues",
-        "government"
       ],
       "aiEnriched": true
     }

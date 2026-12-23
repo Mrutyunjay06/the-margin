@@ -12,8 +12,8 @@
     "The Indian Express"
   ],
   "stats": {
-    "total": 20,
-    "mustRead": 9,
+    "total": 19,
+    "mustRead": 8,
     "mergedDuplicates": 3,
     "withTheHindu": 10,
     "withIndianExpress": 10,
@@ -22,9 +22,9 @@
     "aiEnriched": 17,
     "ruleFallback": 0,
     "byPaper": {
-      "GS-2": 11,
-      "GS-3": 5,
-      "GS-1": 1
+      "GS-1": 1,
+      "GS-2": 12,
+      "GS-3": 6
     }
   },
   "sourceWarning": "",
@@ -71,6 +71,50 @@
         "Lieutenant Governor",
         "Assembly",
         "Nominations"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "db5faed7db41",
+      "v": 2,
+      "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+      "hook": "The Jharkhand Assembly rejected a constitutional amendment bill, with the Chief Minister raising concerns regarding seat allocation for tribals and dalits.",
+      "headlineOnly": false,
+      "paper": "GS-2",
+      "tags": [
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-2 · Polity & Constitution",
+      "publishedLabel": "23 Dec, 01:57 AM IST",
+      "publishedIso": "2026-12-23T01:57:05+05:30",
+      "score": 40,
+      "sources": [
+        {
+          "code": "TH",
+          "label": "The Hindu · National",
+          "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece"
+        }
+      ],
+      "bullets": [
+        "Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill.",
+        "The Chief Minister questioned the clarity on future seat counts and reservations for tribals and dalits."
+      ],
+      "why": "Relevant for understanding state-centre legislative dynamics and constitutional amendment procedures.",
+      "prelimsHook": "Article 368 of the Constitution deals with the power of Parliament to amend the Constitution and procedure therefor.",
+      "prelims": [
+        {
+          "k": "Article",
+          "v": "Article 368"
+        }
+      ],
+      "mainsQ": "Discuss the significance of state legislature consultations in constitutional amendments affecting federal balance.",
+      "keywords": [
+        "Jharkhand Assembly",
+        "Constitution Amendment",
+        "Tribal Rights",
+        "Seat Allocation"
       ],
       "aiEnriched": true
     },
@@ -282,13 +326,8 @@
         "The court pulled up the tribunal for recording observations not supported by the actual cross-examination."
       ],
       "why": "Important for understanding judicial oversight over quasi-judicial bodies like Foreigners Tribunals.",
-      "prelimsHook": "Foreigners Tribunals are quasi-judicial bodies set up under the Foreigners (Tribunals) Order, 1964.",
-      "prelims": [
-        {
-          "k": "Statute",
-          "v": "Foreigners Act, 1946"
-        }
-      ],
+      "prelimsHook": "",
+      "prelims": [],
       "mainsQ": "Examine the role and functioning of Foreigners Tribunals in adjudicating citizenship disputes in India.",
       "keywords": [
         "Gauhati High Court",
@@ -328,13 +367,8 @@
         "The conflict escalated following U.S.-Israeli strikes on Iran, placing Gulf states in the crossfire."
       ],
       "why": "Important for tracking West Asian geopolitics and the security of Indian diaspora and energy supplies in the Gulf.",
-      "prelimsHook": "Geography / Map: Kuwait",
-      "prelims": [
-        {
-          "k": "Geography / Map: Kuwait",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
-        }
-      ],
+      "prelimsHook": "",
+      "prelims": [],
       "mainsQ": "Analyze the implications of escalating conflicts in West Asia for India's strategic and economic interests.",
       "keywords": [
         "Kuwait",
@@ -352,7 +386,7 @@
       "headlineOnly": false,
       "paper": "GS-2",
       "tags": [],
-      "priority": "must-read",
+      "priority": "good",
       "readMins": 2,
       "syllabus": "GS-2 · International Relations",
       "publishedLabel": "23 Dec, 06:59 AM IST",
@@ -683,83 +717,6 @@
         "Delimitation",
         "Youth",
         "Federalism"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3d6f501fc3a8",
-      "v": 2,
-      "title": "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
-      "hook": "",
-      "headlineOnly": true,
-      "paper": "GS-2",
-      "tags": [],
-      "priority": "good",
-      "readMins": 1,
-      "syllabus": "GS-2 · Governance",
-      "publishedLabel": "22 Dec, 12:53 PM IST",
-      "publishedIso": "2026-12-22T12:53:42+05:30",
-      "score": 21,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · India",
-          "url": "https://indianexpress.com/article/india/kiren-rijiju-lok-sabha-tribal-issues-parliament-debate-stalemate-opposition-congress-11016164/"
-        }
-      ],
-      "bullets": [],
-      "why": "Routine political news with negligible exam significance.",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "Discuss the institutional mechanisms available for addressing tribal issues in India.",
-      "keywords": [
-        "Lok Sabha",
-        "tribal issues",
-        "government"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "db5faed7db41",
-      "v": 2,
-      "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
-      "hook": "The Jharkhand Assembly rejected a constitutional amendment bill, with the Chief Minister raising concerns regarding seat allocation for tribals and dalits.",
-      "headlineOnly": false,
-      "paper": "GS-2",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "readMins": 2,
-      "syllabus": "GS-2 · Polity & Constitution",
-      "publishedLabel": "23 Dec, 01:57 AM IST",
-      "publishedIso": "2026-12-23T01:57:05+05:30",
-      "score": 40,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · National",
-          "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece"
-        }
-      ],
-      "bullets": [
-        "Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill.",
-        "The Chief Minister questioned the clarity on future seat counts and reservations for tribals and dalits."
-      ],
-      "why": "Relevant for understanding state-centre legislative dynamics and constitutional amendment procedures.",
-      "prelimsHook": "Article 368 of the Constitution deals with the power of Parliament to amend the Constitution and procedure therefor.",
-      "prelims": [
-        {
-          "k": "Article",
-          "v": "Article 368"
-        }
-      ],
-      "mainsQ": "Discuss the significance of state legislature consultations in constitutional amendments affecting federal balance.",
-      "keywords": [
-        "Jharkhand Assembly",
-        "Constitution Amendment",
-        "Tribal Rights",
-        "Seat Allocation"
       ],
       "aiEnriched": true
     },
