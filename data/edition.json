@@ -1,9 +1,9 @@
 {
-  "editionLabel": "23 Dec 2026 · 2:17 PM IST",
-  "editionDate": "2026-12-23",
-  "generatedAt": "2026-12-23T14:17:45.650179+05:30",
-  "generated_at_ist": "23 Dec 2026, 02:17 PM IST",
-  "updatedTimeIst": "2:17 PM IST",
+  "editionLabel": "24 Dec 2026 · 12:28 AM IST",
+  "editionDate": "2026-12-24",
+  "generatedAt": "2026-12-24T00:28:20.045197+05:30",
+  "generated_at_ist": "24 Dec 2026, 12:28 AM IST",
+  "updatedTimeIst": "12:28 AM IST",
   "triage_mode": "rules",
   "triage_model": "",
   "sources": [
@@ -13,84 +13,19 @@
   "stats": {
     "total": 30,
     "mustRead": 12,
-    "mergedDuplicates": 6,
-    "withTheHindu": 18,
-    "withIndianExpress": 18,
-    "withDeck": 17,
-    "ieDirectResolved": 18,
-    "ieGnewsAttempted": 18,
+    "mergedDuplicates": 3,
+    "withTheHindu": 17,
+    "withIndianExpress": 16,
+    "withDeck": 16,
+    "ieDirectResolved": 16,
+    "ieGnewsAttempted": 16,
     "byPaper": {
-      "GS-2": 20,
-      "GS-3": 9,
+      "GS-2": 18,
+      "GS-3": 11,
       "GS-1": 1
     }
   },
   "stories": [
-    {
-      "id": "a575bfbf7df0",
-      "title": "Government agrees to debate on tribal protests in Parliament",
-      "deck": "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine tragedy not accepted",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-23T10:45:15+05:30",
-      "publishedLabel": "23 Dec, 10:45 AM IST",
-      "score": 25,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
-          "publishedIso": "2026-12-23T10:45:15+05:30",
-          "publishedLabel": "23 Dec, 10:45 AM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/parliament-opposition-centre-tribal-affairs-debate-11017293/",
-          "publishedIso": "2026-12-23T07:49:48+05:30",
-          "publishedLabel": "23 Dec, 7:49 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "24ec5cb9ebc2",
-      "title": "Why Chhattisgarh’s tribals stormed the Assembly: The 15 demands behind the protest",
-      "deck": "Sarva Adivasi Samaj office-bearers say deadlock with State govt. persists, threaten economic blockade and ‘jail bharo’ stir if arrested tribal leaders aren’t released and demands aren’t met",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-21T06:17:18+05:30",
-      "publishedLabel": "21 Dec, 6:17 AM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-politics/chhattisgarhs-tribals-stormed-assembly-15-demands-11014112/",
-          "publishedIso": "2026-12-21T06:17:18+05:30",
-          "publishedLabel": "21 Dec, 6:17 AM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/chhattisgarh/ready-to-pay-for-damages-caused-during-chhattisgarh-assembly-protest-tribal-body/article71845931.ece",
-          "publishedIso": "2026-12-23T09:35:13+05:30",
-          "publishedLabel": "23 Dec, 9:35 AM IST"
-        }
-      ]
-    },
     {
       "id": "52842e43aee2",
       "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
@@ -156,39 +91,6 @@
       ]
     },
     {
-      "id": "6ba0da63634d",
-      "title": "Danger sign: on the law and order downslide in Punjab",
-      "deck": "The deteriorating law and order situation in Punjab is worrying",
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [
-        "Must-Read",
-        "Editorial"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-21T15:05:03+05:30",
-      "publishedLabel": "21 Dec, 3:05 PM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece",
-          "publishedIso": "2026-12-21T15:05:03+05:30",
-          "publishedLabel": "21 Dec, 3:05 PM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/punjabs-law-and-order-blind-spot-11014188/",
-          "publishedIso": "2026-12-21T06:50:55+05:30",
-          "publishedLabel": "21 Dec, 6:50 AM IST"
-        }
-      ]
-    },
-    {
       "id": "eda14e8858df",
       "title": "Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27",
       "deck": "Sheikh Hasina's announcement was heard in a video shared by the party in the same post. Her voice could be heard addressing a gathering, while supporters stood with party banners and raised slogans",
@@ -214,9 +116,9 @@
           "code": "IE",
           "name": "The Indian Express",
           "section": "World",
-          "url": "https://indianexpress.com/article/world/bangladesh-former-pm-sheikh-hasina-december-25-to-27-11015770/",
-          "publishedIso": "2026-12-22T07:58:51+05:30",
-          "publishedLabel": "22 Dec, 7:58 AM IST"
+          "url": "https://indianexpress.com/article/world/bangladesh-prime-minister-sheikh-hasina-to-return-dhaka-two-years-in-exile-11018709/",
+          "publishedIso": "2026-12-23T22:33:05+05:30",
+          "publishedLabel": "23 Dec, 10:33 PM IST"
         }
       ]
     },
@@ -246,9 +148,9 @@
       ]
     },
     {
-      "id": "0dc0e713e06b",
-      "title": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session",
-      "deck": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
+      "id": "bb80b2ea0555",
+      "title": "Parliament Winter Session Day 3 HIGHLIGHTS: Anti-Doping Bill passed in Rajya Sabha",
+      "deck": "The Lok Sabha will continue discussions on the GST Bill on Thursday (December 24, 2026)",
       "paper": "GS-2",
       "topic": "Polity & Federalism",
       "tags": [
@@ -256,17 +158,92 @@
         "Prelims"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-23T14:10:47+05:30",
-      "publishedLabel": "23 Dec, 2:10 PM IST",
-      "score": 21,
+      "publishedIso": "2026-12-23T21:24:38+05:30",
+      "publishedLabel": "23 Dec, 9:24 PM IST",
+      "score": 22,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "National",
           "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
-          "publishedIso": "2026-12-23T14:10:47+05:30",
-          "publishedLabel": "23 Dec, 2:10 PM IST"
+          "publishedIso": "2026-12-23T21:24:38+05:30",
+          "publishedLabel": "23 Dec, 9:24 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "35467d93efba",
+      "title": "Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act",
+      "deck": "Qualifications to practise evidence-based medicine must not be diluted",
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [
+        "Must-Read",
+        "Editorial",
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-23T23:11:56+05:30",
+      "publishedLabel": "23 Dec, 11:11 PM IST",
+      "score": 21,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
+          "publishedIso": "2026-12-23T23:11:56+05:30",
+          "publishedLabel": "23 Dec, 11:11 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "da96a184576b",
+      "title": "Karnataka Assembly passes state flag Bill: Can states have their own flags?",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [
+        "Must-Read",
+        "Explained"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-23T17:11:30+05:30",
+      "publishedLabel": "23 Dec, 5:11 PM IST",
+      "score": 19,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-law/karnataka-state-flag-history-legal-status-new-bill-explained-11017887/",
+          "publishedIso": "2026-12-23T17:11:30+05:30",
+          "publishedLabel": "23 Dec, 5:11 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "c41b541d8cd7",
+      "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+      "deck": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-23T22:12:53+05:30",
+      "publishedLabel": "23 Dec, 10:12 PM IST",
+      "score": 18,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+          "publishedIso": "2026-12-23T22:12:53+05:30",
+          "publishedLabel": "23 Dec, 10:12 PM IST"
         }
       ]
     },
@@ -322,51 +299,26 @@
       ]
     },
     {
-      "id": "b3c00fbbec57",
-      "title": "Plea in Supreme Court seeks probe into Chinakuri mine explosion",
-      "deck": "Fundamental right to life and workplace safety of miners cannot be brushed aside in the name of commercial interests, production targets, operational convenience or financial considerations, says the plea",
-      "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
+      "id": "933947116fa9",
+      "title": "Gauhati High Court seeks Assam’s response on wildlife justice, pangolin conservation",
+      "deck": "The direction was based on a petition by Rizaul Haque, an advocate working to strengthen the legal capacity of frontline forest personnel in handling wildlife crime cases across the State",
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-23T14:10:59+05:30",
-      "publishedLabel": "23 Dec, 2:10 PM IST",
+      "publishedIso": "2026-12-23T17:22:38+05:30",
+      "publishedLabel": "23 Dec, 5:22 PM IST",
       "score": 16,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/plea-in-supreme-court-seeks-probe-into-chinakuri-mine-explosion/article71848184.ece",
-          "publishedIso": "2026-12-23T14:10:59+05:30",
-          "publishedLabel": "23 Dec, 2:10 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "69f10075fa9a",
-      "title": "Kiren Rijiju says Banking Reforms Bill to be referred to Standing Committee after Opposition’s demand",
-      "deck": "Parliamentary Affairs Minister said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026 and it would also be discussed in the Rajya Sabha through a calling attention motion or another appropriate parliamentary procedure",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-23T12:19:22+05:30",
-      "publishedLabel": "23 Dec, 12:19 PM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece",
-          "publishedIso": "2026-12-23T12:19:22+05:30",
-          "publishedLabel": "23 Dec, 12:19 PM IST"
+          "section": "Environment",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/gauhati-high-court-seeks-assams-response-on-wildlife-justice-pangolin-conservation/article71848207.ece",
+          "publishedIso": "2026-12-23T17:22:38+05:30",
+          "publishedLabel": "23 Dec, 5:22 PM IST"
         }
       ]
     },
@@ -376,8 +328,10 @@
       "deck": "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated the Republican President",
       "paper": "GS-2",
       "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
       "publishedIso": "2026-12-22T11:43:44+05:30",
       "publishedLabel": "22 Dec, 11:43 AM IST",
       "score": 16,
@@ -389,6 +343,54 @@
           "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
           "publishedIso": "2026-12-22T11:43:44+05:30",
           "publishedLabel": "22 Dec, 11:43 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "0a46bf1f025f",
+      "title": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee",
+      "deck": "The recommendation came in the wake of media reports that farmers were resorting to small-scale or nocturnal stubble burning to evade satellite detection",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Prelims"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-23T21:57:47+05:30",
+      "publishedLabel": "23 Dec, 9:57 PM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/isro-should-make-satellites-capable-of-monitoring-farm-fires-around-the-clock-rajya-sabha-standing-committee/article71849670.ece",
+          "publishedIso": "2026-12-23T21:57:47+05:30",
+          "publishedLabel": "23 Dec, 9:57 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "87660fe202a3",
+      "title": "SEBI scraps post-Hindenburg rules for foreign investors. Will this help India attract more capital?",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-23T17:43:45+05:30",
+      "publishedLabel": "23 Dec, 5:43 PM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-economics/sebi-scraps-additional-disclosure-framework-fpi-rules-explained-11018248/",
+          "publishedIso": "2026-12-23T17:43:45+05:30",
+          "publishedLabel": "23 Dec, 5:43 PM IST"
         }
       ]
     },
@@ -441,48 +443,92 @@
       ]
     },
     {
-      "id": "acc78af45f14",
-      "title": "Inside Rajasthan UCC Bill’s sweeping crackdown on live-in relationships",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
+      "id": "264b2ae2807e",
+      "title": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
+      "deck": "Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000 crore",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
       "tags": [
-        "Explained"
+        "Prelims"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-21T06:54:00+05:30",
-      "publishedLabel": "21 Dec, 6:54 AM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-law/rajasthan-ucc-live-in-relationship-rules-registration-penalties-11012031/",
-          "publishedIso": "2026-12-21T06:54:00+05:30",
-          "publishedLabel": "21 Dec, 6:54 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "e8c339f535a1",
-      "title": "Centre and Wildlife Board give green signal to 2,000 MW Sharavathi Pumped Storage Project",
-      "deck": "Officials in the department said that the project is expected to play a crucial role in meeting the State’s growing demand of electricity and Centre’s target of renewable energy sources.",
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-23T10:19:38+05:30",
-      "publishedLabel": "23 Dec, 10:19 AM IST",
+      "publishedIso": "2026-12-23T23:51:38+05:30",
+      "publishedLabel": "23 Dec, 11:51 PM IST",
       "score": 14,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
-          "publishedIso": "2026-12-23T10:19:38+05:30",
-          "publishedLabel": "23 Dec, 10:19 AM IST"
+          "section": "Economy",
+          "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+          "publishedIso": "2026-12-23T23:51:38+05:30",
+          "publishedLabel": "23 Dec, 11:51 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "1c78effac693",
+      "title": "Some unauthorised Delhi buildings now get protection till 2030 as Lok Sabha clears Bill",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-23T22:50:35+05:30",
+      "publishedLabel": "23 Dec, 10:50 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/delhi-unauthorised-structure-encroachment-protection-lok-sabha-bill-nct-delhi-laws-special-provisions-second-amendment-bill-11018688/",
+          "publishedIso": "2026-12-23T22:50:35+05:30",
+          "publishedLabel": "23 Dec, 10:50 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "70f314770bbc",
+      "title": "Opposition demand met, Parliament logjam ends: Centre agrees to debate on tribal affairs next week",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-23T07:49:48+05:30",
+      "publishedLabel": "23 Dec, 7:49 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/parliament-opposition-centre-tribal-affairs-debate-11017293/",
+          "publishedIso": "2026-12-23T07:49:48+05:30",
+          "publishedLabel": "23 Dec, 7:49 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "ae70547265b6",
+      "title": "Rajya Sabha clears Delhi encroachment bill till 2030 as Ajay Maken flags 168-year backlog",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-23T07:46:43+05:30",
+      "publishedLabel": "23 Dec, 7:46 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/rs-passes-bill-to-protect-unauthorised-developments-in-delhi-from-punitive-action-11017200/",
+          "publishedIso": "2026-12-23T07:46:43+05:30",
+          "publishedLabel": "23 Dec, 7:46 AM IST"
         }
       ]
     },
@@ -531,28 +577,6 @@
       ]
     },
     {
-      "id": "adb647348fbd",
-      "title": "New Parliament building cost Rs 1,275 crore, Centre tells Rajya Sabha",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-21T22:23:24+05:30",
-      "publishedLabel": "21 Dec, 10:23 PM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/new-parliament-building-cost-1275-crore-govt-rajya-sabha-mp-housing-plan-11015529/",
-          "publishedIso": "2026-12-21T22:23:24+05:30",
-          "publishedLabel": "21 Dec, 10:23 PM IST"
-        }
-      ]
-    },
-    {
       "id": "3d6f501fc3a8",
       "title": "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
       "deck": null,
@@ -575,26 +599,26 @@
       ]
     },
     {
-      "id": "e08156e562fd",
-      "title": "Ganges Water Treaty: A shared river, a shared responsibility",
+      "id": "7a6fd030784f",
+      "title": "How AI-powered hacking tools like ARTEX threaten banks and financial institutions",
       "deck": null,
-      "paper": "GS-2",
-      "topic": "International Relations",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
       "tags": [
-        "Editorial"
+        "Explained"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-21T06:15:37+05:30",
-      "publishedLabel": "21 Dec, 6:15 AM IST",
-      "score": 12,
+      "publishedIso": "2026-12-23T14:54:56+05:30",
+      "publishedLabel": "23 Dec, 2:54 PM IST",
+      "score": 11,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/ganges-water-treaty-a-shared-river-a-shared-responsibility-11014164/",
-          "publishedIso": "2026-12-21T06:15:37+05:30",
-          "publishedLabel": "21 Dec, 6:15 AM IST"
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/how-ai-powered-hacking-tools-like-artex-threaten-banks-and-financial-institutions-11017927/",
+          "publishedIso": "2026-12-23T14:54:56+05:30",
+          "publishedLabel": "23 Dec, 2:54 PM IST"
         }
       ]
     },
@@ -671,30 +695,6 @@
       ]
     },
     {
-      "id": "cdbdc31ff76e",
-      "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-21T17:47:31+05:30",
-      "publishedLabel": "21 Dec, 5:47 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
-          "publishedIso": "2026-12-21T17:47:31+05:30",
-          "publishedLabel": "21 Dec, 5:47 PM IST"
-        }
-      ]
-    },
-    {
       "id": "f1d47c3d8dd4",
       "title": "Pakistan-Russia relations growing closer? What Shehbaz Sharif’s visit means for India",
       "deck": null,
@@ -719,70 +719,48 @@
       ]
     },
     {
-      "id": "85eff6278de9",
-      "title": "In 5 years, 21,000 GST evasion cases of Rs 3.24 lakh cr booked against companies",
+      "id": "8b6821f7b602",
+      "title": "‘Not dodging anything’: Centre refers banking reforms Bill to Standing Committee",
       "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
       "tags": [
         "Prelims"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-23T08:25:29+05:30",
-      "publishedLabel": "23 Dec, 8:25 AM IST",
-      "score": 10,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Economy",
-          "url": "https://indianexpress.com/article/business/gst-evasion-cases-india-infosys-nhai-gaming-firms-rajya-sabha-data-11017320/",
-          "publishedIso": "2026-12-23T08:25:29+05:30",
-          "publishedLabel": "23 Dec, 8:25 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "fade6a722c8a",
-      "title": "Is US pulling out of Iran offensive? Here’s what Trump said at meet with Israel PM Eisenkot",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-23T08:20:44+05:30",
-      "publishedLabel": "23 Dec, 8:20 AM IST",
-      "score": 10,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/iran-plan-donald-trump-meeting-israeli-prime-minister-gadi-eisenkot-11017315/2",
-          "publishedIso": "2026-12-23T08:20:44+05:30",
-          "publishedLabel": "23 Dec, 8:20 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "06ea2563c638",
-      "title": "RS passes Bill to protect unauthorised developments in Delhi from punitive action",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-23T07:46:43+05:30",
-      "publishedLabel": "23 Dec, 7:46 AM IST",
+      "publishedIso": "2026-12-23T20:12:47+05:30",
+      "publishedLabel": "23 Dec, 8:12 PM IST",
       "score": 10,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "India",
-          "url": "https://indianexpress.com/article/india/rs-passes-bill-to-protect-unauthorised-developments-in-delhi-from-punitive-action-11017200/",
-          "publishedIso": "2026-12-23T07:46:43+05:30",
-          "publishedLabel": "23 Dec, 7:46 AM IST"
+          "url": "https://indianexpress.com/article/india/govt-will-refer-banking-reforms-bill-to-standing-committee-rijiju-11018555/",
+          "publishedIso": "2026-12-23T20:12:47+05:30",
+          "publishedLabel": "23 Dec, 8:12 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "596979ecc63d",
+      "title": "‘Families deserve answers’: Son Parth raises Ajit Pawar’s death, AI 171 crash in Parliament",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-23T16:29:15+05:30",
+      "publishedLabel": "23 Dec, 4:29 PM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/parth-pawar-rajya-sabha-ajit-pawar-baramati-crash-ai-171-probe-11017863/",
+          "publishedIso": "2026-12-23T16:29:15+05:30",
+          "publishedLabel": "23 Dec, 4:29 PM IST"
         }
       ]
     }
