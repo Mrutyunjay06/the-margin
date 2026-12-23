@@ -1,9 +1,9 @@
 {
-  "editionLabel": "Live · 23 Dec 2026, 01:42 PM IST",
+  "editionLabel": "Live · 23 Dec 2026, 01:45 PM IST",
   "editionDate": "2026-12-23",
-  "generatedAt": "2026-12-23T13:42:33.485690+05:30",
-  "generated_at_ist": "23 Dec 2026, 01:42 PM IST",
-  "updatedTimeIst": "1:42 PM IST",
+  "generatedAt": "2026-12-23T13:45:06.889018+05:30",
+  "generated_at_ist": "23 Dec 2026, 01:45 PM IST",
+  "updatedTimeIst": "1:45 PM IST",
   "enrichment_mode": "ai",
   "enrichment_model": "gemini-3.5-flash-lite",
   "aiEnriched": true,
@@ -12,128 +12,41 @@
     "The Indian Express"
   ],
   "stats": {
-    "total": 18,
+    "total": 17,
     "mustRead": 8,
-    "mergedDuplicates": 2,
+    "mergedDuplicates": 3,
     "withTheHindu": 10,
     "withIndianExpress": 10,
-    "ieDirectResolved": 10,
-    "ieGnewsAttempted": 10,
-    "aiEnriched": 2,
-    "ruleFallback": 16,
+    "ieDirectResolved": 11,
+    "ieGnewsAttempted": 11,
+    "aiEnriched": 17,
+    "ruleFallback": 0,
     "byPaper": {
-      "GS-2": 10,
-      "GS-3": 6,
-      "GS-1": 2
+      "GS-2": 11,
+      "GS-3": 5,
+      "GS-1": 1
     }
   },
   "sourceWarning": "",
   "note": "Curated exclusively from official The Hindu & The Indian Express feeds using AI-enriched UPSC triage. No paywalled text is scraped — tap source badges to read full articles.",
   "briefs": [
     {
-      "id": "db5faed7db41",
+      "id": "51a4b3ee5f0a",
       "v": 2,
-      "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
-      "hook": "The Jharkhand Assembly rejected a constitutional amendment bill, with the Chief Minister raising concerns regarding seat allocation for tribals and dalits.",
+      "title": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
+      "hook": "An editorial discusses the implications of Lieutenant Governor's nominations and selection bias in the Jammu and Kashmir Assembly.",
       "headlineOnly": false,
       "paper": "GS-2",
       "tags": [
+        "Editorial",
         "Prelims"
       ],
       "priority": "must-read",
       "readMins": 2,
       "syllabus": "GS-2 · Polity & Constitution",
-      "publishedLabel": "23 Dec, 01:57 AM IST",
-      "publishedIso": "2026-12-23T01:57:05+05:30",
-      "score": 40,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · National",
-          "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece"
-        }
-      ],
-      "bullets": [
-        "Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill.",
-        "The Chief Minister questioned the clarity on future seat counts and reservations for tribals and dalits."
-      ],
-      "why": "Relevant for understanding state-centre legislative dynamics and constitutional amendment procedures.",
-      "prelimsHook": "Article 368 of the Constitution deals with the power of Parliament to amend the Constitution and procedure therefor.",
-      "prelims": [
-        {
-          "k": "Article",
-          "v": "Article 368"
-        }
-      ],
-      "mainsQ": "Discuss the significance of state legislature consultations in constitutional amendments affecting federal balance.",
-      "keywords": [
-        "Jharkhand Assembly",
-        "Constitution Amendment",
-        "Tribal Rights",
-        "Seat Allocation"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a7bf0eab7ab4",
-      "v": 2,
-      "title": "Refrain from manufacturing evidence contrary to record: Gauhati High Court to Foreigners Tribunal",
-      "hook": "The Gauhati High Court directed a Foreigners Tribunal to refrain from manufacturing evidence contrary to the actual record.",
-      "headlineOnly": false,
-      "paper": "GS-2",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "readMins": 2,
-      "syllabus": "GS-2 · Judiciary",
-      "publishedLabel": "23 Dec, 09:41 AM IST",
-      "publishedIso": "2026-12-23T09:41:37+05:30",
-      "score": 29,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · National",
-          "url": "https://www.thehindu.com/news/national/assam/refrain-from-manufacturing-evidence-contrary-to-record-gauhati-high-court-to-foreigners-tribunal/article71845661.ece"
-        }
-      ],
-      "bullets": [
-        "Gauhati High Court pulled up a Foreigners Tribunal for recording incorrect observations.",
-        "The court rejected the tribunal's claim that a woman admitted during cross-examination that her parents entered India from Bangladesh after 1971."
-      ],
-      "why": "Important for judicial accountability and the functioning of quasi-judicial bodies like Foreigners Tribunals.",
-      "prelimsHook": "Foreigners Tribunals are quasi-judicial bodies set up under the Foreigners (Tribunals) Order, 1964.",
-      "prelims": [
-        {
-          "k": "Statute",
-          "v": "Foreigners Act, 1946"
-        }
-      ],
-      "mainsQ": "Examine the role and functioning of Foreigners Tribunals in determining citizenship status in India.",
-      "keywords": [
-        "Gauhati High Court",
-        "Foreigners Tribunal",
-        "Citizenship",
-        "Judicial Review"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "51a4b3ee5f0a",
-      "v": 2,
-      "title": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
-      "hook": "Nominated members should not be allowed to subvert popular mandate.",
-      "headlineOnly": false,
-      "paper": "GS-2",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "must-read",
-      "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
       "publishedLabel": "22 Dec, 08:01 AM IST",
       "publishedIso": "2026-12-22T08:01:42+05:30",
-      "score": 27,
+      "score": 43,
       "sources": [
         {
           "code": "TH",
@@ -144,36 +57,39 @@
       "bullets": [
         "Nominated members should not be allowed to subvert popular mandate."
       ],
-      "why": "",
-      "prelimsHook": "Geography / Map: J&K",
+      "why": "Relevant for understanding federal dynamics, union territories, and the powers of the Lieutenant Governor under Indian polity.",
+      "prelimsHook": "Jammu and Kashmir Reorganisation Act, 2019 governs the legislative structure of the Union Territory.",
       "prelims": [
         {
-          "k": "Geography / Map: J&K",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
+          "k": "Union Territory",
+          "v": "Jammu and Kashmir"
         }
       ],
-      "mainsQ": "",
+      "mainsQ": "Evaluate the constitutional implications of nominated members in legislative assemblies and its impact on the federal democratic framework.",
       "keywords": [
-        "Governor",
+        "Jammu and Kashmir",
         "Lieutenant Governor",
         "Assembly",
-        "Nomination"
-      ]
+        "Nominations"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a575bfbf7df0",
       "v": 2,
       "title": "Government agrees to debate on tribal protests in Parliament",
-      "hook": "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine tragedy not accepted.",
+      "hook": "The government has agreed to a parliamentary debate on tribal protests.",
       "headlineOnly": false,
       "paper": "GS-2",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "must-read",
       "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Parliament & Legislatures",
       "publishedLabel": "23 Dec, 10:45 AM IST",
       "publishedIso": "2026-12-23T10:45:15+05:30",
-      "score": 25,
+      "score": 37,
       "sources": [
         {
           "code": "TH",
@@ -187,33 +103,43 @@
         }
       ],
       "bullets": [
-        "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine tragedy not accepted."
+        "Lok Sabha is likely to take up the issue of tribal protests on December 28.",
+        "Rajya Sabha is likely to take up the issue on December 29.",
+        "Opposition's demands for discussions on SIR and Asansol coal mine tragedy were not accepted."
       ],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
+      "why": "Important for understanding parliamentary procedures, legislative business, and executive-legislative relations.",
+      "prelimsHook": "Parliamentary debates and motions are core elements of legislative accountability in India.",
+      "prelims": [
+        {
+          "k": "Parliament",
+          "v": "Lok Sabha and Rajya Sabha"
+        }
+      ],
+      "mainsQ": "Discuss the significance of legislative debates in ensuring executive accountability and addressing marginalized community concerns.",
       "keywords": [
+        "Tribal protests",
         "Parliament",
         "Lok Sabha",
-        "Rajya Sabha",
-        "Tribal"
-      ]
+        "Rajya Sabha"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "262926d232de",
       "v": 2,
       "title": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-      "hook": "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”.",
+      "hook": "Dr. Farooq Abdullah accused the Centre of altering the Constitution, dismantling the federal structure, and playing communal politics through the Delimitation Bill.",
       "headlineOnly": false,
       "paper": "GS-2",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "must-read",
       "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Polity & Constitution",
       "publishedLabel": "23 Dec, 05:42 AM IST",
       "publishedIso": "2026-12-23T05:42:34+05:30",
-      "score": 20,
+      "score": 36,
       "sources": [
         {
           "code": "TH",
@@ -222,33 +148,216 @@
         }
       ],
       "bullets": [
-        "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”."
+        "Dr. Farooq Abdullah claimed the Delimitation Bill was passed to rule India for 100 years.",
+        "He accused the Centre of changing the Constitution and dismantling the federal structure."
       ],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
+      "why": "Covers critical themes like federalism, constitutional amendments, and delimitation exercises.",
+      "prelimsHook": "Delimitation Commission is set up under the Delimitation Commission Act to redraw Lok Sabha and State Assembly constituencies.",
+      "prelims": [
+        {
+          "k": "Constitutional Body",
+          "v": "Delimitation Commission"
+        }
+      ],
+      "mainsQ": "Examine the challenges posed by delimitation exercises to India's cooperative federalism and representation equity.",
       "keywords": [
+        "Delimitation Bill",
+        "Federal structure",
         "Constitution",
-        "Bill",
-        "Delimitation",
-        "Communal"
-      ]
+        "Farooq Abdullah"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "52842e43aee2",
+      "id": "6e965408c71d",
       "v": 2,
-      "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-      "hook": "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated the Republican President.",
+      "title": "A case for shifting agriculture to the Concurrent List",
+      "hook": "An article discusses the case for shifting agriculture to the Concurrent List due to its strategic importance in food security and national sovereignty.",
+      "headlineOnly": false,
+      "paper": "GS-3",
+      "tags": [
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-3 · Agriculture",
+      "publishedLabel": "22 Dec, 08:16 AM IST",
+      "publishedIso": "2026-12-22T08:16:33+05:30",
+      "score": 34,
+      "sources": [
+        {
+          "code": "TH",
+          "label": "The Hindu · Sci-Tech",
+          "url": "https://www.thehindu.com/opinion/op-ed/a-case-forshifting-agricultureto-the-concurrent-list/article71842589.ece"
+        }
+      ],
+      "bullets": [
+        "Food security is enmeshed with national sovereignty, strategic reserves, and international trade negotiations.",
+        "Agriculture is also tied to food inflation, rural livelihoods, and nutritional security."
+      ],
+      "why": "Crucial for studying federalism, agricultural policy, and governance issues regarding Centre-State legislative powers.",
+      "prelimsHook": "Agriculture is traditionally a State List subject under the Seventh Schedule of the Constitution of India.",
+      "prelims": [
+        {
+          "k": "Seventh Schedule",
+          "v": "State List"
+        }
+      ],
+      "mainsQ": "Should agriculture be shifted to the Concurrent List to ensure uniform national policies? Critically evaluate.",
+      "keywords": [
+        "Agriculture",
+        "Concurrent List",
+        "Food security",
+        "Federalism"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a9808780bf96",
+      "v": 2,
+      "title": "Not a molehill: on what constitutes the Aravalli",
+      "hook": "The definition of the Aravalli range has critical implications for environmental protection.",
+      "headlineOnly": false,
+      "paper": "GS-3",
+      "tags": [
+        "Editorial",
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-3 · Environment & Ecology",
+      "publishedLabel": "22 Dec, 07:44 AM IST",
+      "publishedIso": "2026-12-22T07:44:59+05:30",
+      "score": 34,
+      "sources": [
+        {
+          "code": "TH",
+          "label": "The Hindu · Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece"
+        }
+      ],
+      "bullets": [
+        "The definition and demarcation of the Aravalli hills have direct consequences for regional ecosystems.",
+        "Disputes surrounding what constitutes the range impact conservation efforts."
+      ],
+      "why": "Crucial for understanding environmental impact assessments and conservation policies for hill ranges.",
+      "prelimsHook": "The Aravalli range spans across Gujarat, Rajasthan, Haryana, and Delhi.",
+      "prelims": [
+        {
+          "k": "Range",
+          "v": "Aravalli Range"
+        }
+      ],
+      "mainsQ": "Discuss the ecological significance of the Aravalli range and examine the challenges in its conservation.",
+      "keywords": [
+        "Aravalli",
+        "Environment",
+        "Conservation"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a7bf0eab7ab4",
+      "v": 2,
+      "title": "Refrain from manufacturing evidence contrary to record: Gauhati High Court to Foreigners Tribunal",
+      "hook": "The Gauhati High Court directed a Foreigners Tribunal to refrain from manufacturing evidence contrary to the official record.",
       "headlineOnly": false,
       "paper": "GS-2",
       "tags": [],
       "priority": "must-read",
       "readMins": 2,
-      "syllabus": "GS-2 · International Relations & Multilateralism",
+      "syllabus": "GS-2 · Judiciary",
+      "publishedLabel": "23 Dec, 09:41 AM IST",
+      "publishedIso": "2026-12-23T09:41:37+05:30",
+      "score": 33,
+      "sources": [
+        {
+          "code": "TH",
+          "label": "The Hindu · National",
+          "url": "https://www.thehindu.com/news/national/assam/refrain-from-manufacturing-evidence-contrary-to-record-gauhati-high-court-to-foreigners-tribunal/article71845661.ece"
+        }
+      ],
+      "bullets": [
+        "The High Court rejected the tribunal's claim that a woman admitted her parents entered India from Bangladesh after 1971.",
+        "The court pulled up the tribunal for recording observations not supported by the actual cross-examination."
+      ],
+      "why": "Important for understanding judicial oversight over quasi-judicial bodies like Foreigners Tribunals.",
+      "prelimsHook": "Foreigners Tribunals are quasi-judicial bodies set up under the Foreigners (Tribunals) Order, 1964.",
+      "prelims": [
+        {
+          "k": "Statute",
+          "v": "Foreigners Act, 1946"
+        }
+      ],
+      "mainsQ": "Examine the role and functioning of Foreigners Tribunals in adjudicating citizenship disputes in India.",
+      "keywords": [
+        "Gauhati High Court",
+        "Foreigners Tribunal",
+        "Citizenship"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "997567b68dfd",
+      "v": 2,
+      "title": "Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system",
+      "hook": "Kuwait intercepted a missile attack as regional tensions involving Iran and the U.S. intensified.",
+      "headlineOnly": false,
+      "paper": "GS-2",
+      "tags": [],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-2 · International Relations",
+      "publishedLabel": "22 Dec, 08:55 AM IST",
+      "publishedIso": "2026-12-22T08:55:24+05:30",
+      "score": 31,
+      "sources": [
+        {
+          "code": "TH",
+          "label": "The Hindu · International",
+          "url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece"
+        },
+        {
+          "code": "IE",
+          "label": "Indian Express · World",
+          "url": "https://indianexpress.com/article/world/iran-struck-us-patriot-system-kuwait-airbase-attack-war-gulf-tension-latest-11015638/"
+        }
+      ],
+      "bullets": [
+        "Kuwait intercepted a missile after Iran's Guards stated they targeted a U.S. Patriot system.",
+        "The conflict escalated following U.S.-Israeli strikes on Iran, placing Gulf states in the crossfire."
+      ],
+      "why": "Important for tracking West Asian geopolitics and the security of Indian diaspora and energy supplies in the Gulf.",
+      "prelimsHook": "Geography / Map: Kuwait",
+      "prelims": [
+        {
+          "k": "Geography / Map: Kuwait",
+          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
+        }
+      ],
+      "mainsQ": "Analyze the implications of escalating conflicts in West Asia for India's strategic and economic interests.",
+      "keywords": [
+        "Kuwait",
+        "Iran",
+        "Missile Attack",
+        "West Asia"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "52842e43aee2",
+      "v": 2,
+      "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+      "hook": "Donald Trump met Israeli Prime Minister Eisenkot, stating they have no immediate plan for new military action against Iran.",
+      "headlineOnly": false,
+      "paper": "GS-2",
+      "tags": [],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-2 · International Relations",
       "publishedLabel": "23 Dec, 06:59 AM IST",
       "publishedIso": "2026-12-23T06:59:49+05:30",
-      "score": 18,
+      "score": 30,
       "sources": [
         {
           "code": "TH",
@@ -262,94 +371,20 @@
         }
       ],
       "bullets": [
-        "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated the Republican President."
+        "The meeting involved US President Donald Trump and Israeli Prime Minister Eisenkot.",
+        "They indicated no immediate plan for new military action against Iran."
       ],
-      "why": "",
-      "prelimsHook": "",
+      "why": "Relevant for West Asian geopolitics and international diplomatic relations.",
+      "prelimsHook": "West Asia remains a strategically critical region for global energy security and international relations.",
       "prelims": [],
-      "mainsQ": "",
+      "mainsQ": "Analyze the geopolitical implications of US-Israel strategic engagements in West Asia, particularly concerning Iran.",
       "keywords": [
-        "Iran",
-        "Israel"
-      ]
-    },
-    {
-      "id": "6e965408c71d",
-      "v": 2,
-      "title": "A case for shifting agriculture to the Concurrent List",
-      "hook": "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food inflation, rural livelihoods,…",
-      "headlineOnly": false,
-      "paper": "GS-3",
-      "tags": [
-        "Prelims"
+        "Trump",
+        "Eisenkot",
+        "Israel",
+        "Iran"
       ],
-      "priority": "must-read",
-      "readMins": 2,
-      "syllabus": "GS-3 · Agriculture & Rural Economy",
-      "publishedLabel": "22 Dec, 08:16 AM IST",
-      "publishedIso": "2026-12-22T08:16:33+05:30",
-      "score": 18,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · Sci-Tech",
-          "url": "https://www.thehindu.com/opinion/op-ed/a-case-forshifting-agricultureto-the-concurrent-list/article71842589.ece"
-        }
-      ],
-      "bullets": [
-        "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food inflation, rural livelihoods, and nutritional security."
-      ],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
-      "keywords": [
-        "Concurrent List",
-        "Inflation",
-        "Trade",
-        "Agriculture"
-      ]
-    },
-    {
-      "id": "a9808780bf96",
-      "v": 2,
-      "title": "Not a molehill: on what constitutes the Aravalli",
-      "hook": "What constitutes the Aravalli has implications for the environment.",
-      "headlineOnly": false,
-      "paper": "GS-3",
-      "tags": [
-        "Editorial",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "readMins": 2,
-      "syllabus": "GS-3 · Environment, Ecology & Climate Change",
-      "publishedLabel": "22 Dec, 07:44 AM IST",
-      "publishedIso": "2026-12-22T07:44:59+05:30",
-      "score": 18,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece"
-        }
-      ],
-      "bullets": [
-        "What constitutes the Aravalli has implications for the environment."
-      ],
-      "why": "",
-      "prelimsHook": "Geography / Map: Aravalli",
-      "prelims": [
-        {
-          "k": "Geography / Map: Aravalli",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
-        }
-      ],
-      "mainsQ": "",
-      "keywords": [
-        "Aravalli",
-        "Environment"
-      ]
+      "aiEnriched": true
     },
     {
       "id": "8db36997ce52",
@@ -358,15 +393,13 @@
       "hook": "",
       "headlineOnly": true,
       "paper": "GS-3",
-      "tags": [
-        "Prelims"
-      ],
+      "tags": [],
       "priority": "good",
       "readMins": 1,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
+      "syllabus": "GS-3 · Economy & Budget",
       "publishedLabel": "22 Dec, 11:02 PM IST",
       "publishedIso": "2026-12-22T23:02:31+05:30",
-      "score": 17,
+      "score": 29,
       "sources": [
         {
           "code": "TH",
@@ -375,26 +408,27 @@
         }
       ],
       "bullets": [],
-      "why": "",
-      "prelimsHook": "Institution: RBI",
+      "why": "Relevant for questions on monetary management, forex reserves, and central bank policies.",
+      "prelimsHook": "Foreign exchange reserves are managed by the Reserve Bank of India.",
       "prelims": [
         {
-          "k": "Institution: RBI",
-          "v": "Revise constitutional vs. statutory status, parent ministry, mandate, and composition."
+          "k": "Institution",
+          "v": "Reserve Bank of India"
         }
       ],
-      "mainsQ": "",
+      "mainsQ": "Explain the significance of foreign exchange reserves for an emerging economy like India and discuss the challenges in managing them.",
       "keywords": [
-        "Rbi",
-        "Forex",
-        "Bank"
-      ]
+        "RBI",
+        "Forex Reserves",
+        "Rupee"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "69f10075fa9a",
       "v": 2,
       "title": "Kiren Rijiju says Banking Reforms Bill to be referred to Standing Committee after Opposition’s demand",
-      "hook": "Parliamentary Affairs Minister said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026 and it would also be discussed in the…",
+      "hook": "The Banking Reforms Bill will be referred to a Parliamentary Standing Committee following demands from the opposition.",
       "headlineOnly": false,
       "paper": "GS-2",
       "tags": [
@@ -402,10 +436,10 @@
       ],
       "priority": "good",
       "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Parliament & Legislatures",
       "publishedLabel": "23 Dec, 12:19 PM IST",
       "publishedIso": "2026-12-23T12:19:22+05:30",
-      "score": 16,
+      "score": 28,
       "sources": [
         {
           "code": "TH",
@@ -414,48 +448,24 @@
         }
       ],
       "bullets": [
-        "Parliamentary Affairs Minister said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026 and it would also be discussed in the Rajya Sabha through a calling attention motion or another appropriate parliamentary procedure."
+        "The Parliamentary Affairs Minister announced the decision to refer the bill to a standing committee.",
+        "The government also agreed to discuss issues concerning Adivasis in both houses of Parliament."
       ],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
-      "keywords": [
-        "Lok Sabha",
-        "Rajya Sabha",
-        "Bill"
-      ]
-    },
-    {
-      "id": "3d6f501fc3a8",
-      "v": 2,
-      "title": "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
-      "hook": "",
-      "headlineOnly": true,
-      "paper": "GS-2",
-      "tags": [],
-      "priority": "good",
-      "readMins": 1,
-      "syllabus": "GS-2 · Social Justice, Welfare & Governance",
-      "publishedLabel": "22 Dec, 12:53 PM IST",
-      "publishedIso": "2026-12-22T12:53:42+05:30",
-      "score": 13,
-      "sources": [
+      "why": "Useful for understanding the legislative process and the role of parliamentary committees.",
+      "prelimsHook": "Parliamentary Standing Committees examine bills and matters referred to them.",
+      "prelims": [
         {
-          "code": "IE",
-          "label": "Indian Express · India",
-          "url": "https://indianexpress.com/article/india/kiren-rijiju-lok-sabha-tribal-issues-parliament-debate-stalemate-opposition-congress-11016164/"
+          "k": "Body",
+          "v": "Parliamentary Standing Committee"
         }
       ],
-      "bullets": [],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
+      "mainsQ": "Discuss the role of Parliamentary Standing Committees in ensuring detailed scrutiny of legislative measures.",
       "keywords": [
-        "Lok Sabha",
-        "Tribal"
-      ]
+        "Banking Reforms Bill",
+        "Standing Committee",
+        "Parliament"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2dba55d94dc5",
@@ -469,10 +479,10 @@
       ],
       "priority": "good",
       "readMins": 1,
-      "syllabus": "GS-1 · Geography & Geophysical Phenomena",
+      "syllabus": "GS-1 · Geography & Disasters",
       "publishedLabel": "23 Dec, 09:35 AM IST",
       "publishedIso": "2026-12-23T09:35:35+05:30",
-      "score": 11,
+      "score": 27,
       "sources": [
         {
           "code": "IE",
@@ -481,139 +491,16 @@
         }
       ],
       "bullets": [],
-      "why": "",
+      "why": "Important for understanding monsoon dynamics and agricultural vulnerability in India.",
       "prelimsHook": "",
       "prelims": [],
-      "mainsQ": "",
+      "mainsQ": "Examine the implications of erratic monsoon patterns on India's food security and rural economy.",
       "keywords": [
-        "Monsoon"
-      ]
-    },
-    {
-      "id": "02390d47c1a0",
-      "v": 2,
-      "title": "Why Anthropic wants binding AI safety rules — and what India should consider",
-      "hook": "",
-      "headlineOnly": true,
-      "paper": "GS-3",
-      "tags": [
-        "Explained"
+        "monsoon",
+        "agriculture",
+        "climate"
       ],
-      "priority": "good",
-      "readMins": 1,
-      "syllabus": "GS-3 · Science, Technology & Innovation",
-      "publishedLabel": "23 Dec, 06:00 AM IST",
-      "publishedIso": "2026-12-23T06:00:25+05:30",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · Explained",
-          "url": "https://indianexpress.com/article/explained/explained-ai/ai-agents-models-safeguards-anthropic-india-regulaion-11016866/"
-        }
-      ],
-      "bullets": [],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
-      "keywords": [
-        "Ai"
-      ]
-    },
-    {
-      "id": "eeddbca20eda",
-      "v": 2,
-      "title": "Foreigners in India can no longer join protests against the State. What new rules say",
-      "hook": "",
-      "headlineOnly": true,
-      "paper": "GS-2",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "good",
-      "readMins": 1,
-      "syllabus": "GS-2 · Polity, Governance & International Relations",
-      "publishedLabel": "22 Dec, 02:19 PM IST",
-      "publishedIso": "2026-12-22T14:19:22+05:30",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · Explained",
-          "url": "https://indianexpress.com/article/explained/mha-new-immigration-rules-foreigners-protests-india-11016288/"
-        }
-      ],
-      "bullets": [],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
-      "keywords": [
-        "Foreigner"
-      ]
-    },
-    {
-      "id": "bbb67d0e1c90",
-      "v": 2,
-      "title": "In 5 years, 21,000 GST evasion cases of Rs 3.24 lakh cr booked against companies",
-      "hook": "",
-      "headlineOnly": true,
-      "paper": "GS-3",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "good",
-      "readMins": 1,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
-      "publishedLabel": "23 Dec, 08:25 AM IST",
-      "publishedIso": "2026-12-23T08:25:29+05:30",
-      "score": 10,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · Economy",
-          "url": "https://indianexpress.com/article/business/gst-evasion-cases-india-infosys-nhai-gaming-firms-rajya-sabha-data-11017320/"
-        }
-      ],
-      "bullets": [],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
-      "keywords": [
-        "Gst"
-      ]
-    },
-    {
-      "id": "e5d0a22899a8",
-      "v": 2,
-      "title": "RS passes Bill to protect unauthorised developments in Delhi from punitive action",
-      "hook": "",
-      "headlineOnly": true,
-      "paper": "GS-2",
-      "tags": [],
-      "priority": "good",
-      "readMins": 1,
-      "syllabus": "GS-2 · Polity, Governance & International Relations",
-      "publishedLabel": "23 Dec, 07:46 AM IST",
-      "publishedIso": "2026-12-23T07:46:43+05:30",
-      "score": 10,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · India",
-          "url": "https://indianexpress.com/article/india/rs-passes-bill-to-protect-unauthorised-developments-in-delhi-from-punitive-action-11017200/"
-        }
-      ],
-      "bullets": [],
-      "why": "",
-      "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
-      "keywords": [
-        "Bill"
-      ]
+      "aiEnriched": true
     },
     {
       "id": "c524f5c5e495",
@@ -625,10 +512,10 @@
       "tags": [],
       "priority": "good",
       "readMins": 1,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
+      "syllabus": "GS-3 · Economy & Budget",
       "publishedLabel": "22 Dec, 07:46 PM IST",
       "publishedIso": "2026-12-22T19:46:44+05:30",
-      "score": 10,
+      "score": 26,
       "sources": [
         {
           "code": "IE",
@@ -637,13 +524,97 @@
         }
       ],
       "bullets": [],
-      "why": "",
+      "why": "Important for understanding foreign portfolio investment regulations and capital market reforms by SEBI.",
       "prelimsHook": "",
-      "prelims": [],
-      "mainsQ": "",
+      "prelims": [
+        {
+          "k": "SEBI",
+          "v": "Established as a statutory body under the Securities and Exchange Board of India Act, 1992"
+        }
+      ],
+      "mainsQ": "Examine the role of SEBI in regulating foreign investments and ensuring ease of doing business in Indian capital markets.",
       "keywords": [
-        "Sebi"
-      ]
+        "Sebi",
+        "foreign investors",
+        "disclosures"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bbb67d0e1c90",
+      "v": 2,
+      "title": "In 5 years, 21,000 GST evasion cases of Rs 3.24 lakh cr booked against companies",
+      "hook": "",
+      "headlineOnly": true,
+      "paper": "GS-3",
+      "tags": [],
+      "priority": "good",
+      "readMins": 1,
+      "syllabus": "GS-3 · Economy & Budget",
+      "publishedLabel": "23 Dec, 08:25 AM IST",
+      "publishedIso": "2026-12-23T08:25:29+05:30",
+      "score": 22,
+      "sources": [
+        {
+          "code": "IE",
+          "label": "Indian Express · Economy",
+          "url": "https://indianexpress.com/article/business/gst-evasion-cases-india-infosys-nhai-gaming-firms-rajya-sabha-data-11017320/"
+        }
+      ],
+      "bullets": [],
+      "why": "Relevant for studying tax administration, GST enforcement, and fiscal health.",
+      "prelimsHook": "",
+      "prelims": [
+        {
+          "k": "Enactment",
+          "v": "Goods and Services Tax was introduced via the 101st Constitutional Amendment Act, 2016"
+        }
+      ],
+      "mainsQ": "Analyze the challenges in GST compliance and enforcement in India.",
+      "keywords": [
+        "GST",
+        "evasion",
+        "companies"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e5d0a22899a8",
+      "v": 2,
+      "title": "RS passes Bill to protect unauthorised developments in Delhi from punitive action",
+      "hook": "",
+      "headlineOnly": true,
+      "paper": "GS-2",
+      "tags": [],
+      "priority": "good",
+      "readMins": 1,
+      "syllabus": "GS-2 · Polity & Constitution",
+      "publishedLabel": "23 Dec, 07:46 AM IST",
+      "publishedIso": "2026-12-23T07:46:43+05:30",
+      "score": 22,
+      "sources": [
+        {
+          "code": "IE",
+          "label": "Indian Express · India",
+          "url": "https://indianexpress.com/article/india/rs-passes-bill-to-protect-unauthorised-developments-in-delhi-from-punitive-action-11017200/"
+        }
+      ],
+      "bullets": [],
+      "why": "Relevant for understanding urban governance and legislative measures in the National Capital Territory of Delhi.",
+      "prelimsHook": "",
+      "prelims": [
+        {
+          "k": "Governance of Delhi",
+          "v": "Article 239AA of the Constitution provides special provisions for Delhi"
+        }
+      ],
+      "mainsQ": "Discuss the issues surrounding unauthorized developments and urban planning in metropolitan cities of India.",
+      "keywords": [
+        "Delhi",
+        "unauthorized developments",
+        "Rajya Sabha"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "dd693996086f",
@@ -651,16 +622,16 @@
       "title": "India’s fertility success story cannot leave adolescent girls behind",
       "hook": "",
       "headlineOnly": true,
-      "paper": "GS-1",
+      "paper": "GS-2",
       "tags": [
         "Editorial"
       ],
       "priority": "good",
       "readMins": 1,
-      "syllabus": "GS-1 · Indian Society & Demographics",
+      "syllabus": "GS-2 · Social Justice & Welfare",
       "publishedLabel": "22 Dec, 05:43 PM IST",
       "publishedIso": "2026-12-22T17:43:19+05:30",
-      "score": 10,
+      "score": 22,
       "sources": [
         {
           "code": "IE",
@@ -669,13 +640,84 @@
         }
       ],
       "bullets": [],
-      "why": "",
+      "why": "Relevant for women empowerment and demographic dividend questions in General Studies Paper I and II.",
+      "prelimsHook": "Adolescent health and fertility trends are tracked via NFHS and National Health Mission frameworks.",
+      "prelims": [],
+      "mainsQ": "Examine the importance of addressing the needs of adolescent girls in sustaining India's demographic transition.",
+      "keywords": [
+        "Fertility",
+        "Adolescent Girls",
+        "Demographic Dividend"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c1f026a47e80",
+      "v": 2,
+      "title": "The delimitation debate has a missing constituency — the youth",
+      "hook": "",
+      "headlineOnly": true,
+      "paper": "GS-2",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "good",
+      "readMins": 1,
+      "syllabus": "GS-2 · Polity & Constitution",
+      "publishedLabel": "22 Dec, 06:48 AM IST",
+      "publishedIso": "2026-12-22T06:48:14+05:30",
+      "score": 22,
+      "sources": [
+        {
+          "code": "IE",
+          "label": "Indian Express · Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/the-delimitation-debate-has-a-missing-constituency-the-youth-11015584/"
+        }
+      ],
+      "bullets": [],
+      "why": "Relevant for understanding federal representation and constituency reorganisation issues in Indian Polity.",
+      "prelimsHook": "Delimitation Commission is a statutory body set up under the Delimitation Commission Act.",
+      "prelims": [],
+      "mainsQ": "Analyze the implications of the upcoming delimitation exercise on federal representation and regional equity in India.",
+      "keywords": [
+        "Delimitation",
+        "Youth",
+        "Federalism"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3d6f501fc3a8",
+      "v": 2,
+      "title": "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
+      "hook": "",
+      "headlineOnly": true,
+      "paper": "GS-2",
+      "tags": [],
+      "priority": "good",
+      "readMins": 1,
+      "syllabus": "GS-2 · Governance",
+      "publishedLabel": "22 Dec, 12:53 PM IST",
+      "publishedIso": "2026-12-22T12:53:42+05:30",
+      "score": 21,
+      "sources": [
+        {
+          "code": "IE",
+          "label": "Indian Express · India",
+          "url": "https://indianexpress.com/article/india/kiren-rijiju-lok-sabha-tribal-issues-parliament-debate-stalemate-opposition-congress-11016164/"
+        }
+      ],
+      "bullets": [],
+      "why": "Routine political news with negligible exam significance.",
       "prelimsHook": "",
       "prelims": [],
-      "mainsQ": "",
+      "mainsQ": "Discuss the institutional mechanisms available for addressing tribal issues in India.",
       "keywords": [
-        "Fertility"
-      ]
+        "Lok Sabha",
+        "tribal issues",
+        "government"
+      ],
+      "aiEnriched": true
     }
   ]
 }
