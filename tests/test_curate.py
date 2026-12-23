@@ -75,10 +75,10 @@ class NewspaperOnlyTests(unittest.TestCase):
 
     def test_ai_triage_metadata_only_never_rewrites_prose(self):
         a = fc.score_article(make_item("Parliament passes banking reform Bill", "Passed in the Lok Sabha after debate.", code="TH", n=1, section="Editorial"))
-        b = fc.score_article(make_item("House clears key banking reform Bill", None, code="IE", n=2, section="Editorial"))
+        b = fc.score_article(make_item("Lower House clears credit supervision overhaul", None, code="IE", n=2, section="Editorial"))
         c = fc.score_article(make_item("Local civic body holds routine meeting", None, code="TH", n=3, section="Editorial"))
         clusters = fc.deduplicate_and_merge([a, b, c])
-        by_url = {cl["primary"]["sources"][0]["url"] if "sources" in cl["primary"] else cl["primary"]["url"]: cl["primary"]["id"] for cl in clusters}
+        self.assertEqual(len(clusters), 3)
         id_a = next(cl["primary"]["id"] for cl in clusters if cl["primary"]["url"].endswith("article1.ece"))
         id_b = next(cl["primary"]["id"] for cl in clusters if "story-1000002" in cl["primary"]["url"])
         id_c = next(cl["primary"]["id"] for cl in clusters if cl["primary"]["url"].endswith("article3.ece"))
