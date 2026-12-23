@@ -1,12 +1,12 @@
 {
-  "editionLabel": "Live · 23 Dec 2026, 12:26 PM IST",
+  "editionLabel": "Live · 23 Dec 2026, 01:18 PM IST",
   "editionDate": "2026-12-23",
-  "generatedAt": "2026-12-23T12:26:47.503702+05:30",
-  "generated_at_ist": "23 Dec 2026, 12:26 PM IST",
-  "updatedTimeIst": "12:26 PM IST",
-  "enrichment_mode": "rules",
-  "enrichment_model": "",
-  "aiEnriched": false,
+  "generatedAt": "2026-12-23T13:18:39.769807+05:30",
+  "generated_at_ist": "23 Dec 2026, 01:18 PM IST",
+  "updatedTimeIst": "1:18 PM IST",
+  "enrichment_mode": "ai",
+  "enrichment_model": "gemini-3.5-flash-lite",
+  "aiEnriched": true,
   "sources": [
     "The Hindu",
     "The Indian Express"
@@ -17,27 +17,27 @@
     "mergedDuplicates": 6,
     "withTheHindu": 16,
     "withIndianExpress": 16,
-    "ieDirectResolved": 14,
+    "ieDirectResolved": 16,
     "ieGnewsAttempted": 16,
-    "aiEnriched": 0,
-    "ruleFallback": 26,
+    "aiEnriched": 26,
+    "ruleFallback": 0,
     "byPaper": {
-      "GS-2": 17,
-      "GS-3": 8,
+      "GS-2": 18,
+      "GS-3": 7,
       "GS-1": 1
     }
   },
-  "note": "Curated exclusively from official The Hindu & The Indian Express feeds using rule-based UPSC syllabus triage. No paywalled text is scraped — tap source badges to read full articles.",
+  "note": "Curated exclusively from official The Hindu & The Indian Express feeds using AI-enriched UPSC triage. No paywalled text is scraped — tap source badges to read full articles.",
   "briefs": [
     {
       "id": "a575bfbf7df0",
       "title": "Government agrees to debate on tribal protests in Parliament",
-      "hook": "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine…",
+      "hook": "Government agrees to parliamentary debate on tribal protests.",
       "paper": "GS-2",
       "tags": [],
       "priority": "must-read",
       "readMins": 3,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Parliament and State Legislatures—Structure, Functioning, Conduct of Business & Powers",
       "publishedLabel": "23 Dec, 10:45 AM IST",
       "publishedIso": "2026-12-23T10:45:15+05:30",
       "score": 25,
@@ -54,30 +54,40 @@
         }
       ],
       "bullets": [
-        "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine tragedy not accepted.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Covered by both The Hindu and The Indian Express — compare institutional framing and arguments across both original links."
+        "Lok Sabha and Rajya Sabha scheduled to take up the issue of tribal protests for discussion.",
+        "Opposition had pressed for parliamentary intervention on regional issues like SIR and Asansol coal mines.",
+        "Reflects the role of legislative accountability and discussion on matters concerning marginalized communities."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Crucial for understanding parliamentary democracy, opposition rights, and legislative mechanisms used to address social unrest.",
+      "prelimsHook": "Parliamentary Procedures & Sessions",
+      "prelims": [
+        {
+          "k": "Constitutional Provision",
+          "v": "Articles 85-122 dealing with Parliament"
+        },
+        {
+          "k": "Key Instrument",
+          "v": "Short duration discussion / Call attention motion"
+        }
+      ],
+      "mainsQ": "Examine the significance of parliamentary debates in addressing socio-economic grievances and maintaining executive accountability.",
       "keywords": [
-        "Parliament",
-        "Lok Sabha",
-        "Rajya Sabha",
-        "Tribal"
-      ]
+        "Parliamentary Debate",
+        "Tribal Protests",
+        "Executive Accountability",
+        "Legislative Procedures"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "52842e43aee2",
       "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-      "hook": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to…",
+      "hook": "US leadership meets Israeli PM Eisenkot regarding military strategy against Iran.",
       "paper": "GS-2",
       "tags": [],
       "priority": "must-read",
       "readMins": 3,
-      "syllabus": "GS-2 · International Relations & Multilateralism",
+      "syllabus": "GS-2 · Bilateral, Regional and Global Groupings and Agreements involving India and/or affecting ",
       "publishedLabel": "23 Dec, 06:59 AM IST",
       "publishedIso": "2026-12-23T06:59:49+05:30",
       "score": 18,
@@ -90,34 +100,46 @@
         {
           "code": "IE",
           "label": "Indian Express · World",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORk9zWWNfNF9NMTZIbTZIbkcyTzV5RXVtdVdBazM5TmZVbThvcjdLZ2h6RHNVSmNEaEk1UlBBNkdBdk1qUG1sem41ckwwWk1iVWltc2l6NU5NVDdZbGo5MFRpOUlDWDNMcXYzM1JjbDBmenRCZGhaZFB3eWx6eG9LT2RyTVctMUc4QWR2U2pxdFRXd2QxRV9fVjRLMHBISzFKMjd6eThRaXBZMlFYTFh2bFhJa2ljaEl50gG_AUFVX3lxTFAwS19mNVZNQ2NpSzRENWh6bnotb3RDSF9jaG9RckYxajVhdm1RQy1tTjU4aHBTS2NMTGpnN0paZTFDNHhaanVYREkySW1pN0p6dDdKcEtlRWpwU3dyNHYxYTRCZFFtVDUzX0JjNi15Tm5wVmQwM2Q0MklER0hYNkUxQ3cxTEZtcUpKeDBFNGt1ZjFRVnBXNnQzWTVOV2o3aWNOTlVPVjJueGVCU1JnaFo5LVFpbnJZYVlYRjdab2Zj?oc=5"
+          "url": "https://indianexpress.com/article/world/iran-plan-donald-trump-meeting-israeli-prime-minister-gadi-eisenkot-11017315/"
         }
       ],
       "bullets": [
-        "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran.",
-        "Syllabus anchor: GS-2 · International Relations & Multilateralism.",
-        "Covered by both The Hindu and The Indian Express — compare institutional framing and arguments across both original links."
+        "US President and Israel's PM Eisenkot held discussions on West Asian security dynamics.",
+        "Statements indicate alignment on avoiding immediate large-scale military escalation against Iran.",
+        "Highlights diplomatic shifts and alliance management in the Middle East."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (International Relations & Multilateralism) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Important for analyzing West Asian geopolitics, global security architecture, and US-Israel strategic coordination.",
+      "prelimsHook": "West Asian Geopolitics & Major States",
+      "prelims": [
+        {
+          "k": "Key Region",
+          "v": "Middle East / West Asia"
+        },
+        {
+          "k": "Strategic Focus",
+          "v": "Iran-Israel relations and deterrence"
+        }
+      ],
+      "mainsQ": "Discuss the implications of shifting diplomatic stances among West Asian powers on regional stability and global energy security.",
       "keywords": [
+        "West Asia",
+        "US-Israel Relations",
         "Iran",
-        "Israel"
-      ]
+        "Geopolitics"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "24ec5cb9ebc2",
       "title": "Why Chhattisgarh’s tribals stormed the Assembly: The 15 demands behind the protest",
-      "hook": "Sarva Adivasi Samaj office-bearers say deadlock with State govt. persists, threaten economic blockade and ‘jail bharo’ stir if arrested tribal leaders…",
+      "hook": "Chhattisgarh tribals storm Assembly outlining 15 core demands.",
       "paper": "GS-2",
       "tags": [
         "Explained"
       ],
       "priority": "must-read",
       "readMins": 3,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Welfare Schemes for Vulnerable Sections by the Centre and States and the Performance of t",
       "publishedLabel": "21 Dec, 06:17 AM IST",
       "publishedIso": "2026-12-21T06:17:18+05:30",
       "score": 16,
@@ -134,27 +156,40 @@
         }
       ],
       "bullets": [
-        "Sarva Adivasi Samaj office-bearers say deadlock with State govt. persists, threaten economic blockade and ‘jail bharo’ stir if arrested tribal leaders aren’t released and demands aren’t met.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Covered by both The Hindu and The Indian Express — compare institutional framing and arguments across both original links."
+        "Sarva Adivasi Samaj leads protests highlighting deep-seated socio-economic and land rights grievances.",
+        "Protesters threaten economic blockades and mass arrests if jailed tribal leaders are not released.",
+        "Exposes tensions around land alienation, tribal autonomy, and Fifth Schedule implementation."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Essential for understanding tribal rights, internal security, and federal grievances concerning resource-rich states.",
+      "prelimsHook": "Fifth Schedule of the Indian Constitution",
+      "prelims": [
+        {
+          "k": "Constitutional Safeguard",
+          "v": "Fifth Schedule and Tribal Advisory Councils"
+        },
+        {
+          "k": "Body Involved",
+          "v": "Sarva Adivasi Samaj"
+        }
+      ],
+      "mainsQ": "Critically analyze the core demands of tribal movements in central India and suggest measures to bridge the developmental deficit.",
       "keywords": [
-        "Assembly"
-      ]
+        "Tribal Protests",
+        "Fifth Schedule",
+        "Chhattisgarh",
+        "Land Rights"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "47d245374f37",
       "title": "Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system",
-      "hook": "The conflict, which began with U.S.-Israeli strikes on Iran in late February, has seen the Gulf states caught in the crossfire, with American military…",
+      "hook": "Kuwait intercepts missile attack amid widening Middle East conflict.",
       "paper": "GS-3",
       "tags": [],
       "priority": "must-read",
       "readMins": 3,
-      "syllabus": "GS-3 · Internal Security & Defence",
+      "syllabus": "GS-3 · Security Challenges and their Management in Border Areas",
       "publishedLabel": "22 Dec, 08:55 AM IST",
       "publishedIso": "2026-12-22T08:55:24+05:30",
       "score": 15,
@@ -171,36 +206,42 @@
         }
       ],
       "bullets": [
-        "The conflict, which began with U.S.-Israeli strikes on Iran in late February, has seen the Gulf states caught in the crossfire, with American military facilities and energy installations on their territory targeted.",
-        "Syllabus anchor: GS-3 · Internal Security & Defence.",
-        "Covered by both The Hindu and The Indian Express — compare institutional framing and arguments across both original links."
+        "Gulf nations caught in the crossfire of escalating hostilities involving Iran and Western-aligned defense systems.",
+        "Demonstrates vulnerability of critical infrastructure and air defense mechanisms like US Patriot systems.",
+        "Underscores risks to global energy supplies and expatriate Indian diaspora in the Gulf."
       ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Geography / Map: Kuwait — Locate on map — note adjoining borders, water bodies, and ecological or strategic significance.",
+      "why": "Relevant for internal and external security, energy security, and the safety of the Indian diaspora in West Asia.",
+      "prelimsHook": "Patriot Missile System",
       "prelims": [
         {
-          "k": "Geography / Map: Kuwait",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
+          "k": "Defense System",
+          "v": "US Patriot Air Defense System"
+        },
+        {
+          "k": "Affected Region",
+          "v": "Gulf Cooperation Council (GCC) region"
         }
       ],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
+      "mainsQ": "Assess the strategic vulnerabilities of the Gulf region to escalating regional conflicts and its implications for India's economic security.",
       "keywords": [
-        "Iran",
-        "Missile",
-        "Energy"
-      ]
+        "Missile Attack",
+        "Gulf Security",
+        "Patriot System",
+        "Energy Security"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6ba0da63634d",
       "title": "Danger sign: on the law and order downslide in Punjab",
-      "hook": "The deteriorating law and order situation in Punjab is worrying",
+      "hook": "Editorial highlights deteriorating law and order situation in Punjab.",
       "paper": "GS-2",
       "tags": [
         "Editorial"
       ],
       "priority": "must-read",
       "readMins": 3,
-      "syllabus": "GS-2 · Polity, Governance & International Relations",
+      "syllabus": "GS-2 · Government Policies and Interventions for Development in various sectors and Issues arisi",
       "publishedLabel": "21 Dec, 03:05 PM IST",
       "publishedIso": "2026-12-21T15:05:03+05:30",
       "score": 14,
@@ -217,62 +258,40 @@
         }
       ],
       "bullets": [
-        "The deteriorating law and order situation in Punjab is worrying.",
-        "Syllabus anchor: GS-2 · Polity, Governance & International Relations.",
-        "Covered by both The Hindu and The Indian Express — compare institutional framing and arguments across both original links."
+        "Growing concerns over declining governance standards and public safety metrics in Punjab.",
+        "Emphasizes the need for robust institutional response to check criminal networks and social destabilization.",
+        "Highlights the intersection of border state security with internal governance parameters."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Polity, Governance & International Relations) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
-      "keywords": [
-        "Law And Order"
-      ]
-    },
-    {
-      "id": "f104d7797b0f",
-      "title": "Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3 per litre",
-      "hook": "The company cut petrol and diesel prices across its about 7,200 outlets as international benchmark rates have softened in recent weeks, sources with…",
-      "paper": "GS-3",
-      "tags": [],
-      "priority": "must-read",
-      "readMins": 3,
-      "syllabus": "GS-3 · Economy, Environment, Sci-Tech & Security",
-      "publishedLabel": "23 Dec, 08:23 AM IST",
-      "publishedIso": "2026-12-23T08:23:03+05:30",
-      "score": 11,
-      "sources": [
+      "why": "Important for analyzing internal security challenges in border states and the importance of effective policing.",
+      "prelimsHook": "Border State Security Challenges",
+      "prelims": [
         {
-          "code": "IE",
-          "label": "Indian Express · India",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcm1ReDBkbmlMcmNob1gxUEV3dEFPUGFnWVozNFpaX1A4N3dDYzhDbE1MNC1ldkNVbWpMS2JaUEc5TE1JZXJzaGFxc0lxc05zb2w3T0tEOVJXSFpsOHBvbkJaZEpYTjlMR29jQ3hLSFViNE8xQ3dIVkpPckRIUUtBVDgwb1RYREIta25nNml3WkhwLXZIUHBIczBtZlFXWVlRbFlJRmFoLWkwbmJxd2trdWpxMzNGS3ZaYUlzQm9OTnFQSHRpaE1GRUFCTTNrcDR3bVE?oc=5"
+          "k": "State",
+          "v": "Punjab"
         },
         {
-          "code": "TH",
-          "label": "The Hindu · Business",
-          "url": "https://www.thehindu.com/business/Industry/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece"
+          "k": "Core Theme",
+          "v": "Law and Order Management"
         }
       ],
-      "bullets": [
-        "The company cut petrol and diesel prices across its about 7,200 outlets as international benchmark rates have softened in recent weeks, sources with knowledge of the matter said",
-        "Covered by both The Hindu and The Indian Express — compare the editorial angle and factual framing across both links above."
-      ],
-      "why": "High-yield GS-3 material linking policy design with measurable data, regulatory mandates, ecological impact, or emerging technologies. Note statutory bodies, targets, and numbers for both Prelims and Mains.",
-      "prelims": [],
-      "mainsQ": "Examine the key drivers, trade-offs, and policy safeguards needed to address this economic, environmental, or technological issue in India. (150 words / 10 marks)",
+      "mainsQ": "Analyze the specific security challenges faced by border states like Punjab and suggest comprehensive administrative reforms.",
       "keywords": [
-        "Energy"
-      ]
+        "Law and Order",
+        "Punjab",
+        "Internal Security",
+        "Governance"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "eda14e8858df",
       "title": "Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27",
-      "hook": "Sheikh Hasina's announcement was heard in a video shared by the party in the same post. Her voice could be heard addressing a gathering, while…",
+      "hook": "Sheikh Hasina announces possible return to Bangladesh.",
       "paper": "GS-2",
       "tags": [],
       "priority": "must-read",
       "readMins": 3,
-      "syllabus": "GS-2 · International Relations & Multilateralism",
+      "syllabus": "GS-2 · India and its Neighborhood- Relations",
       "publishedLabel": "22 Dec, 10:41 AM IST",
       "publishedIso": "2026-12-22T10:41:41+05:30",
       "score": 11,
@@ -285,105 +304,44 @@
         {
           "code": "IE",
           "label": "Indian Express · World",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNnJmbGNCLWUtR29sbWUxUWh2ck44UGZTbDZtTWlVSklxSnFaRkVIamM2TnVCcmo4VFZsNDF1Y2FZczd1ZHpKTnFGNnRtTWtkQmd3aVEyRFVpa1VFNmVyeHIwVmpIY1ZJbVZlQzJJWldkalY0LXp1UkJfVmlkN01vdS1jQUFzZzJybDU4VVVMN0MxSGthSDU4MHFaUlpIM3E2ZEVTSdIBqwFBVV95cUxQdTgwTXlMYnJmdFJXOHR4M3ZQRldmQzV6ZU9fb2FmYm1fVzg0ZmRBNTdJa2ZZR2oxQV9KMHRMeW5YcGs0T3A0aFBDR1pRenJGai1vM3hNN0pGSlFCVzVyeEt1XzRZS3dnbVpGVGxSOW1jRGY5a0tiWHYzYVh6VnVrTTZnZFpsY09IcF9NQUpGc3BnOUhZa0piWGVYeDFRV1Q4d0FWekhCVFhkWkU?oc=5"
+          "url": "https://indianexpress.com/article/world/bangladesh-former-pm-sheikh-hasina-december-25-to-27-11015770/"
         }
       ],
       "bullets": [
-        "Sheikh Hasina's announcement was heard in a video shared by the party in the same post.",
-        "Her voice could be heard addressing a gathering, while supporters stood with party banners and raised slogans.",
-        "Syllabus anchor: GS-2 · International Relations & Multilateralism."
+        "Announcement made via video sharing political intent regarding return timelines.",
+        "Has direct bearings on political stability and democratic transitions in India's eastern neighborhood.",
+        "Carries strategic significance for bilateral relations between New Delhi and Dhaka."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Geography / Map: Bangladesh — Locate on map — note adjoining borders, water bodies, and ecological or strategic significance.",
+      "why": "Crucial for tracking neighborhood first policy, diplomatic developments, and political shifts in Bangladesh.",
+      "prelimsHook": "India-Bangladesh Relations",
       "prelims": [
         {
-          "k": "Geography / Map: Bangladesh",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
-        }
-      ],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
-      "keywords": [
-        "Bangladesh"
-      ]
-    },
-    {
-      "id": "04c986c10aea",
-      "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
-      "hook": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment…",
-      "paper": "GS-2",
-      "tags": [],
-      "priority": "must-read",
-      "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
-      "publishedLabel": "23 Dec, 01:15 AM IST",
-      "publishedIso": "2026-12-23T01:15:43+05:30",
-      "score": 32,
-      "sources": [
+          "k": "Neighbor",
+          "v": "Bangladesh"
+        },
         {
-          "code": "TH",
-          "label": "The Hindu · National",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece"
+          "k": "Key Figure",
+          "v": "Sheikh Hasina"
         }
       ],
-      "bullets": [
-        "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment Bill, 2026.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Read the original The Hindu (National) piece for full official data, statements, and context."
-      ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "mainsQ": "Discuss the implications of political transitions in Bangladesh for India's strategic and security interests in the eastern sector.",
       "keywords": [
-        "Constitution",
-        "Lok Sabha",
-        "Bill",
-        "Amendment"
-      ]
-    },
-    {
-      "id": "acc78af45f14",
-      "title": "Inside Rajasthan UCC Bill’s sweeping crackdown on live-in relationships",
-      "hook": "GS-2 · Polity, Governance & International Relations — The Indian Express Explained brief. Open original for full report.",
-      "paper": "GS-2",
-      "tags": [
-        "Explained"
+        "Bangladesh",
+        "Sheikh Hasina",
+        "Neighborhood Policy",
+        "Diplomacy"
       ],
-      "priority": "must-read",
-      "readMins": 3,
-      "syllabus": "GS-2 · Polity, Governance & International Relations",
-      "publishedLabel": "21 Dec, 06:54 AM IST",
-      "publishedIso": "2026-12-21T06:54:00+05:30",
-      "score": 15,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · Explained",
-          "url": "https://indianexpress.com/article/explained/explained-law/rajasthan-ucc-live-in-relationship-rules-registration-penalties-11012031/"
-        }
-      ],
-      "bullets": [
-        "Inside Rajasthan UCC Bill’s sweeping crackdown on live-in relationships",
-        "Syllabus anchor: GS-2 · Polity, Governance & International Relations.",
-        "Read the original The Indian Express (Explained) piece for full official data, statements, and context."
-      ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Polity, Governance & International Relations) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
-      "keywords": [
-        "Bill"
-      ]
+      "aiEnriched": true
     },
     {
       "id": "db5faed7db41",
       "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
-      "hook": "Speaking in the house, Chief Minister Hemant Soren asked BJP to give clarity that what would be the number of seats in Jharkhand and how many seat…",
+      "hook": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill.",
       "paper": "GS-2",
       "tags": [],
       "priority": "must-read",
       "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Parliament and State Legislatures—Structure, Functioning, Conduct of Business & Powers",
       "publishedLabel": "23 Dec, 01:57 AM IST",
       "publishedIso": "2026-12-23T01:57:05+05:30",
       "score": 25,
@@ -395,65 +353,89 @@
         }
       ],
       "bullets": [
-        "Speaking in the house, Chief Minister Hemant Soren asked BJP to give clarity that what would be the number of seats in Jharkhand and how many seat tribals and dalits will be getting.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Read the original The Hindu (National) piece for full official data, statements, and context."
+        "State assembly debates implications of the proposed constitutional amendment on local representation.",
+        "Chief Minister raises queries regarding seat distribution formulas for Jharkhand.",
+        "Highlights federal frictions and state-level legislative pushback against central constitutional amendments."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Relevant for understanding federalism, constitutional amendments, and legislative dynamics in state assemblies.",
+      "prelimsHook": "Constitutional Amendment Process",
+      "prelims": [
+        {
+          "k": "Constitutional Provision",
+          "v": "Article 368"
+        },
+        {
+          "k": "State",
+          "v": "Jharkhand"
+        }
+      ],
+      "mainsQ": "Examine the role of state legislatures in reviewing constitutional amendment bills that impact local political representation.",
       "keywords": [
-        "Constitution",
-        "Assembly",
-        "Bill",
-        "Amendment"
-      ]
+        "Constitutional Amendment",
+        "Jharkhand Assembly",
+        "Federalism",
+        "Legislative Power"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "adb647348fbd",
-      "title": "New Parliament building cost Rs 1,275 crore, Centre tells Rajya Sabha",
-      "hook": "GS-2 · Federalism, Legislature & Constitutional Bodies — The Indian Express India brief. Open original for full report.",
+      "id": "acc78af45f14",
+      "title": "Inside Rajasthan UCC Bill’s sweeping crackdown on live-in relationships",
+      "hook": "Rajasthan UCC Bill introduces stringent regulations on live-in relationships.",
       "paper": "GS-2",
-      "tags": [],
+      "tags": [
+        "Explained"
+      ],
       "priority": "must-read",
-      "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
-      "publishedLabel": "21 Dec, 10:23 PM IST",
-      "publishedIso": "2026-12-21T22:23:24+05:30",
-      "score": 14,
+      "readMins": 3,
+      "syllabus": "GS-2 · Separation of Powers between various organs Dispute Redressal Mechanisms and Institutions",
+      "publishedLabel": "21 Dec, 06:54 AM IST",
+      "publishedIso": "2026-12-21T06:54:00+05:30",
+      "score": 15,
       "sources": [
         {
           "code": "IE",
-          "label": "Indian Express · India",
-          "url": "https://indianexpress.com/article/india/new-parliament-building-cost-1275-crore-govt-rajya-sabha-mp-housing-plan-11015529/"
+          "label": "Indian Express · Explained",
+          "url": "https://indianexpress.com/article/explained/explained-law/rajasthan-ucc-live-in-relationship-rules-registration-penalties-11012031/"
         }
       ],
       "bullets": [
-        "New Parliament building cost Rs 1,275 crore, Centre tells Rajya Sabha",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Read the original The Indian Express (India) piece for full official data, statements, and context."
+        "Proposes sweeping registration and regulatory compliance mechanisms for live-in couples.",
+        "Raises significant civil liberty, privacy, and personal law debates.",
+        "Reflects legislative trends at the state level regarding Uniform Civil Code initiatives."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Crucial for understanding individual rights, privacy jurisprudence under Article 21, and state-level legislative interventions.",
+      "prelimsHook": "Uniform Civil Code (UCC)",
+      "prelims": [
+        {
+          "k": "Constitutional Directive",
+          "v": "Article 44 (DPSP)"
+        },
+        {
+          "k": "State",
+          "v": "Rajasthan"
+        }
+      ],
+      "mainsQ": "Critically examine the constitutional validity and social implications of state-level enactments regulating personal relationships under the ambit of UCC.",
       "keywords": [
-        "Parliament",
-        "Rajya Sabha"
-      ]
+        "Uniform Civil Code",
+        "Live-in Relationships",
+        "Right to Privacy",
+        "Rajasthan"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "51a4b3ee5f0a",
       "title": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
-      "hook": "Nominated members should not be allowed to subvert popular mandate",
+      "hook": "Editorial critiques J&K Assembly and Lieutenant Governor's nominations.",
       "paper": "GS-2",
       "tags": [
         "Editorial"
       ],
       "priority": "must-read",
       "readMins": 3,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Parliament and State Legislatures—Structure, Functioning, Conduct of Business & Powers",
       "publishedLabel": "22 Dec, 08:01 AM IST",
       "publishedIso": "2026-12-22T08:01:42+05:30",
       "score": 23,
@@ -465,72 +447,89 @@
         }
       ],
       "bullets": [
-        "Nominated members should not be allowed to subvert popular mandate.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Read the original The Hindu (Editorial) piece for full official data, statements, and context."
+        "Warns against the misuse of nominated members to alter the balance of legislative power.",
+        "Emphasizes that nominations should not subvert the direct democratic mandate of the electorate.",
+        "Brings focus back to separation of powers and the role of the Lieutenant Governor."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Geography / Map: J&K — Locate on map — note adjoining borders, water bodies, and ecological or strategic significance.",
+      "why": "Essential for understanding constitutional norms, executive-legislative relations, and democratic integrity in union territories.",
+      "prelimsHook": "Lieutenant Governor Nominations in UTs",
       "prelims": [
         {
-          "k": "Geography / Map: J&K",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
+          "k": "UT",
+          "v": "Jammu and Kashmir"
+        },
+        {
+          "k": "Constitutional Office",
+          "v": "Lieutenant Governor"
         }
       ],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "mainsQ": "Analyze the constitutional propriety of nominated members in legislative bodies and its impact on representative democracy.",
       "keywords": [
-        "Governor",
+        "J&K Assembly",
         "Lieutenant Governor",
-        "Assembly",
-        "Nominations"
-      ]
+        "Nominations",
+        "Democratic Mandate"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "3d6f501fc3a8",
-      "title": "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
-      "hook": "GS-2 · Social Justice, Welfare & Governance — The Indian Express India brief. Open original for full report.",
+      "id": "adb647348fbd",
+      "title": "New Parliament building cost Rs 1,275 crore, Centre tells Rajya Sabha",
+      "hook": "Centre informs Rajya Sabha that the new Parliament building cost Rs 1,275 crore.",
       "paper": "GS-2",
       "tags": [],
       "priority": "must-read",
       "readMins": 2,
-      "syllabus": "GS-2 · Social Justice, Welfare & Governance",
-      "publishedLabel": "22 Dec, 12:53 PM IST",
-      "publishedIso": "2026-12-22T12:53:42+05:30",
-      "score": 13,
+      "syllabus": "GS-2 · Parliament and State Legislatures—Structure, Functioning, Conduct of Business & Powers",
+      "publishedLabel": "21 Dec, 10:23 PM IST",
+      "publishedIso": "2026-12-21T22:23:24+05:30",
+      "score": 14,
       "sources": [
         {
           "code": "IE",
           "label": "Indian Express · India",
-          "url": "https://indianexpress.com/article/india/kiren-rijiju-lok-sabha-tribal-issues-parliament-debate-stalemate-opposition-congress-11016164/"
+          "url": "https://indianexpress.com/article/india/new-parliament-building-cost-1275-crore-govt-rajya-sabha-mp-housing-plan-11015529/"
         }
       ],
       "bullets": [
-        "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
-        "Syllabus anchor: GS-2 · Social Justice, Welfare & Governance.",
-        "Read the original The Indian Express (India) piece for full official data, statements, and context."
+        "Official expenditure figures for the Central Vista project and new Parliament building disclosed.",
+        "Highlights financial accountability and parliamentary questions regarding public asset creation.",
+        "Reflects transparency measures in capital project disclosures."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Social Justice, Welfare & Governance) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Important for understanding public finance management and parliamentary oversight over capital expenditures.",
+      "prelimsHook": "Central Vista Redevelopment Project",
+      "prelims": [
+        {
+          "k": "Location",
+          "v": "New Delhi"
+        },
+        {
+          "k": "Financial Oversight",
+          "v": "Public Accounts Committee / Parliament Questions"
+        }
+      ],
+      "mainsQ": "Discuss the significance of transparency and cost-benefit analysis in executing major public infrastructure projects like the Central Vista.",
       "keywords": [
-        "Lok Sabha",
-        "Tribal"
-      ]
+        "New Parliament Building",
+        "Central Vista",
+        "Public Expenditure",
+        "Rajya Sabha"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0dc0e713e06b",
       "title": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session",
-      "hook": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
+      "hook": "Lok Sabha witnesses first disruption-free Question Hour of the winter session.",
       "paper": "GS-2",
       "tags": [
         "Prelims"
       ],
-      "priority": "good",
+      "priority": "must-read",
       "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
-      "publishedLabel": "23 Dec, 12:21 PM IST",
-      "publishedIso": "2026-12-23T12:21:13+05:30",
+      "syllabus": "GS-2 · Parliament and State Legislatures—Structure, Functioning, Conduct of Business & Powers",
+      "publishedLabel": "23 Dec, 01:01 PM IST",
+      "publishedIso": "2026-12-23T13:01:22+05:30",
       "score": 21,
       "sources": [
         {
@@ -540,65 +539,85 @@
         }
       ],
       "bullets": [
-        "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Read the original The Hindu (National) piece for full official data, statements, and context."
+        "Marked a rare instance of smooth parliamentary functioning during Question Hour.",
+        "Facilitated the processing of key legislative items including GST Bills.",
+        "Highlights the importance of institutional decorum for legislative efficiency."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Useful for understanding parliamentary instruments like Question Hour and legislative productivity.",
+      "prelimsHook": "Question Hour in Parliament",
+      "prelims": [
+        {
+          "k": "Instrument",
+          "v": "Starred, Unstarred, and Short Notice Questions"
+        },
+        {
+          "k": "Timing",
+          "v": "First hour of a parliamentary sitting"
+        }
+      ],
+      "mainsQ": "Examine the causes of declining parliamentary productivity and suggest measures to restore decorum during legislative sessions.",
       "keywords": [
-        "Parliament",
+        "Question Hour",
+        "Parliamentary Disruptions",
         "Lok Sabha",
-        "Rajya Sabha",
-        "Bill"
-      ]
+        "GST Bills"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "e08156e562fd",
-      "title": "Ganges Water Treaty: A shared river, a shared responsibility",
-      "hook": "GS-2 · International Relations & Multilateralism — The Indian Express Editorial brief. Open original for full report.",
+      "id": "fade6a722c8a",
+      "title": "Is US pulling out of Iran offensive? Here’s what Trump said at meet with Israel PM Eisenkot",
+      "hook": "US stance on Iran offensive clarified during high-level meetings.",
       "paper": "GS-2",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "good",
-      "readMins": 3,
-      "syllabus": "GS-2 · International Relations & Multilateralism",
-      "publishedLabel": "21 Dec, 06:15 AM IST",
-      "publishedIso": "2026-12-21T06:15:37+05:30",
-      "score": 12,
+      "tags": [],
+      "priority": "must-read",
+      "readMins": 2,
+      "syllabus": "GS-2 · Bilateral, Regional and Global Groupings and Agreements involving India and/or affecting ",
+      "publishedLabel": "23 Dec, 08:20 AM IST",
+      "publishedIso": "2026-12-23T08:20:44+05:30",
+      "score": 13,
       "sources": [
         {
           "code": "IE",
-          "label": "Indian Express · Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/ganges-water-treaty-a-shared-river-a-shared-responsibility-11014164/"
+          "label": "Indian Express · World",
+          "url": "https://indianexpress.com/article/world/iran-plan-donald-trump-meeting-israeli-prime-minister-gadi-eisenkot-11017315/2"
         }
       ],
       "bullets": [
-        "Ganges Water Treaty: A shared river, a shared responsibility",
-        "Syllabus anchor: GS-2 · International Relations & Multilateralism.",
-        "Read the original The Indian Express (Editorial) piece for full official data, statements, and context."
+        "Details statements made regarding US military involvement and strategic synchronization with Israel.",
+        "Reflects calibrated approaches to prevent prolonged regional escalation in West Asia.",
+        "Impacts global diplomatic postures on conflict management."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (International Relations & Multilateralism) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Relevant for tracking international relations and foreign policy shifts of major global powers.",
+      "prelimsHook": "US Foreign Policy in West Asia",
+      "prelims": [
+        {
+          "k": "Key Nations",
+          "v": "United States and Israel"
+        },
+        {
+          "k": "Strategic Focus",
+          "v": "Iran deterrence strategy"
+        }
+      ],
+      "mainsQ": "Evaluate the changing dynamics of US interventionist policies in West Asia and their global ramifications.",
       "keywords": [
-        "Treaty",
-        "River"
-      ]
+        "US Foreign Policy",
+        "Iran Offensive",
+        "Israel",
+        "Diplomacy"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "262926d232de",
       "title": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-      "hook": "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”",
+      "hook": "Delimitation Bill criticism highlights federal and constitutional concerns.",
       "paper": "GS-2",
       "tags": [],
       "priority": "good",
       "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Parliament and State Legislatures—Structure, Functioning, Conduct of Business & Powers",
       "publishedLabel": "23 Dec, 05:42 AM IST",
       "publishedIso": "2026-12-23T05:42:34+05:30",
       "score": 20,
@@ -610,66 +629,87 @@
         }
       ],
       "bullets": [
-        "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Read the original The Hindu (National) piece for full official data, statements, and context."
+        "Accusations raised regarding altering federal structures and political representation equations.",
+        "Reflects regional apprehensions over upcoming delimitation exercises.",
+        "Brings attention to the delicate balance between population representation and regional autonomy in India's federation."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Crucial for understanding cooperative federalism, delimitation debates, and regional representation concerns.",
+      "prelimsHook": "Delimitation Commission of India",
+      "prelims": [
+        {
+          "k": "Constitutional Basis",
+          "v": "Article 82 and Article 170"
+        },
+        {
+          "k": "Body",
+          "v": "Delimitation Commission"
+        }
+      ],
+      "mainsQ": "Analyze the challenges and fears associated with the upcoming delimitation exercise in the context of India's federal polity.",
       "keywords": [
-        "Constitution",
-        "Bill",
         "Delimitation",
-        "Communal"
-      ]
+        "Federal Structure",
+        "Representation",
+        "Constitutional Politics"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "2dba55d94dc5",
-      "title": "Why we must prepare for a back-to-back bad monsoon",
-      "hook": "GS-1 · Geography & Geophysical Phenomena — The Indian Express Columns brief. Open original for full report.",
-      "paper": "GS-1",
-      "tags": [
-        "Editorial"
-      ],
+      "id": "3d6f501fc3a8",
+      "title": "Amid Lok Sabha stalemate, government to discuss tribal issues on Monday",
+      "hook": "Government schedules parliamentary discussion on tribal issues following stalemate.",
+      "paper": "GS-2",
+      "tags": [],
       "priority": "good",
-      "readMins": 3,
-      "syllabus": "GS-1 · Geography & Geophysical Phenomena",
-      "publishedLabel": "23 Dec, 09:35 AM IST",
-      "publishedIso": "2026-12-23T09:35:35+05:30",
-      "score": 11,
+      "readMins": 2,
+      "syllabus": "GS-2 · Mechanisms, Laws, Institutions and Bodies constituted for the Protection and Betterment o",
+      "publishedLabel": "22 Dec, 12:53 PM IST",
+      "publishedIso": "2026-12-22T12:53:42+05:30",
+      "score": 13,
       "sources": [
         {
           "code": "IE",
-          "label": "Indian Express · Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/el-nino-why-we-must-prepare-for-back-to-back-bad-monsoons-11017413/"
+          "label": "Indian Express · India",
+          "url": "https://indianexpress.com/article/india/kiren-rijiju-lok-sabha-tribal-issues-parliament-debate-stalemate-opposition-congress-11016164/"
         }
       ],
       "bullets": [
-        "Why we must prepare for a back-to-back bad monsoon",
-        "Syllabus anchor: GS-1 · Geography & Geophysical Phenomena.",
-        "Read the original The Indian Express (Columns) piece for full official data, statements, and context."
+        "Parliamentary time allocated to address burning tribal grievances and protests.",
+        "Aims to break legislative logjam through structured dialogue on marginalized communities.",
+        "Highlights the responsiveness of legislative apparatus to social movements."
       ],
-      "why": "Links current affairs to static GS-1 foundations—heritage conservation, monsoon and geophysical phenomena, demographic shifts, urbanisation, or Indian society.",
-      "prelimsHook": "Map this headline to static GS-1 concepts (Geography & Geophysical Phenomena) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Discuss the historical, geographical, or social dimensions underlying this development and how contemporary policy addresses them. (150 words / 10 marks)",
+      "why": "Important for evaluating how democratic institutions handle social movements and minority grievances.",
+      "prelimsHook": "National Commission for Scheduled Tribes (NCST)",
+      "prelims": [
+        {
+          "k": "Constitutional Body",
+          "v": "Article 338A (NCST)"
+        },
+        {
+          "k": "Focus",
+          "v": "Safeguards for Scheduled Tribes"
+        }
+      ],
+      "mainsQ": "Discuss how institutional dialogue in Parliament can act as a safety valve for addressing deep-seated tribal unrest.",
       "keywords": [
-        "Monsoon"
-      ]
+        "Tribal Issues",
+        "Parliamentary Stalemate",
+        "Social Justice",
+        "Legislative Dialogue"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6e965408c71d",
       "title": "A case for shifting agriculture to the Concurrent List",
-      "hook": "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food…",
+      "hook": "Case made for shifting agriculture from the State List to the Concurrent List.",
       "paper": "GS-3",
       "tags": [
         "Prelims"
       ],
       "priority": "good",
       "readMins": 2,
-      "syllabus": "GS-3 · Agriculture & Rural Economy",
+      "syllabus": "GS-3 · Major Crops - Cropping Patterns in various parts of the country - Different types of irri",
       "publishedLabel": "22 Dec, 08:16 AM IST",
       "publishedIso": "2026-12-22T08:16:33+05:30",
       "score": 18,
@@ -681,267 +721,82 @@
         }
       ],
       "bullets": [
-        "Food security is a strategic concern because it is enmeshed with national sovereignty, strategic reserves, international trade negotiations, food inflation, rural livelihoods, and nutritional security.",
-        "Syllabus anchor: GS-3 · Agriculture & Rural Economy.",
-        "Read the original The Hindu (Sci-Tech) piece for full official data, statements, and context."
+        "Argues that food security is a national strategic concern intertwined with sovereignty and trade.",
+        "Points to the need for cohesive national agricultural policy formulation to overcome state-level fragmentation.",
+        "Highlights complexities in international trade negotiations and strategic food reserves."
       ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Map this headline to static GS-3 concepts (Agriculture & Rural Economy) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
-      "keywords": [
-        "Concurrent List",
-        "Inflation",
-        "Trade",
-        "Agriculture"
-      ]
-    },
-    {
-      "id": "02390d47c1a0",
-      "title": "Why Anthropic wants binding AI safety rules — and what India should consider",
-      "hook": "GS-3 · Science, Technology & Innovation — The Indian Express Explained brief. Open original for full report.",
-      "paper": "GS-3",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "good",
-      "readMins": 3,
-      "syllabus": "GS-3 · Science, Technology & Innovation",
-      "publishedLabel": "23 Dec, 06:00 AM IST",
-      "publishedIso": "2026-12-23T06:00:25+05:30",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · Explained",
-          "url": "https://indianexpress.com/article/explained/explained-ai/ai-agents-models-safeguards-anthropic-india-regulaion-11016866/"
-        }
-      ],
-      "bullets": [
-        "Why Anthropic wants binding AI safety rules — and what India should consider",
-        "Syllabus anchor: GS-3 · Science, Technology & Innovation.",
-        "Read the original The Indian Express (Explained) piece for full official data, statements, and context."
-      ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Map this headline to static GS-3 concepts (Science, Technology & Innovation) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
-      "keywords": [
-        "Ai"
-      ]
-    },
-    {
-      "id": "262926d232de",
-      "title": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-      "hook": "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”",
-      "paper": "GS-2",
-      "tags": [],
-      "priority": "good",
-      "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Elections",
-      "publishedLabel": "23 Dec, 05:42 AM IST",
-      "publishedIso": "2026-12-23T05:42:34+05:30",
-      "score": 15,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · National",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece"
-        }
-      ],
-      "bullets": [
-        "Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”",
-        "Open the original The Hindu (National) report above for full figures, official statements, and background context."
-      ],
-      "why": "Relevant for GS-2 answer writing on constitutional governance, statutory institutions, welfare delivery, or India’s foreign policy priorities. Watch for specific Articles, Acts, tribunals, and bilateral mechanisms mentioned in the source.",
-      "prelims": [],
-      "mainsQ": "Evaluate the institutional and constitutional implications of this development for India’s governance or external relations. Suggest a pragmatic way forward. (150 words / 10 marks)",
-      "keywords": [
-        "Constitution",
-        "Bill",
-        "Delimitation",
-        "Communal"
-      ]
-    },
-    {
-      "id": "634cddfceb55",
-      "title": "The delimitation debate has a missing constituency — the youth",
-      "hook": "GS-2 · Federalism, Legislature & Elections — curated from Indian Express · Columns.",
-      "paper": "GS-2",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "good",
-      "readMins": 3,
-      "syllabus": "GS-2 · Federalism, Legislature & Elections",
-      "publishedLabel": "22 Dec, 06:48 AM IST",
-      "publishedIso": "2026-12-22T06:48:14+05:30",
-      "score": 10,
-      "sources": [
-        {
-          "code": "IE",
-          "label": "Indian Express · Columns",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWVvUmJBQUxKQUo2VlVvN0RXU2trR3l2N0JsZkxqU2lGZ0ZrSU9uWVdVc3JaZmlXWmx3emRrVU1rekkzSDZwblRPNTVzcVdfb2VKWHBtSmlxeE8wcHZScWxEdGs1RGZvMl9OYkhzeGpidE91Q1RYdUhSWXNuYUc4bTBHWURQaEZKN0xNOEtXR2V3aUVEdWtyQkxLSWpNM2xUblpJVGlWZE1kQUNZdFN1MnNUemZaZXpYanc1SNIBwwFBVV95cUxPNnJWaTAtbERsMnNNNVdLOEpWNF9pVTNIYUhjZ3U2TkI2Y2FnaXNqcnk2S1Npd0RaSGxoeXJWWlFVX0I4QmlPT1VYNFpsQk9pUU5Uc3AyOUxWaXRfMHU4bGd0d2EwU0VrUEloYXFZZ05XbkxsbmcyU0VqU3BNakdpNXlDZkZ3RzNZX2FHR3BJcEtMczE4UVo1WXNCZXRvSENMRXY1VVp6N0NBc1dscUJrS0ItVjNCSTBQU2JkQ3h5VlA3TzA?oc=5"
-        }
-      ],
-      "bullets": [
-        "The delimitation debate has a missing constituency — the youth",
-        "Open the original The Indian Express (Columns) report above for full figures, official statements, and background context."
-      ],
-      "why": "Relevant for GS-2 answer writing on constitutional governance, statutory institutions, welfare delivery, or India’s foreign policy priorities. Watch for specific Articles, Acts, tribunals, and bilateral mechanisms mentioned in the source.",
-      "prelims": [],
-      "mainsQ": "Evaluate the institutional and constitutional implications of this development for India’s governance or external relations. Suggest a pragmatic way forward. (150 words / 10 marks)",
-      "keywords": [
-        "Delimitation"
-      ]
-    },
-    {
-      "id": "8db36997ce52",
-      "title": "India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say",
-      "hook": "GS-3 · Indian Economy & Financial Regulation — curated from The Hindu · Business.",
-      "paper": "GS-3",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "good",
-      "readMins": 2,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
-      "publishedLabel": "22 Dec, 11:02 PM IST",
-      "publishedIso": "2026-12-22T23:02:31+05:30",
-      "score": 15,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · Business",
-          "url": "https://www.thehindu.com/business/Industry/indias-rbi-consults-banks-on-rebuilding-forex-reserves-without-hurting-rupee-sources-say/article71846555.ece"
-        }
-      ],
-      "bullets": [
-        "India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say",
-        "Open the original The Hindu (Business) report above for full figures, official statements, and background context."
-      ],
-      "why": "High-yield GS-3 material linking policy design with measurable data, regulatory mandates, ecological impact, or emerging technologies. Note statutory bodies, targets, and numbers for both Prelims and Mains.",
+      "why": "Important for debates on federalism, agricultural reforms, and national food security policy.",
+      "prelimsHook": "Seventh Schedule of the Constitution (Lists)",
       "prelims": [
         {
-          "k": "Institution: RBI",
-          "v": "Note its statutory vs. constitutional status, parent ministry, mandate, and composition."
+          "k": "Constitutional Provision",
+          "v": "Seventh Schedule (State List vs Concurrent List)"
+        },
+        {
+          "k": "Subject",
+          "v": "Agriculture (Entry 14 in State List)"
         }
       ],
-      "mainsQ": "Examine the key drivers, trade-offs, and policy safeguards needed to address this economic, environmental, or technological issue in India. (150 words / 10 marks)",
+      "mainsQ": "Examine the merits and demerits of shifting agriculture from the State List to the Concurrent List in the interest of national food security.",
       "keywords": [
-        "Rbi",
-        "Rupee",
-        "Forex"
-      ]
+        "Agriculture",
+        "Concurrent List",
+        "Food Security",
+        "Federalism"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "f32d534d5cb5",
-      "title": "Trade ambitions call for policy predictability",
-      "hook": "GS-3 · Indian Economy & Financial Regulation — curated from Indian Express · Editorial.",
-      "paper": "GS-3",
+      "id": "e08156e562fd",
+      "title": "Ganges Water Treaty: A shared river, a shared responsibility",
+      "hook": "Editorial highlights the significance of the Ganges Water Treaty and shared river responsibilities.",
+      "paper": "GS-2",
       "tags": [
         "Editorial"
       ],
       "priority": "good",
       "readMins": 3,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
-      "publishedLabel": "21 Dec, 08:03 PM IST",
-      "publishedIso": "2026-12-21T20:03:34+05:30",
-      "score": 10,
+      "syllabus": "GS-2 · India and its Neighborhood- Relations",
+      "publishedLabel": "21 Dec, 06:15 AM IST",
+      "publishedIso": "2026-12-21T06:15:37+05:30",
+      "score": 12,
       "sources": [
         {
           "code": "IE",
           "label": "Indian Express · Editorial",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEg4LW5VUjdCRE1kNUwxQ3dWdTZaQi1qTTZLbnVMOVpUb3RJZmp5c2VBbVJJYjhiSWpHUW1LY1dWV3VwMzlhVjNQdTJ2aTF5b3FpekxNTlI1OUE5UGNoclBPdGl2UFljN0pkM2w1QXZaczR6UGYyME53MnpsV2dkTVJIYWd5eXVYN0RPWHpQMjhxWGtRdkRyVS15OExpYXVla3hIUTNWZnMzcGJEemfSAbQBQVVfeXFMT2U5LWRaZWhFeWkyVHZ2RHE0QU1iYkc1VndQSzRSS2lRdkRrWXBJQUhnMFk3aW1iV1d6U09BYVBtYTVDVVhaRzdCMmpodkltakYxLTN2b3E5Y1lqenNKQW1XSHhjYUMxaWpnMU1yZGFuSG9rZm9GdkozajF0NVgxa01XNnU2WlBrR3RSWlI2eWFSTmpJdUlBMDNrZ01iWE84MG1GaXI2WURxc19ybEZBdGh0bDFC?oc=5"
+          "url": "https://indianexpress.com/article/opinion/editorials/ganges-water-treaty-a-shared-river-a-shared-responsibility-11014164/"
         }
       ],
       "bullets": [
-        "Trade ambitions call for policy predictability",
-        "Open the original The Indian Express (Editorial) report above for full figures, official statements, and background context."
+        "Emphasizes cooperative water management between riparian neighbors.",
+        "Underscores that shared water resources require mutual responsibility and long-term ecological sustainability.",
+        "Acts as a foundational pillar for regional stability and hydro-diplomacy."
       ],
-      "why": "High-yield GS-3 material linking policy design with measurable data, regulatory mandates, ecological impact, or emerging technologies. Note statutory bodies, targets, and numbers for both Prelims and Mains.",
-      "prelims": [],
-      "mainsQ": "Examine the key drivers, trade-offs, and policy safeguards needed to address this economic, environmental, or technological issue in India. (150 words / 10 marks)",
-      "keywords": [
-        "Predictability",
-        "Trade"
-      ]
-    },
-    {
-      "id": "021e1fe1344d",
-      "title": "Army chief visits Morocco to strengthen bilateral defence ties",
-      "hook": "The Army chief will be accorded a ceremonial Guard of Honour by the Royal Armed Forces and lay a wreath at the Mausoleum of Mohammed V in Rabat",
-      "paper": "GS-2",
-      "tags": [],
-      "priority": "good",
-      "readMins": 2,
-      "syllabus": "GS-2 · International Relations",
-      "publishedLabel": "22 Dec, 08:57 PM IST",
-      "publishedIso": "2026-12-22T20:57:45+05:30",
-      "score": 14,
-      "sources": [
-        {
-          "code": "TH",
-          "label": "The Hindu · International",
-          "url": "https://www.thehindu.com/news/national/army-chief-visits-morocco-to-strengthen-bilateral-defence-ties/article71845472.ece"
-        }
-      ],
-      "bullets": [
-        "The Army chief will be accorded a ceremonial Guard of Honour by the Royal Armed Forces and lay a wreath at the Mausoleum of Mohammed V in Rabat",
-        "Open the original The Hindu (International) report above for full figures, official statements, and background context."
-      ],
-      "why": "Relevant for GS-2 answer writing on constitutional governance, statutory institutions, welfare delivery, or India’s foreign policy priorities. Watch for specific Articles, Acts, tribunals, and bilateral mechanisms mentioned in the source.",
+      "why": "Crucial for understanding bilateral water treaties, hydro-diplomacy, and transboundary river governance.",
+      "prelimsHook": "Ganges Water Treaty",
       "prelims": [
         {
-          "k": "Geography / Map: Morocco",
-          "v": "Mark this location, adjoining borders/water bodies, and ecological or strategic significance."
-        }
-      ],
-      "mainsQ": "Evaluate the institutional and constitutional implications of this development for India’s governance or external relations. Suggest a pragmatic way forward. (150 words / 10 marks)",
-      "keywords": [
-        "Bilateral",
-        "Morocco",
-        "Defence Ties",
-        "Defence",
-        "Army"
-      ]
-    },
-    {
-      "id": "fcb859768d29",
-      "title": "WhatsApp SIM-binding alone won’t stem the tide of cyber fraud",
-      "hook": "GS-3 · Science & Technology — curated from Indian Express · Columns.",
-      "paper": "GS-3",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "good",
-      "readMins": 3,
-      "syllabus": "GS-3 · Science & Technology",
-      "publishedLabel": "21 Dec, 01:21 PM IST",
-      "publishedIso": "2026-12-21T13:21:49+05:30",
-      "score": 10,
-      "sources": [
+          "k": "Key Treaty",
+          "v": "Ganges Water Treaty (1996)"
+        },
         {
-          "code": "IE",
-          "label": "Indian Express · Columns",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUVxVjVUc0Ntc2taTlZjNnZ1ZmtWNWMzTTBTbkM0S3V0aDRuN2dMc281ZTVScVBBekpwbUN1aDByU0Y0SXV1ME9JVm8wTzdaYlJJanU5NGQ3cTJwRmprTDA0MG5iY184dkhuRDlMWDNCVGVXdU05UU1sVWlYNEhRR280MmIydHpYYWwxd1ZwSUlXaGw4bHgxLUdiRGQxUHhBMDRfRGdHUHNmUV9ZRGtLanRQMnV0YS10Qkx0dkF30gHEAUFVX3lxTE1VeVNEUVNfSDVDWTBaSFc4Ym1VVng1UEhhaWxQMFFvWnkySlVBVFNhTlBJWWc4YlR6VHE3QWFrWkNxeVdoLXQzcWU3WHJZY3pHY01LYVZUR25iZng3Zk84VG9IQWJXdFlWU1hxa2U0SDNfYWU3SE5Kb3cxVnRBbHhRcDJjY2Z3UWtwS2N6R1ppN1I5WnUzVnZhcTNZb3duajd5R3djSm9oU1E4d0F2aVFvZldZOVRvcElSeUZVckZGNTJOSno?oc=5"
+          "k": "Focus",
+          "v": "Transboundary Water Sharing"
         }
       ],
-      "bullets": [
-        "WhatsApp SIM-binding alone won’t stem the tide of cyber fraud",
-        "Open the original The Indian Express (Columns) report above for full figures, official statements, and background context."
-      ],
-      "why": "High-yield GS-3 material linking policy design with measurable data, regulatory mandates, ecological impact, or emerging technologies. Note statutory bodies, targets, and numbers for both Prelims and Mains.",
-      "prelims": [],
-      "mainsQ": "Examine the key drivers, trade-offs, and policy safeguards needed to address this economic, environmental, or technological issue in India. (150 words / 10 marks)",
+      "mainsQ": "Discuss the significance of hydro-diplomacy in managing transboundary water disputes and fostering regional cooperation in South Asia.",
       "keywords": [
-        "Cyber"
-      ]
+        "Ganges Water Treaty",
+        "Hydro-diplomacy",
+        "Transboundary Rivers",
+        "India-Bangladesh"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a9808780bf96",
       "title": "Not a molehill: on what constitutes the Aravalli",
-      "hook": "What constitutes the Aravalli has implications for the environment",
+      "hook": "Editorial examines ecological parameters defining the Aravalli range.",
       "paper": "GS-3",
       "tags": [
         "Editorial",
@@ -949,7 +804,7 @@
       ],
       "priority": "good",
       "readMins": 3,
-      "syllabus": "GS-3 · Environment, Ecology & Climate Change",
+      "syllabus": "GS-3 · Conservation, Environmental Pollution and Degradation, Environmental Impact Assessment",
       "publishedLabel": "22 Dec, 07:44 AM IST",
       "publishedIso": "2026-12-22T07:44:59+05:30",
       "score": 18,
@@ -961,69 +816,89 @@
         }
       ],
       "bullets": [
-        "What constitutes the Aravalli has implications for the environment.",
-        "Syllabus anchor: GS-3 · Environment, Ecology & Climate Change.",
-        "Read the original The Hindu (Editorial) piece for full official data, statements, and context."
+        "Stresses that precise ecological definitions of the Aravalli range have immense environmental protection implications.",
+        "Warns against commercial degradation disguised as minor geological classifications.",
+        "Highlights the role of the Aravalli hills as a crucial green barrier against desertification."
       ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Geography / Map: Aravalli — Locate on map — note adjoining borders, water bodies, and ecological or strategic significance.",
+      "why": "Crucial for environment and ecology preparation, particularly regarding mountain ecosystem conservation.",
+      "prelimsHook": "Aravalli Range Geography",
       "prelims": [
         {
-          "k": "Geography / Map: Aravalli",
-          "v": "Locate on map — note adjoining borders, water bodies, and ecological or strategic significance."
+          "k": "Geographical Feature",
+          "v": "Oldest fold mountains in India"
+        },
+        {
+          "k": "Ecological Role",
+          "v": "Barrier against Thar Desert expansion"
         }
       ],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
+      "mainsQ": "Analyze the ecological significance of the Aravalli hill range and discuss the regulatory challenges in preventing its environmental degradation.",
       "keywords": [
         "Aravalli",
-        "Environment"
-      ]
+        "Environmental Conservation",
+        "Desertification",
+        "Fold Mountains"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "f32d534d5cb5",
-      "title": "Trade ambitions call for policy predictability",
-      "hook": "GS-3 · Indian Economy & Financial Regulation — The Indian Express Editorial brief. Open original for full report.",
-      "paper": "GS-3",
+      "id": "2dba55d94dc5",
+      "title": "Why we must prepare for a back-to-back bad monsoon",
+      "hook": "Column stresses the need to prepare for back-to-back deficient monsoons.",
+      "paper": "GS-1",
       "tags": [
         "Editorial"
       ],
       "priority": "good",
       "readMins": 3,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
-      "publishedLabel": "21 Dec, 08:03 PM IST",
-      "publishedIso": "2026-12-21T20:03:34+05:30",
+      "syllabus": "GS-1 · Salient features of world's physical geography - Geophysical phenomena",
+      "publishedLabel": "23 Dec, 09:35 AM IST",
+      "publishedIso": "2026-12-23T09:35:35+05:30",
       "score": 11,
       "sources": [
         {
           "code": "IE",
-          "label": "Indian Express · Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/trade-ambitions-call-for-policy-predictability-11015448/"
+          "label": "Indian Express · Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/el-nino-why-we-must-prepare-for-back-to-back-bad-monsoons-11017413/"
         }
       ],
       "bullets": [
-        "Trade ambitions call for policy predictability",
-        "Syllabus anchor: GS-3 · Indian Economy & Financial Regulation.",
-        "Read the original The Indian Express (Editorial) piece for full official data, statements, and context."
+        "Analyzes meteorological trends and the looming threat of consecutive weak monsoon seasons.",
+        "Calls for proactive agricultural contingency planning and water storage optimization.",
+        "Highlights vulnerabilities in rain-fed farming and rural economic resilience."
       ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Map this headline to static GS-3 concepts (Indian Economy & Financial Regulation) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
+      "why": "Essential for understanding climate variability, agricultural dependency on monsoons, and disaster preparedness.",
+      "prelimsHook": "Indian Monsoonal Dynamics",
+      "prelims": [
+        {
+          "k": "Climatic Phenomenon",
+          "v": "South-West Monsoon / El Nino / IOD"
+        },
+        {
+          "k": "Impact Sector",
+          "v": "Rain-fed Agriculture and Rural Economy"
+        }
+      ],
+      "mainsQ": "Discuss the socioeconomic impacts of deficient monsoons on rural India and outline institutional strategies for climate-resilient agriculture.",
       "keywords": [
-        "Trade"
-      ]
+        "Monsoon",
+        "Climate Variability",
+        "Agriculture",
+        "Drought Preparedness"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "69f10075fa9a",
       "title": "Kiren Rijiju says Banking Reforms Bill to be referred to Standing Committee after Opposition’s demand",
-      "hook": "Parliamentary Affairs Minister said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026 and it would…",
+      "hook": "Banking Reforms Bill to be referred to Parliamentary Standing Committee following opposition demand.",
       "paper": "GS-2",
       "tags": [
         "Prelims"
       ],
       "priority": "good",
       "readMins": 2,
-      "syllabus": "GS-2 · Federalism, Legislature & Constitutional Bodies",
+      "syllabus": "GS-2 · Parliament and State Legislatures—Structure, Functioning, Conduct of Business & Powers",
       "publishedLabel": "23 Dec, 12:19 PM IST",
       "publishedIso": "2026-12-23T12:19:22+05:30",
       "score": 16,
@@ -1035,68 +910,87 @@
         }
       ],
       "bullets": [
-        "Parliamentary Affairs Minister said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha on December 28, 2026 and it would also be discussed in the Rajya Sabha through a calling attention motion or another appropriate parliamentary procedure.",
-        "Syllabus anchor: GS-2 · Federalism, Legislature & Constitutional Bodies.",
-        "Read the original The Hindu (National) piece for full official data, statements, and context."
+        "Government agrees to scrutinize the Banking Reforms Bill through a standing committee.",
+        "Demonstrates the role of parliamentary committees in building legislative consensus.",
+        "Concurrently announces scheduled parliamentary debates on tribal welfare issues."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (Federalism, Legislature & Constitutional Bodies) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Important for understanding the legislative scrutiny process and the function of Department-related Standing Committees.",
+      "prelimsHook": "Parliamentary Standing Committees",
+      "prelims": [
+        {
+          "k": "Committee Type",
+          "v": "Department-related Standing Committees (DRSCs)"
+        },
+        {
+          "k": "Function",
+          "v": "Detailed scrutiny of bills and budgetary proposals"
+        }
+      ],
+      "mainsQ": "Evaluate the effectiveness of Parliamentary Standing Committees in ensuring quality legislation and executive accountability.",
       "keywords": [
-        "Lok Sabha",
-        "Rajya Sabha",
-        "Bill"
-      ]
+        "Standing Committee",
+        "Banking Reforms Bill",
+        "Legislative Scrutiny",
+        "Parliament"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "cdbdc31ff76e",
-      "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
-      "hook": "GS-3 · Science, Technology & Innovation — The Indian Express India brief. Open original for full report.",
+      "id": "02390d47c1a0",
+      "title": "Why Anthropic wants binding AI safety rules — and what India should consider",
+      "hook": "Anthropic advocates for binding AI safety rules and implications for India.",
       "paper": "GS-3",
       "tags": [
-        "Prelims"
+        "Explained"
       ],
       "priority": "good",
-      "readMins": 2,
-      "syllabus": "GS-3 · Science, Technology & Innovation",
-      "publishedLabel": "21 Dec, 05:47 PM IST",
-      "publishedIso": "2026-12-21T17:47:31+05:30",
+      "readMins": 3,
+      "syllabus": "GS-3 · Science and Technology- developments and their applications and effects in everyday life",
+      "publishedLabel": "23 Dec, 06:00 AM IST",
+      "publishedIso": "2026-12-23T06:00:25+05:30",
       "score": 11,
       "sources": [
         {
           "code": "IE",
-          "label": "Indian Express · India",
-          "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/"
+          "label": "Indian Express · Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/ai-agents-models-safeguards-anthropic-india-regulaion-11016866/"
         }
       ],
       "bullets": [
-        "ISRO successfully tests Gaganyaan’s splashdown systems",
-        "Syllabus anchor: GS-3 · Science, Technology & Innovation.",
-        "Read the original The Indian Express (India) piece for full official data, statements, and context."
+        "AI developer calls for enforceable regulatory frameworks to manage artificial intelligence risks.",
+        "Raises questions on how emerging economies like India should balance innovation with safety guardrails.",
+        "Highlights the global push toward sovereign AI governance standards."
       ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Institution: ISRO — Revise constitutional vs. statutory status, parent ministry, mandate, and composition.",
+      "why": "Essential for tech governance, AI regulation, and ethical considerations in emerging technologies.",
+      "prelimsHook": "Artificial Intelligence Safety Frameworks",
       "prelims": [
         {
-          "k": "Institution: ISRO",
-          "v": "Revise constitutional vs. statutory status, parent ministry, mandate, and composition."
+          "k": "Entity",
+          "v": "Anthropic (AI Research Firm)"
+        },
+        {
+          "k": "Policy Focus",
+          "v": "Binding AI Safety Rules / Guardrails"
         }
       ],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
+      "mainsQ": "Examine the need for binding regulatory frameworks for Artificial Intelligence and discuss India's readiness in governing generative AI technologies.",
       "keywords": [
-        "Isro"
-      ]
+        "Artificial Intelligence",
+        "AI Safety",
+        "Tech Governance",
+        "Anthropic"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "10501b857780",
       "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-      "hook": "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated…",
+      "hook": "High-level talks between US and Israeli leadership focus on regional security.",
       "paper": "GS-2",
       "tags": [],
       "priority": "good",
       "readMins": 2,
-      "syllabus": "GS-2 · International Relations & Multilateralism",
+      "syllabus": "GS-2 · Bilateral, Regional and Global Groupings and Agreements involving India and/or affecting ",
       "publishedLabel": "22 Dec, 11:43 AM IST",
       "publishedIso": "2026-12-22T11:43:44+05:30",
       "score": 16,
@@ -1108,67 +1002,89 @@
         }
       ],
       "bullets": [
-        "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated the Republican President.",
-        "Syllabus anchor: GS-2 · International Relations & Multilateralism.",
-        "Read the original The Hindu (International) piece for full official data, statements, and context."
+        "Face-to-face discussions cover strategic coordination on Iran, Gaza, and Syria.",
+        "Reflects nuances in leadership styles and diplomatic tones in bilateral alliances.",
+        "Impacts broader geopolitical calculus in the Middle East."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (International Relations & Multilateralism) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Relevant for tracking global strategic alliances and diplomatic developments in West Asia.",
+      "prelimsHook": "Middle East Peace and Security",
+      "prelims": [
+        {
+          "k": "Key Regions",
+          "v": "Gaza, Syria, Iran"
+        },
+        {
+          "k": "Diplomatic Focus",
+          "v": "Bilateral security coordination"
+        }
+      ],
+      "mainsQ": "Analyze how shifting political leadership in key allied nations alters regional conflict resolution strategies in West Asia.",
       "keywords": [
-        "President",
-        "Who",
-        "Iran",
-        "Israel"
-      ]
+        "US-Israel Talks",
+        "West Asia",
+        "Gaza",
+        "Syria"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "f1d47c3d8dd4",
-      "title": "Pakistan-Russia relations growing closer? What Shehbaz Sharif’s visit means for India",
-      "hook": "GS-2 · International Relations & Multilateralism — The Indian Express Explained brief. Open original for full report.",
-      "paper": "GS-2",
+      "id": "f32d534d5cb5",
+      "title": "Trade ambitions call for policy predictability",
+      "hook": "Editorial links trade ambitions with the need for policy predictability.",
+      "paper": "GS-3",
       "tags": [
-        "Explained"
+        "Editorial"
       ],
       "priority": "good",
       "readMins": 3,
-      "syllabus": "GS-2 · International Relations & Multilateralism",
-      "publishedLabel": "21 Dec, 05:37 PM IST",
-      "publishedIso": "2026-12-21T17:37:29+05:30",
+      "syllabus": "GS-3 · Indian Economy and issues relating to planning, mobilization of resources, growth, develo",
+      "publishedLabel": "21 Dec, 08:03 PM IST",
+      "publishedIso": "2026-12-21T20:03:34+05:30",
       "score": 11,
       "sources": [
         {
           "code": "IE",
-          "label": "Indian Express · Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/pakistan-russia-relations-shehbaz-sharif-visit-implications-india-11015179/"
+          "label": "Indian Express · Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/trade-ambitions-call-for-policy-predictability-11015448/"
         }
       ],
       "bullets": [
-        "Pakistan-Russia relations growing closer? What Shehbaz Sharif’s visit means for India",
-        "Syllabus anchor: GS-2 · International Relations & Multilateralism.",
-        "Read the original The Indian Express (Explained) piece for full official data, statements, and context."
+        "Argues that long-term export and trade goals require stable and transparent regulatory frameworks.",
+        "Emphasizes that sudden policy reversals hurt investor sentiment and global supply chain integration.",
+        "Calls for consistency in fiscal and commercial policy design."
       ],
-      "why": "High-yield GS-2 issue linking constitutional governance, statutory bodies, welfare delivery, or India's foreign policy. Track exact Articles, Acts, committees, and institutional mandates.",
-      "prelimsHook": "Map this headline to static GS-2 concepts (International Relations & Multilateralism) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Evaluate the constitutional and institutional implications of this development for India's governance or external relations. Suggest a balanced way forward. (150 words / 10 marks)",
+      "why": "Crucial for understanding macroeconomic stability, export competitiveness, and ease of doing business.",
+      "prelimsHook": "Foreign Trade Policy of India",
+      "prelims": [
+        {
+          "k": "Core Concept",
+          "v": "Policy Predictability and Ease of Doing Business"
+        },
+        {
+          "k": "Target Sector",
+          "v": "International Trade and Exports"
+        }
+      ],
+      "mainsQ": "Discuss the importance of regulatory predictability in achieving India's ambitious export and manufacturing targets.",
       "keywords": [
-        "Pakistan",
-        "Russia"
-      ]
+        "Trade Ambitions",
+        "Policy Predictability",
+        "Indian Economy",
+        "Exports"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "8db36997ce52",
       "title": "India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say",
-      "hook": "GS-3 · Indian Economy & Financial Regulation — The Hindu Business brief. Open original for full report.",
+      "hook": "RBI consults banks on rebuilding forex reserves without exerting downward pressure on the rupee.",
       "paper": "GS-3",
       "tags": [
         "Prelims"
       ],
       "priority": "good",
       "readMins": 2,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
+      "syllabus": "GS-3 · Indian Economy and issues relating to planning, mobilization of resources, growth, develo",
       "publishedLabel": "22 Dec, 11:02 PM IST",
       "publishedIso": "2026-12-22T23:02:31+05:30",
       "score": 15,
@@ -1180,57 +1096,171 @@
         }
       ],
       "bullets": [
-        "India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say",
-        "Syllabus anchor: GS-3 · Indian Economy & Financial Regulation.",
-        "Read the original The Hindu (Business) piece for full official data, statements, and context."
+        "Central bank explores calibrated mechanisms to replenish foreign exchange buffers.",
+        "Aims to balance reserve accumulation with currency stability in foreign exchange markets.",
+        "Demonstrates proactive monetary management amidst global economic uncertainties."
       ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Institution: RBI — Revise constitutional vs. statutory status, parent ministry, mandate, and composition.",
+      "why": "Important for understanding central banking operations, forex management, and rupee valuation mechanics.",
+      "prelimsHook": "Foreign Exchange Reserves of India",
       "prelims": [
         {
-          "k": "Institution: RBI",
-          "v": "Revise constitutional vs. statutory status, parent ministry, mandate, and composition."
+          "k": "Managing Body",
+          "v": "Reserve Bank of India (RBI)"
+        },
+        {
+          "k": "Components",
+          "v": "Foreign Currency Assets, Gold, SDRs, Reserve Tranche"
         }
       ],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
+      "mainsQ": "Examine the challenges involved in managing foreign exchange reserves while maintaining stability in the exchange rate of the Indian rupee.",
       "keywords": [
-        "Rbi",
-        "Forex"
-      ]
+        "RBI",
+        "Forex Reserves",
+        "Indian Rupee",
+        "Monetary Policy"
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "85eff6278de9",
-      "title": "In 5 years, 21,000 GST evasion cases of Rs 3.24 lakh cr booked against companies",
-      "hook": "GS-3 · Indian Economy & Financial Regulation — The Indian Express Economy brief. Open original for full report.",
+      "id": "cdbdc31ff76e",
+      "title": "ISRO successfully tests Gaganyaan’s splashdown systems",
+      "hook": "ISRO successfully tests Gaganyaan's splashdown systems.",
       "paper": "GS-3",
       "tags": [
         "Prelims"
       ],
       "priority": "good",
       "readMins": 2,
-      "syllabus": "GS-3 · Indian Economy & Financial Regulation",
-      "publishedLabel": "23 Dec, 08:25 AM IST",
-      "publishedIso": "2026-12-23T08:25:29+05:30",
-      "score": 10,
+      "syllabus": "GS-3 · Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technolog",
+      "publishedLabel": "21 Dec, 05:47 PM IST",
+      "publishedIso": "2026-12-21T17:47:31+05:30",
+      "score": 11,
       "sources": [
         {
           "code": "IE",
-          "label": "Indian Express · Economy",
-          "url": "https://indianexpress.com/article/business/gst-evasion-cases-india-infosys-nhai-gaming-firms-rajya-sabha-data-11017320/"
+          "label": "Indian Express · India",
+          "url": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/"
         }
       ],
       "bullets": [
-        "In 5 years, 21,000 GST evasion cases of Rs 3.24 lakh cr booked against companies",
-        "Syllabus anchor: GS-3 · Indian Economy & Financial Regulation.",
-        "Read the original The Indian Express (Economy) piece for full official data, statements, and context."
+        "Critical milestone achieved in validating parachute and recovery systems for India's human spaceflight mission.",
+        "Ensures crew module safety during water landing phases of re-entry.",
+        "Demonstrates indigenous capability advancement in manned space mission technologies."
       ],
-      "why": "Core GS-3 material connecting policy choices to macro indicators, regulatory mandates, ecological balance, emerging technologies, or internal security.",
-      "prelimsHook": "Map this headline to static GS-3 concepts (Indian Economy & Financial Regulation) and verify the nodal ministry or treaty.",
-      "prelims": [],
-      "mainsQ": "Critically examine the key drivers, trade-offs, and institutional safeguards required to address this economic, environmental, or technological challenge in India. (150 words / 10 marks)",
+      "why": "Essential for tracking India's space program, particularly the Gaganyaan human spaceflight mission milestones.",
+      "prelimsHook": "Gaganyaan Mission",
+      "prelims": [
+        {
+          "k": "Agency",
+          "v": "Indian Space Research Organisation (ISRO)"
+        },
+        {
+          "k": "Technology Tested",
+          "v": "Splashdown and Parachute Recovery Systems"
+        }
+      ],
+      "mainsQ": "Discuss the technological milestones and strategic significance of India's maiden human spaceflight mission, Gaganyaan.",
       "keywords": [
-        "Gst"
-      ]
+        "ISRO",
+        "Gaganyaan",
+        "Splashdown Systems",
+        "Space Technology"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8bf7f7c1d243",
+      "title": "Government seeks Lok Sabha nod to spend additional ₹1.1 lakh crore, mostly on subsidies",
+      "hook": "Government seeks Lok Sabha nod for additional expenditure of Rs 1.1 lakh crore.",
+      "paper": "GS-2",
+      "tags": [
+        "Prelims"
+      ],
+      "priority": "good",
+      "readMins": 2,
+      "syllabus": "GS-2 · Government Budgeting & Parliamentary Control over Public Finance",
+      "publishedLabel": "21 Dec, 10:05 PM IST",
+      "publishedIso": "2026-12-21T22:05:18+05:30",
+      "score": 15,
+      "sources": [
+        {
+          "code": "TH",
+          "label": "The Hindu · Business",
+          "url": "https://www.thehindu.com/business/government-seeks-lok-sabha-nod-to-spend-additional-11-lakh-crore-mostly-on-subsidies/article71841146.ece"
+        }
+      ],
+      "bullets": [
+        "First Supplementary Demand for Grants for 2026-27 presented in Parliament.",
+        "A major share of the additional outgo is earmarked for ballooning subsidy bills.",
+        "Highlights fiscal management and statutory requirements for extra budgetary allocations."
+      ],
+      "why": "Crucial for understanding government budgeting, fiscal discipline, and parliamentary control over public expenditure.",
+      "prelimsHook": "Supplementary Demands for Grants",
+      "prelims": [
+        {
+          "k": "Constitutional Provision",
+          "v": "Article 115 of the Constitution"
+        },
+        {
+          "k": "Key Instrument",
+          "v": "Supplementary, Additional or Excess Grants"
+        }
+      ],
+      "mainsQ": "Explain the constitutional provisions relating to Supplementary Demands for Grants and their significance in fiscal management.",
+      "keywords": [
+        "Supplementary Demands",
+        "Subsidies",
+        "Government Budgeting",
+        "Lok Sabha"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f1d47c3d8dd4",
+      "title": "Pakistan-Russia relations growing closer? What Shehbaz Sharif’s visit means for India",
+      "hook": "Analysis of Pakistan-Russia relations and implications for India following high-level visits.",
+      "paper": "GS-2",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "good",
+      "readMins": 3,
+      "syllabus": "GS-2 · India and its Neighborhood- Relations",
+      "publishedLabel": "21 Dec, 05:37 PM IST",
+      "publishedIso": "2026-12-21T17:37:29+05:30",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "label": "Indian Express · Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/pakistan-russia-relations-shehbaz-sharif-visit-implications-india-11015179/"
+        }
+      ],
+      "bullets": [
+        "Examines growing diplomatic and strategic engagement between Islamabad and Moscow.",
+        "Evaluates geopolitical shifts in the Eurasian region and their spillover effects on New Delhi's foreign policy calculus.",
+        "Highlights the necessity of diplomatic agility in managing multi-aligned partnerships."
+      ],
+      "why": "Important for understanding regional security architecture, shifting great power alliances, and India's strategic autonomy.",
+      "prelimsHook": "India-Russia-Pakistan Strategic Triangle",
+      "prelims": [
+        {
+          "k": "Key Nations",
+          "v": "Russia, Pakistan, India"
+        },
+        {
+          "k": "Strategic Focus",
+          "v": "Eurasian geopolitics and defense engagement"
+        }
+      ],
+      "mainsQ": "Assess the implications of deepening ties between Russia and Pakistan on India's strategic interests in South Asia and Eurasia.",
+      "keywords": [
+        "Pakistan-Russia Relations",
+        "Eurasian Geopolitics",
+        "Strategic Autonomy",
+        "Foreign Policy"
+      ],
+      "aiEnriched": true
     }
   ]
 }
