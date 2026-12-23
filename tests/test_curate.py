@@ -105,6 +105,23 @@ class Tests(unittest.TestCase):
         self.assertEqual((count, [x["id"] for x in out]), (3, [a["id"]]))
         self.assertEqual([s["code"] for s in out[0]["sources"]], ["TH", "IE"])
 
+    def test_gemini_skipped_items_are_requested_again(self):
+        briefs = []
+        for i in range(12):
+            art = fc.score_article(item("Parliament passes banking Bill", n=i + 1, section="Editorial"))
+            briefs.append(fc.build_brief(fc.deduplicate_and_merge([art])[0]))
+        sizes = []
+
+        def fake(body, key):
+            rows = json.loads(body["input"])
+            sizes.append(len(rows))
+            answered = rows[:2] if len(rows) == 12 else rows
+            return {"output_text": json.dumps({"items": [{"id": r["id"], "relevance": 3} for r in answered]})}
+
+        with mock.patch.object(fc, "call_gemini", side_effect=fake):
+            out, count = fc.enrich_with_gemini(briefs, "key")
+        self.assertEqual((count, len(out), sizes), (12, 12, [12, 5, 5]))
+
 
 if __name__ == "__main__":
     unittest.main()

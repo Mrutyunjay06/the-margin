@@ -933,33 +933,55 @@ def enrich_with_gemini(briefs: list[dict[str, Any]], api_key: str) -> tuple[list
         "required": ["items"],
     }
     system_instruction = (
-        "You are a strict UPSC CSE current affairs editor. Input is only a headline and, sometimes, "
+        "You are a strict UPSC CSE current affairs editor. Return exactly one item for EVERY input id. Input is only a headline and, sometimes, "
         "an RSS snippet from The Hindu or The Indian Express. "
         "GROUNDING: every statement about the news must come from that text. Never add figures, dates, "
         "names, mechanisms, outcomes or motives. If snippet is empty, return no bullets and no hook. "
         "bullets: 1 to 3 short factual points, only as many as the snippet supports; no filler. "
         "hook: one plain sentence saying what happened. "
         "prelims and prelimsHook: well-established static syllabus facts only (Articles, Acts, bodies, "
-        "places, treaties); omit anything you are unsure of or that may have changed. "
+        "places, treaties); omit anything you are unsure of or that may have changed. Never cite repealed law: "
+        "for example the Foreigners Act, 1946 was replaced by the Immigration and Foreigners Act, 2025. "
         "why: one specific line on the exam angle. mainsQ: one question with a UPSC directive. "
         "relevance: 5 = likely to matter in the exam, 1 = political chatter, routine or trivia. "
         "duplicateOf: id of an earlier item reporting the same event, otherwise empty."
     )
-    body = {
-        "model": GEMINI_MODEL,
-        "store": False,
-        "system_instruction": system_instruction,
-        "input": json.dumps(compact_input, ensure_ascii=False),
-        "response_format": {"type": "text", "mime_type": "application/json", "schema": schema},
-    }
-    text = extract_interaction_text(call_gemini(body, api_key))
-    if not text:
-        raise ValueError("Empty model_output text from Gemini API")
-    by_id = {
-        item["id"]: item
-        for item in (json.loads(text).get("items") or [])
-        if isinstance(item, dict) and item.get("id")
-    }
+    def ask(rows: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+        body = {
+            "model": GEMINI_MODEL,
+            "store": False,
+            "system_instruction": system_instruction,
+            "input": json.dumps(rows, ensure_ascii=False),
+            "response_format": {"type": "text", "mime_type": "application/json", "schema": schema},
+        }
+        text = extract_interaction_text(call_gemini(body, api_key))
+        if not text:
+            raise ValueError("Empty model_output text from Gemini API")
+        return {
+            item["id"]: item
+            for item in (json.loads(text).get("items") or [])
+            if isinstance(item, dict) and item.get("id")
+        }
+
+    # One call for everything (best for spotting duplicates), then small batches for
+    # whatever the model skipped. A failed batch never discards earlier answers.
+    by_id: dict[str, dict[str, Any]] = {}
+    error: Exception | None = None
+    batches = [compact_input]
+    for round_no in range(2):
+        for rows in batches:
+            try:
+                by_id.update(ask(rows))
+            except Exception as e:
+                error = e
+                print(f"[WARN] Gemini batch of {len(rows)} failed: {e}", file=sys.stderr)
+        missing = [r for r in compact_input if r["id"] not in by_id]
+        if not missing:
+            break
+        print(f"[INFO] Gemini skipped {len(missing)} of {len(compact_input)} items (round {round_no + 1})")
+        batches = [missing[i:i + 5] for i in range(0, len(missing), 5)]
+    if not by_id and error:
+        raise error
 
     updated: list[dict[str, Any]] = []
     kept: dict[str, dict[str, Any]] = {}
