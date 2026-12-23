@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-12-23T12:26:47.503702+05:30",
+  "retentionDays": 14,
+  "dates": [
+    {
+      "date": "2026-12-23",
+      "label": "23 Dec 2026",
+      "editionLabel": "Live · 23 Dec 2026, 12:26 PM IST",
+      "total": 26,
+      "mustRead": 12,
+      "enrichment_mode": "rules",
+      "generated_at_ist": "23 Dec 2026, 12:26 PM IST"
+    }
+  ]
+}

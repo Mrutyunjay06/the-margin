@@ -1,5 +1,10 @@
 const EDITION_URLS = ['data/edition.json', 'data/sample-edition.json'];
+const ARCHIVE_INDEX_URL = 'data/archive/index.json';
 const STORE_KEY = 'the_margin_state_v1';
+const VALID_THEMES = new Set(['paper', 'crisp', 'night']);
+const VALID_FONTS = new Set(['serif', 'sans']);
+const VALID_LAYOUTS = new Set(['split', 'focus']);
+const VALID_SOURCES = new Set(['all', 'TH', 'IE']);
 const SIZE_LABELS = {
   sm: 'Small · 14px',
   md: 'Medium · 16px',
@@ -26,7 +31,14 @@ function loadState() {
     const raw = localStorage.getItem(STORE_KEY);
     const parsed = raw ? JSON.parse(raw) : {};
     const merged = { ...defaultState, ...parsed };
+    if (!VALID_THEMES.has(merged.theme)) merged.theme = 'paper';
+    if (!VALID_FONTS.has(merged.font)) merged.font = 'serif';
     if (!SIZE_LABELS[merged.size]) merged.size = 'md';
+    if (!VALID_LAYOUTS.has(merged.layout)) merged.layout = 'split';
+    if (!VALID_SOURCES.has(merged.source)) merged.source = 'all';
+    if (!Array.isArray(merged.readIds)) merged.readIds = [];
+    if (!Array.isArray(merged.savedIds)) merged.savedIds = [];
+    if (!merged.notes || typeof merged.notes !== 'object' || Array.isArray(merged.notes)) merged.notes = {};
     return merged;
   } catch (_) {
     return { ...defaultState };
@@ -34,21 +46,30 @@ function loadState() {
 }
 
 let saveTimer = null;
-function saveState() {
+function saveState(immediate = false) {
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(() => {
+  const persist = () => {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (_) {}
-  }, 120);
+  };
+  if (immediate) {
+    persist();
+  } else {
+    saveTimer = setTimeout(persist, 120);
+  }
 }
 
 let briefs = [];
 let filteredCache = [];
+let archiveDates = [];
+let currentArchiveMode = 'latest'; // 'latest' | 'weekly' | 'YYYY-MM-DD'
 let editionMeta = 'Preview Edition · Sample UPSC Briefs';
 let editionNote = 'Links open official newspaper sections of The Hindu and The Indian Express.';
+let editionStatus = 'Preview edition';
 let isLiveEdition = false;
 let state = loadState();
 let toastTimer = null;
 let searchTimer = null;
+let backupStatusTimer = null;
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -61,6 +82,7 @@ const searchInput = $('#searchInput');
 const savedCountEl = $('#savedCount');
 const resultCountEl = $('#resultCount');
 const editionLabelEl = $('#editionLabel');
+const editionStatusLine = $('#editionStatusLine');
 const progressText = $('#progressText');
 const progressFill = $('#progressFill');
 const toastEl = $('#toast');
@@ -69,12 +91,27 @@ const appearanceBtn = $('#appearanceBtn');
 const appearanceMenu = $('#appearanceMenu');
 const appearanceCloseBtn = $('#appearanceCloseBtn');
 const sizeReadout = $('#sizeReadout');
+const archiveSelect = $('#archiveSelect');
+const weeklyBtn = $('#weeklyBtn');
+const backupStatusEl = $('#backupStatus');
+const importBackupInput = $('#importBackupInput');
 
 function showToast(msg) {
   toastEl.textContent = msg;
   toastEl.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 1900);
+  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2100);
+}
+
+function showBackupStatus(msg, isError = false) {
+  if (!backupStatusEl) return;
+  backupStatusEl.textContent = msg;
+  backupStatusEl.dataset.error = String(isError);
+  backupStatusEl.hidden = false;
+  clearTimeout(backupStatusTimer);
+  backupStatusTimer = setTimeout(() => {
+    backupStatusEl.hidden = true;
+  }, 5500);
 }
 
 function escapeHtml(str) {
@@ -83,6 +120,34 @@ function escapeHtml(str) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
+}
+
+function formatEditionStatus(data, fallbackLabel = 'Preview') {
+  const modeRaw = (data && typeof data.enrichment_mode === 'string')
+    ? data.enrichment_mode.toLowerCase()
+    : (data && data.aiEnriched ? 'ai' : 'rules');
+  const modeText = modeRaw === 'ai' ? 'AI' : 'Rules';
+
+  if (data && typeof data.updatedTimeIst === 'string' && data.updatedTimeIst.trim()) {
+    return `Updated ${data.updatedTimeIst.trim()} · ${modeText}`;
+  }
+  if (data && typeof data.generated_at_ist === 'string' && data.generated_at_ist.trim()) {
+    const parts = data.generated_at_ist.split(',');
+    const timePart = (parts.length > 1 ? parts[1] : parts[0]).trim().replace(/^0(\d:)/, '$1');
+    return `Updated ${timePart} · ${modeText}`;
+  }
+  if (data && typeof data.editionLabel === 'string' && data.editionLabel.includes(',')) {
+    const timePart = data.editionLabel.split(',').slice(1).join(',').trim().replace(/^0(\d:)/, '$1');
+    return `Updated ${timePart} · ${modeText}`;
+  }
+  return `${fallbackLabel} · ${modeText}`;
+}
+
+function updateEditionStatusUI() {
+  if (editionStatusLine) {
+    editionStatusLine.textContent = editionStatus;
+    editionStatusLine.title = editionStatus;
+  }
 }
 
 function applyAppearance() {
@@ -112,15 +177,15 @@ function setMenuOpen(open) {
 function computeFiltered() {
   const q = state.query.trim().toLowerCase();
   filteredCache = briefs.filter((b) => {
-    if (state.source !== 'all' && !b.sources.some(s => s.code === state.source)) return false;
+    if (state.source !== 'all' && !(b.sources || []).some(s => s.code === state.source)) return false;
     if (state.cat === 'must-read' && b.priority !== 'must-read') return false;
     if (state.cat === 'saved' && !state.savedIds.includes(b.id)) return false;
     if (!['all', 'must-read', 'saved'].includes(state.cat)) {
-      if (b.paper !== state.cat && !b.tags.includes(state.cat)) return false;
+      if (b.paper !== state.cat && !(b.tags || []).includes(state.cat)) return false;
     }
     if (q) {
       const hay = b._search || [
-        b.title, b.hook, b.syllabus, b.paper, b.why,
+        b.title, b.hook, b.syllabus, b.paper, b.why, b.prelimsHook || '',
         ...(b.tags || []), ...(b.bullets || []), ...(b.keywords || []),
         ...((b.prelims || []).map(p => `${p.k} ${p.v}`))
       ].join(' ').toLowerCase();
@@ -150,6 +215,20 @@ function renderTabs(scrollActive = false) {
   });
 }
 
+function renderArchiveControls() {
+  if (weeklyBtn) {
+    weeklyBtn.setAttribute('aria-pressed', String(currentArchiveMode === 'weekly'));
+  }
+  if (archiveSelect) {
+    if (currentArchiveMode === 'weekly') {
+      archiveSelect.value = 'latest';
+    } else {
+      const hasVal = Array.from(archiveSelect.options).some(o => o.value === currentArchiveMode);
+      archiveSelect.value = hasVal ? currentArchiveMode : 'latest';
+    }
+  }
+}
+
 function buildMetaSpacer(b) {
   const isSaved = state.savedIds.includes(b.id);
   const isRead = state.readIds.includes(b.id);
@@ -173,8 +252,9 @@ function renderList() {
   storyList.innerHTML = filtered.map((b) => {
     const isSelected = b.id === state.selectedId;
     const isRead = state.readIds.includes(b.id);
-    const srcBadges = b.sources.map(s => `<span class="chip ${s.code === 'TH' ? 'chip-th' : 'chip-ie'}">${escapeHtml(s.code)}</span>`).join('');
+    const srcBadges = (b.sources || []).map(s => `<span class="chip ${s.code === 'TH' ? 'chip-th' : 'chip-ie'}">${escapeHtml(s.code)}</span>`).join('');
     const extraTag = (b.tags || []).find(t => t !== b.paper) || '';
+    const dateChip = b._archiveDateLabel ? `<span class="chip chip-date">${escapeHtml(b._archiveDateLabel)}</span>` : '';
     return `
       <li class="story-item">
         <button type="button" class="story-card" data-id="${escapeHtml(b.id)}" aria-current="${isSelected ? 'true' : 'false'}" data-read="${isRead}">
@@ -183,6 +263,7 @@ function renderList() {
             <span class="chip chip-gs">${escapeHtml(b.paper)}</span>
             ${extraTag ? `<span class="chip chip-type">${escapeHtml(extraTag)}</span>` : ''}
             ${srcBadges}
+            ${dateChip}
             <span class="meta-spacer" data-spacer-for="${escapeHtml(b.id)}">${buildMetaSpacer(b)}</span>
           </div>
           <h2 class="story-title">${escapeHtml(b.title)}</h2>
@@ -228,16 +309,19 @@ function renderReader() {
   const noteVal = state.notes[b.id] || '';
   const publishedStr = b.publishedLabel ? `<span>·</span><span>${escapeHtml(b.publishedLabel)}</span>` : '';
 
-  const sourceLinksHtml = b.sources.map(s => `
+  const sourceLinksHtml = (b.sources || []).map(s => `
     <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" class="src-link ${s.code === 'TH' ? 'src-link-th' : 'src-link-ie'}">
       ${escapeHtml(s.label)} <span aria-hidden="true">↗</span>
     </a>
   `).join('');
 
-  const prelimsHtml = (b.prelims && b.prelims.length)
+  const hasPrelimsHook = Boolean(b.prelimsHook && String(b.prelimsHook).trim());
+  const hasPrelimsGrid = Boolean(b.prelims && b.prelims.length);
+  const prelimsHtml = (hasPrelimsHook || hasPrelimsGrid)
     ? `<section class="brief-section">
          <h3 class="section-label">Prelims Pointers</h3>
-         <ul class="prelims-grid">${b.prelims.map(p => `<li class="prelims-item"><strong>${escapeHtml(p.k)}</strong>${escapeHtml(p.v)}</li>`).join('')}</ul>
+         ${hasPrelimsHook ? `<p class="prelims-hook"><strong>Hook:</strong>${escapeHtml(b.prelimsHook)}</p>` : ''}
+         ${hasPrelimsGrid ? `<ul class="prelims-grid">${b.prelims.map(p => `<li class="prelims-item"><strong>${escapeHtml(p.k)}</strong>${escapeHtml(p.v)}</li>`).join('')}</ul>` : ''}
        </section>`
     : '';
 
@@ -258,7 +342,7 @@ function renderReader() {
     <div class="source-bar">
       <div class="source-links" aria-label="Original newspaper links">
         ${sourceLinksHtml}
-        ${b.sources.length > 1 ? '<span style="font-size:0.72rem;color:var(--text-muted)">Merged duplicate</span>' : ''}
+        ${(b.sources || []).length > 1 ? '<span style="font-size:0.72rem;color:var(--text-muted)">Merged duplicate</span>' : ''}
       </div>
       <div class="reader-actions">
         <button type="button" class="action-pill" data-action="toggle-read" data-done="${isRead}" aria-pressed="${isRead}">
@@ -306,7 +390,7 @@ function renderReader() {
     </div>
 
     <footer class="demo-footer">
-      <strong>${isLiveEdition ? 'Live Edition:' : 'Preview Edition:'}</strong> ${escapeHtml(editionNote)}
+      <strong>${currentArchiveMode === 'weekly' ? 'Weekly Revision:' : isLiveEdition ? 'Live Edition:' : 'Preview Edition:'}</strong> ${escapeHtml(editionNote)}
     </footer>
   `;
 }
@@ -324,6 +408,18 @@ function goToBrief(id, openReader = true) {
   }
 }
 
+function triggerDownload(content, filename, mimeType) {
+  const blob = new Blob([content], { type: mimeType });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
 function exportMarkdown() {
   const target = briefs.filter(b => state.savedIds.includes(b.id) || (state.notes[b.id] && state.notes[b.id].trim()));
   const items = target.length > 0 ? target : briefs;
@@ -335,11 +431,12 @@ function exportMarkdown() {
     ...items.flatMap(b => [
       `## ${b.title}`,
       `**Paper:** ${b.paper} | **Syllabus:** ${b.syllabus}`,
-      `**Sources:** ${b.sources.map(s => `[${s.label}](${s.url})`).join(' · ')}`,
+      `**Sources:** ${(b.sources || []).map(s => `[${s.label}](${s.url})`).join(' · ')}`,
       '',
       ...(b.bullets || []).map(x => `- ${x}`),
       '',
       `> **Why it matters:** ${b.why}`,
+      ...(b.prelimsHook ? ['', `**Prelims Hook:** ${b.prelimsHook}`] : []),
       ...(state.notes[b.id] && state.notes[b.id].trim() ? ['', `**My Revision Note:** ${state.notes[b.id].trim()}`] : []),
       '',
       '---',
@@ -347,16 +444,277 @@ function exportMarkdown() {
     ])
   ].join('\n');
 
-  const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = 'the-margin-upsc-notes.md';
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  URL.revokeObjectURL(url);
+  triggerDownload(md, 'the-margin-upsc-notes.md', 'text/markdown;charset=utf-8');
   showToast(target.length > 0 ? `Exported ${target.length} saved notes` : 'Exported edition as Markdown');
+}
+
+function exportJsonBackup() {
+  const backup = {
+    app: 'the-margin',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    preferences: {
+      theme: state.theme,
+      font: state.font,
+      size: state.size,
+      layout: state.layout,
+      source: state.source
+    },
+    savedIds: [...new Set(state.savedIds)],
+    readIds: [...new Set(state.readIds)],
+    notes: { ...state.notes }
+  };
+  const dateStamp = new Date().toISOString().slice(0, 10);
+  triggerDownload(JSON.stringify(backup, null, 2), `the-margin-backup-${dateStamp}.json`, 'application/json;charset=utf-8');
+  const noteCount = Object.values(backup.notes).filter(v => typeof v === 'string' && v.trim()).length;
+  showBackupStatus(`Exported ${backup.savedIds.length} saved, ${backup.readIds.length} read, ${noteCount} notes.`);
+  showToast('Backup downloaded (.json)');
+}
+
+function mergeJsonBackup(rawText) {
+  let parsed;
+  try {
+    parsed = JSON.parse(rawText);
+  } catch (_) {
+    showBackupStatus('Invalid JSON file. Backup not imported.', true);
+    return;
+  }
+
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    showBackupStatus('Backup format must be a JSON object.', true);
+    return;
+  }
+  if (parsed.app && parsed.app !== 'the-margin') {
+    showBackupStatus('This JSON file is not a The Margin backup.', true);
+    return;
+  }
+
+  const hasSaved = Array.isArray(parsed.savedIds);
+  const hasRead = Array.isArray(parsed.readIds);
+  const hasNotes = parsed.notes && typeof parsed.notes === 'object' && !Array.isArray(parsed.notes);
+  const hasPrefs = parsed.preferences && typeof parsed.preferences === 'object' && !Array.isArray(parsed.preferences);
+
+  if (!hasSaved && !hasRead && !hasNotes && !hasPrefs) {
+    showBackupStatus('No valid backup fields found in file.', true);
+    return;
+  }
+
+  let addedSaved = 0;
+  let addedRead = 0;
+  let addedNotes = 0;
+
+  if (hasSaved) {
+    const existingSaved = new Set(state.savedIds);
+    parsed.savedIds.forEach((id) => {
+      if (typeof id === 'string' && id.trim() && !existingSaved.has(id)) {
+        existingSaved.add(id);
+        addedSaved += 1;
+      }
+    });
+    state.savedIds = Array.from(existingSaved);
+  }
+
+  if (hasRead) {
+    const existingRead = new Set(state.readIds);
+    parsed.readIds.forEach((id) => {
+      if (typeof id === 'string' && id.trim() && !existingRead.has(id)) {
+        existingRead.add(id);
+        addedRead += 1;
+      }
+    });
+    state.readIds = Array.from(existingRead);
+  }
+
+  if (hasNotes) {
+    Object.entries(parsed.notes).forEach(([id, val]) => {
+      if (typeof id !== 'string' || !id.trim() || typeof val !== 'string') return;
+      const incoming = val.trim();
+      if (!incoming) return;
+      const current = typeof state.notes[id] === 'string' ? state.notes[id].trim() : '';
+      // Never wipe an existing non-empty local note
+      if (!current) {
+        state.notes[id] = val;
+        addedNotes += 1;
+      }
+    });
+  }
+
+  if (hasPrefs) {
+    const p = parsed.preferences;
+    if (VALID_THEMES.has(p.theme)) state.theme = p.theme;
+    if (VALID_FONTS.has(p.font)) state.font = p.font;
+    if (SIZE_LABELS[p.size]) state.size = p.size;
+    if (VALID_LAYOUTS.has(p.layout)) state.layout = p.layout;
+    if (VALID_SOURCES.has(p.source)) state.source = p.source;
+  }
+
+  saveState(true);
+  applyAppearance();
+  renderFiltered(false);
+
+  const summary = `Merged: +${addedSaved} saved, +${addedRead} read, +${addedNotes} notes.`;
+  showBackupStatus(summary, false);
+  showToast(summary);
+}
+
+function normalizeTitleKey(title) {
+  return String(title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function shortDateLabel(dateStr) {
+  const parts = String(dateStr || '').split('-');
+  if (parts.length !== 3) return dateStr;
+  const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+  if (Number.isNaN(d.getTime())) return dateStr;
+  return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+}
+
+function populateArchiveSelect() {
+  if (!archiveSelect) return;
+  const opts = [`<option value="latest">Today (Latest)</option>`];
+  archiveDates.forEach((entry, idx) => {
+    const countText = Number.isFinite(entry.total) ? ` (${entry.total})` : '';
+    const prefix = idx === 0 ? 'Latest · ' : '';
+    opts.push(`<option value="${escapeHtml(entry.date)}">${escapeHtml(prefix + shortDateLabel(entry.date) + countText)}</option>`);
+  });
+  archiveSelect.innerHTML = opts.join('');
+  renderArchiveControls();
+}
+
+async function fetchArchiveIndex() {
+  try {
+    const res = await fetch(ARCHIVE_INDEX_URL, { cache: 'no-cache' });
+    if (!res.ok) return [];
+    const data = await res.json();
+    if (!Array.isArray(data.dates)) return [];
+    return data.dates.filter(d => d && typeof d.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d.date));
+  } catch (_) {
+    return [];
+  }
+}
+
+async function loadLatestEdition() {
+  for (const url of EDITION_URLS) {
+    try {
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (!res.ok) continue;
+      const data = await res.json();
+      if (Array.isArray(data.briefs) && data.briefs.length > 0) {
+        briefs = data.briefs;
+        currentArchiveMode = 'latest';
+        editionMeta = data.editionLabel || editionMeta;
+        isLiveEdition = url.includes('edition.json') && !url.includes('sample-');
+        if (data.note) editionNote = data.note;
+        editionStatus = formatEditionStatus(data, isLiveEdition ? 'Live' : 'Preview');
+        if (!state.selectedId) state.selectedId = briefs[0].id;
+        updateEditionStatusUI();
+        renderArchiveControls();
+        return true;
+      }
+    } catch (_) {}
+  }
+  return false;
+}
+
+async function loadArchivedDate(dateStr) {
+  editionLabelEl.textContent = `Loading ${shortDateLabel(dateStr)}…`;
+  try {
+    const res = await fetch(`data/archive/${encodeURIComponent(dateStr)}.json`, { cache: 'no-cache' });
+    if (!res.ok) throw new Error('Archive missing');
+    const data = await res.json();
+    if (!Array.isArray(data.briefs)) throw new Error('Invalid archive');
+    briefs = data.briefs;
+    currentArchiveMode = dateStr;
+    editionMeta = `Archive · ${shortDateLabel(dateStr)}`;
+    isLiveEdition = true;
+    editionNote = data.note || editionNote;
+    editionStatus = formatEditionStatus(data, shortDateLabel(dateStr));
+    state.selectedId = briefs[0] ? briefs[0].id : '';
+    workspace.dataset.view = 'list';
+    updateEditionStatusUI();
+    renderArchiveControls();
+    renderFiltered(false);
+    showToast(`Opened ${shortDateLabel(dateStr)} archive`);
+  } catch (_) {
+    showToast(`Could not load archive for ${dateStr}`);
+    renderArchiveControls();
+  }
+}
+
+async function loadWeeklyMustRead() {
+  if (archiveDates.length === 0) {
+    // Graceful fallback: aggregate current loaded edition's Must-Read briefs
+    const mustOnly = briefs.filter(b => b.priority === 'must-read');
+    if (mustOnly.length === 0) {
+      showToast('No archived Must-Read editions available yet');
+      return;
+    }
+  }
+
+  editionLabelEl.textContent = 'Aggregating 7-Day Must-Read…';
+  const last7 = archiveDates.slice(0, 7);
+  const snapshots = [];
+
+  if (last7.length > 0) {
+    const settled = await Promise.allSettled(
+      last7.map(async (entry) => {
+        const res = await fetch(`data/archive/${encodeURIComponent(entry.date)}.json`, { cache: 'no-cache' });
+        if (!res.ok) return null;
+        const data = await res.json();
+        return { date: entry.date, data };
+      })
+    );
+    settled.forEach((s) => {
+      if (s.status === 'fulfilled' && s.value && Array.isArray(s.value.data.briefs)) {
+        snapshots.push(s.value);
+      }
+    });
+  }
+
+  if (snapshots.length === 0) {
+    // Fallback to latest edition
+    const res = await fetch(EDITION_URLS[0], { cache: 'no-cache' }).catch(() => null);
+    if (res && res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data.briefs)) {
+        snapshots.push({ date: data.editionDate || 'Latest', data });
+      }
+    }
+  }
+
+  const seenTitles = new Set();
+  const seenUrls = new Set();
+  const aggregated = [];
+
+  // Process newest first so fresher / merged / AI-enriched entries win deduplication
+  snapshots.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  snapshots.forEach(({ date, data }) => {
+    const dayTag = /^\d{4}-\d{2}-\d{2}$/.test(date) ? shortDateLabel(date) : date;
+    (data.briefs || []).forEach((b) => {
+      if (b.priority !== 'must-read') return;
+      const tKey = normalizeTitleKey(b.title);
+      const urls = (b.sources || []).map(s => String(s.url || '').split('?')[0].replace(/\/$/, '').toLowerCase()).filter(Boolean);
+      const dupTitle = tKey && seenTitles.has(tKey);
+      const dupUrl = urls.some(u => seenUrls.has(u));
+      if (dupTitle || dupUrl) return;
+      if (tKey) seenTitles.add(tKey);
+      urls.forEach(u => seenUrls.add(u));
+      aggregated.push({ ...b, _archiveDateLabel: dayTag });
+    });
+  });
+
+  briefs = aggregated;
+  currentArchiveMode = 'weekly';
+  state.cat = 'must-read';
+  editionMeta = `7-Day Must-Read · ${snapshots.length} ${snapshots.length === 1 ? 'day' : 'days'}`;
+  editionNote = `Deduplicated Must-Read revision feed across the last ${snapshots.length} archived ${snapshots.length === 1 ? 'edition' : 'editions'}.`;
+  editionStatus = snapshots.length > 0 ? formatEditionStatus(snapshots[0].data, '7-Day') : editionStatus;
+  state.selectedId = briefs[0] ? briefs[0].id : '';
+  workspace.dataset.view = 'list';
+  updateEditionStatusUI();
+  renderArchiveControls();
+  renderFiltered(true);
+  showToast(`Loaded ${aggregated.length} unique Must-Read briefs`);
 }
 
 function renderFiltered(scrollTab = false) {
@@ -378,6 +736,34 @@ function bindEvents() {
     renderFiltered(false);
   });
 
+  // Archive selector & 7-Day Must-Read toggle
+  if (archiveSelect) {
+    archiveSelect.addEventListener('change', async () => {
+      const val = archiveSelect.value;
+      if (val === 'latest') {
+        await loadLatestEdition();
+        workspace.dataset.view = 'list';
+        renderFiltered(false);
+        showToast('Showing today’s latest edition');
+      } else {
+        await loadArchivedDate(val);
+      }
+    });
+  }
+
+  if (weeklyBtn) {
+    weeklyBtn.addEventListener('click', async () => {
+      if (currentArchiveMode === 'weekly') {
+        await loadLatestEdition();
+        workspace.dataset.view = 'list';
+        renderFiltered(false);
+        showToast('Returned to latest edition');
+      } else {
+        await loadWeeklyMustRead();
+      }
+    });
+  }
+
   // Subject tabs (delegated)
   $('#subjectTabs').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-cat]');
@@ -395,7 +781,7 @@ function bindEvents() {
   });
   appearanceCloseBtn.addEventListener('click', () => setMenuOpen(false));
 
-  // Appearance choices (delegated — zero delay, immediate feedback)
+  // Appearance & backup choices (delegated)
   appearanceMenu.addEventListener('click', (e) => {
     const themeBtn = e.target.closest('[data-theme-choice]');
     if (themeBtn) {
@@ -424,8 +810,34 @@ function bindEvents() {
       if (state.layout === 'focus') workspace.dataset.view = 'list';
       saveState();
       applyAppearance();
+      return;
+    }
+    if (e.target.closest('#exportJsonBtn')) {
+      exportJsonBackup();
+      return;
+    }
+    if (e.target.closest('#importJsonBtn')) {
+      if (importBackupInput) importBackupInput.click();
+      return;
+    }
+    if (e.target.closest('#exportMdMenuBtn')) {
+      exportMarkdown();
     }
   });
+
+  if (importBackupInput) {
+    importBackupInput.addEventListener('change', async () => {
+      const file = importBackupInput.files && importBackupInput.files[0];
+      importBackupInput.value = '';
+      if (!file) return;
+      try {
+        const text = await file.text();
+        mergeJsonBackup(text);
+      } catch (_) {
+        showBackupStatus('Could not read the selected file.', true);
+      }
+    });
+  }
 
   document.addEventListener('click', (e) => {
     if (!appearanceMenu.hidden && !appearanceMenu.contains(e.target) && e.target !== appearanceBtn && !appearanceBtn.contains(e.target)) {
@@ -439,7 +851,7 @@ function bindEvents() {
       appearanceBtn.focus();
       return;
     }
-    if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
     if (e.key !== 'j' && e.key !== 'k') return;
     if (!filteredCache.length) return;
     const cur = Math.max(0, filteredCache.findIndex(b => b.id === state.selectedId));
@@ -520,8 +932,9 @@ function bindEvents() {
         ...(b.bullets || []).map(x => `• ${x}`),
         '',
         `Why it matters: ${b.why}`,
+        b.prelimsHook ? `Prelims Hook: ${b.prelimsHook}` : '',
         state.notes[b.id] ? `\nMy Note: ${state.notes[b.id]}` : ''
-      ].join('\n').trim();
+      ].filter(Boolean).join('\n').trim();
       try {
         await navigator.clipboard.writeText(text);
         showToast('Brief copied');
@@ -556,34 +969,22 @@ function bindEvents() {
   $('#exportBtn').addEventListener('click', exportMarkdown);
 }
 
-async function loadEdition() {
-  for (const url of EDITION_URLS) {
-    try {
-      const res = await fetch(url, { cache: 'no-cache' });
-      if (!res.ok) continue;
-      const data = await res.json();
-      if (Array.isArray(data.briefs) && data.briefs.length > 0) {
-        briefs = data.briefs;
-        editionMeta = data.editionLabel || editionMeta;
-        isLiveEdition = url.includes('edition.json') && !url.includes('sample-');
-        if (data.note) editionNote = data.note;
-        if (!state.selectedId) state.selectedId = briefs[0].id;
-        return true;
-      }
-    } catch (_) {}
-  }
-  return false;
-}
-
 async function init() {
   applyAppearance();
   bindEvents();
-  const ok = await loadEdition();
+
+  const [ok, dates] = await Promise.all([loadLatestEdition(), fetchArchiveIndex()]);
+  archiveDates = dates;
+  populateArchiveSelect();
+
   if (!ok) {
     editionLabelEl.textContent = 'Offline / Error';
+    editionStatus = 'Edition unavailable offline';
+    updateEditionStatusUI();
     readerInner.innerHTML = `<div class="empty-state">Could not load edition data. Open via HTTP/HTTPS server to load briefs.</div>`;
     return;
   }
+
   // If Must-Read is empty for some reason, gracefully show All
   if (state.cat === 'must-read' && !briefs.some(b => b.priority === 'must-read')) {
     state.cat = 'all';

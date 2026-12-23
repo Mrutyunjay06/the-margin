@@ -1,6 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#FAF9F5"/>
-  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#E5E1D6" stroke-width="6"/>
-  <rect x="108" y="128" width="14" height="256" rx="7" fill="#B85A3A"/>
-  <text x="158" y="344" font-family="Georgia, 'Times New Roman', serif" font-size="250" font-weight="600" fill="#1F1E1C">M</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Palette (swap these hex values to re-theme the icon) -->
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D45D3A"/>
+      <stop offset="100%" stop-color="#BC4B2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg-grad)"/>
+  <path d="M 102 128 H 184 L 265 326 L 340 128 H 410 V 140 C 394 140 384 146 384 166 V 346 C 384 366 394 372 410 372 V 384 H 314 V 372 C 330 372 340 366 340 346 V 184 L 262 384 H 244 L 158 176 V 346 C 158 366 168 372 186 372 V 384 H 102 V 372 C 122 372 134 366 134 346 V 166 C 134 146 122 140 102 140 Z" fill="#FFFFFF"/>
 </svg>

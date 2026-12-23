@@ -2,9 +2,10 @@ name: Update Daily UPSC Edition
 
 on:
   schedule:
-    # 6:30 AM IST (01:00 UTC) and 6:30 PM IST (13:00 UTC) every day
-    - cron: '0 1 * * *'
-    - cron: '0 13 * * *'
+    # 5:45 AM IST (00:15 UTC) and 5:45 PM IST (12:15 UTC) every day
+    # Buffered 45 min ahead of 6:30 AM/PM IST to absorb GitHub Actions queue drift
+    - cron: '15 0 * * *'
+    - cron: '15 12 * * *'
   workflow_dispatch:
 
 permissions:
@@ -25,18 +26,19 @@ jobs:
       - name: Fetch & curate The Hindu + Indian Express RSS
         env:
           # Optional: add GEMINI_API_KEY in Settings > Secrets > Actions for AI-enriched briefs.
-          # If omitted, the script automatically uses rule-based UPSC syllabus triage.
+          # Optional: override model via GEMINI_MODEL repository variable or secret.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || secrets.GEMINI_MODEL }}
         run: python3 scripts/fetch_and_curate.py
 
-      - name: Commit updated edition.json if changed
+      - name: Commit updated edition and archive if changed
         run: |
-          if git diff --quiet data/edition.json; then
-            echo "No changes to data/edition.json"
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "No changes in data/"
             exit 0
           fi
           git config user.name "the-margin-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/edition.json
+          git add -A data/
           git commit -m "Update daily UPSC edition ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git push

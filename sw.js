@@ -1,11 +1,14 @@
-const CACHE_NAME = 'the-margin-v2';
+const CACHE_NAME = 'the-margin-v3';
 const APP_SHELL = [
   './',
   './index.html',
-  './styles.css?v=2',
-  './app.js?v=2',
+  './styles.css?v=3',
+  './app.js?v=3',
   './manifest.webmanifest',
-  './icons/icon.svg',
+  './icons/icon.svg?v=3',
+  './icons/apple-touch-icon.png?v=3',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
   './data/sample-edition.json'
 ];
 
@@ -29,7 +32,7 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
 
-  // Network-first for daily edition JSON so morning/evening updates appear right away
+  // Network-first with cache fallback for edition.json and data/archive/*
   if (req.url.includes('/data/')) {
     event.respondWith(
       fetch(req)

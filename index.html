@@ -18,12 +18,12 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="The Margin" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
-  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
   <title>The Margin — The Hindu &amp; Indian Express for UPSC</title>
 </head>
 <body>
@@ -120,6 +120,27 @@
         <button type="button" class="choice-btn" data-layout-choice="focus" aria-pressed="false">Focus Mode</button>
       </div>
     </div>
+
+    <div class="pop-section">
+      <p class="pop-title">Data &amp; Backup</p>
+      <div class="pop-grid-2">
+        <button type="button" class="choice-btn choice-btn-row" id="exportJsonBtn" title="Download bookmarks, read history, notes, and settings as JSON">
+          <span>Export Backup</span>
+          <span class="btn-ext">.json</span>
+        </button>
+        <button type="button" class="choice-btn choice-btn-row" id="importJsonBtn" title="Merge a previously exported JSON backup without wiping current notes">
+          <span>Import Backup</span>
+          <span class="btn-ext">.json</span>
+        </button>
+      </div>
+      <button type="button" class="choice-btn choice-btn-wide" id="exportMdMenuBtn" style="margin-top:6px" title="Export saved briefs and notes as Markdown">
+        <span>Export Notes (.md)</span>
+      </button>
+      <input type="file" id="importBackupInput" accept=".json,application/json" hidden />
+      <div class="backup-status" id="backupStatus" role="status" aria-live="polite" hidden></div>
+    </div>
+
+    <div class="edition-status-line" id="editionStatusLine" aria-live="polite">Loading status…</div>
   </div>
 
   <nav class="tabs-bar" aria-label="UPSC subject filters">
@@ -140,6 +161,13 @@
   <main class="workspace" id="workspace" data-layout="split" data-view="list">
     <section class="list-pane" aria-label="Filtered news briefs">
       <div class="list-toolbar">
+        <div class="archive-bar">
+          <label class="sr-only" for="archiveSelect">Edition date</label>
+          <select id="archiveSelect" class="archive-select" aria-label="Choose edition date">
+            <option value="latest">Today (Latest)</option>
+          </select>
+          <button type="button" id="weeklyBtn" class="weekly-pill" aria-pressed="false" title="Aggregate unique Must-Read briefs from the last 7 archived days">7-Day Must-Read</button>
+        </div>
         <div class="search-wrap">
           <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="8"></circle>
@@ -162,6 +190,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=2" defer></script>
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>
