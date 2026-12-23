@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23T13:45:06.889018+05:30",
+  "updatedAt": "2026-12-23T14:17:45.650179+05:30",
   "retentionDays": 14,
   "dates": [
     {
       "date": "2026-12-23",
       "label": "23 Dec 2026",
-      "editionLabel": "Live · 23 Dec 2026, 01:45 PM IST",
-      "total": 19,
-      "mustRead": 8,
-      "enrichment_mode": "ai",
-      "generated_at_ist": "23 Dec 2026, 01:45 PM IST"
+      "editionLabel": "23 Dec 2026 · 2:17 PM IST",
+      "total": 30,
+      "mustRead": 12,
+      "triage_mode": "rules",
+      "generated_at_ist": "23 Dec 2026, 02:17 PM IST"
     }
   ]
 }

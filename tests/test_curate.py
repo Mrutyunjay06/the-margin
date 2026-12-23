@@ -6,133 +6,131 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-spec = importlib.util.spec_from_file_location("fc", Path(__file__).parent.parent / "scripts/fetch_and_curate.py")
+spec = importlib.util.spec_from_file_location("fc", Path(__file__).parent.parent / "scripts" / "fetch_and_curate.py")
 fc = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(fc)
 
 
-def item(title, desc="", code="TH", n=1, section="National"):
-    host = "www.thehindu.com/x/article%d.ece" % n if code == "TH" else "indianexpress.com/article/x-%d/" % (1000000 + n)
-    return {"title": title, "desc": desc, "section": section, "section_boost": 3, "source_code": code,
-            "source_label": code, "url": "https://" + host, "pub": dt.datetime.now(fc.IST)}
+def make_item(title, deck=None, code="TH", n=1, section="National"):
+    url = (
+        f"https://www.thehindu.com/news/article{n}.ece"
+        if code == "TH"
+        else f"https://indianexpress.com/article/india/story-{1000000 + n}/"
+    )
+    return {
+        "source_code": code,
+        "source_name": "The Hindu" if code == "TH" else "The Indian Express",
+        "section": section,
+        "section_boost": 3,
+        "title": title,
+        "deck": deck,
+        "url": url,
+        "pub": dt.datetime.now(fc.IST),
+    }
 
 
-class Tests(unittest.TestCase):
-    def test_syllabus_news_survives_noise_filter(self):
-        for t in ["Online Gaming Act challenged", "US open to trade talks with India",
-                  "Non-state actor threat in Red Sea", "Data theft under DPDP Act",
-                  "Supreme Court ruling on murder", "Section 377 was also read down"]:
-            self.assertIsNone(fc.NOISE_PATTERNS.search(t), t)
-        for t in ["Winter Session LIVE updates", "Sensex falls 300 points"]:
-            self.assertIsNotNone(fc.NOISE_PATTERNS.search(t), t)
-        self.assertIn("read down", fc.clean_text("Section 377 was also read down."))
+class NewspaperOnlyTests(unittest.TestCase):
+    def test_clean_headline_strips_entities_and_source_suffix(self):
+        self.assertEqual(
+            fc.clean_headline("Parliament &amp; Federalism &amp;#8212; Key Debate - The Indian Express"),
+            "Parliament & Federalism — Key Debate",
+        )
+        self.assertEqual(
+            fc.clean_headline("RBI holds repo rate steady | The Hindu"),
+            "RBI holds repo rate steady",
+        )
 
-    def test_keywords(self):
-        self.assertIsNone(fc.score_article(item("Man who climbed tower rescued after hours")))
-        for t in ["Floods and cyclones ravage the coast", "Archaeology survey finds ancient site"]:
-            self.assertGreater(fc.score_article(item(t, section="Editorial"))["raw_kw_score"], 0, t)
+    def test_clean_verbatim_deck_drops_boilerplate_and_duplicates(self):
+        h = "Supreme Court examines Article 200 assent timelines"
+        self.assertIsNone(fc.clean_verbatim_deck("", h))
+        self.assertIsNone(fc.clean_verbatim_deck(h, h))
+        self.assertIsNone(fc.clean_verbatim_deck(f"<a href='https://x'>{h}</a>&nbsp;&nbsp;<font>The Indian Express</font>", h))
+        self.assertIsNone(fc.clean_verbatim_deck("Follow us on X for live updates and alerts.", h))
+        real = "A Constitution Bench hears submissions from four States on gubernatorial delay in clearing Bills."
+        self.assertEqual(fc.clean_verbatim_deck(real, h), real)
 
-    def test_dedup_by_article_id(self):
-        a = fc.score_article(item("Trump meets Israel PM on Iran military action", code="IE", n=5, section="World", desc="Iran sanctions and nuclear talks"))
-        b = dict(a, url=a["url"] + "2", title="A wholly different headline", tokens=fc.tokenize("wholly different headline"))
-        self.assertEqual(len(fc.deduplicate_and_merge([a, b])), 1)
+    def test_noise_filter_and_policy_exception(self):
+        for noisy in [
+            "Sensex falls 300 points amid IT selloff",
+            "Rupee slips 12 paise against US dollar",
+            "IPL 2026: RCB beats CSK by 6 wickets",
+            "BJP slams Congress over election rally remarks",
+            "Water supply disrupted due to pipeline leak in South Delhi",
+        ]:
+            self.assertIsNone(fc.score_article(make_item(noisy)), noisy)
+        self.assertIsNotNone(
+            fc.score_article(make_item("National Sports Awards 2026: Ministry revises sports governance norms"))
+        )
 
-    def test_ids_stable_across_retitle(self):
-        old = [{"id": "keepme", "sources": [{"url": "https://www.thehindu.com/a/article9.ece"}]}]
-        new = [{"id": "new", "sources": [{"url": "https://www.thehindu.com/b/article9.ece"}]}]
-        self.assertEqual(fc.carry_forward(new, old)[0]["id"], "keepme")
+    def test_dedup_merges_th_and_ie_and_borrows_verbatim_deck(self):
+        th = fc.score_article(make_item("Parliament agrees to debate tribal protests in Lok Sabha", deck="Lok Sabha to take up debate next week after Opposition notice.", code="TH", n=1))
+        ie = fc.score_article(make_item("Parliament agrees to debate tribal protests amid Lok Sabha stalemate", deck=None, code="IE", n=2))
+        clusters = fc.deduplicate_and_merge([ie, th])
+        self.assertEqual(len(clusters), 1)
+        story = fc.build_story(clusters[0], is_must_read=True)
+        self.assertEqual({s["code"] for s in story["sources"]}, {"TH", "IE"})
+        self.assertEqual(story["deck"], "Lok Sabha to take up debate next week after Opposition notice.")
+        for forbidden in ("bullets", "why", "prelimsHook", "prelims", "mainsQ", "keywords", "hook", "readMins"):
+            self.assertNotIn(forbidden, story)
 
-    def brief(self, desc):
-        art = fc.score_article(item("Parliament passes banking Bill", desc, section="Editorial"))
-        return fc.build_brief(fc.deduplicate_and_merge([art])[0])
+    def test_ai_triage_metadata_only_never_rewrites_prose(self):
+        a = fc.score_article(make_item("Parliament passes banking reform Bill", "Passed in the Lok Sabha after debate.", code="TH", n=1, section="Editorial"))
+        b = fc.score_article(make_item("House clears key banking reform Bill", None, code="IE", n=2, section="Editorial"))
+        c = fc.score_article(make_item("Local civic body holds routine meeting", None, code="TH", n=3, section="Editorial"))
+        clusters = fc.deduplicate_and_merge([a, b, c])
+        by_url = {cl["primary"]["sources"][0]["url"] if "sources" in cl["primary"] else cl["primary"]["url"]: cl["primary"]["id"] for cl in clusters}
+        id_a = next(cl["primary"]["id"] for cl in clusters if cl["primary"]["url"].endswith("article1.ece"))
+        id_b = next(cl["primary"]["id"] for cl in clusters if "story-1000002" in cl["primary"]["url"])
+        id_c = next(cl["primary"]["id"] for cl in clusters if cl["primary"]["url"].endswith("article3.ece"))
 
-    def test_headline_only_gets_no_invented_takeaways(self):
-        b = self.brief("")
-        out = fc.apply_ai(b, {"topic": "Parliament & Legislatures", "bullets": ["Invented."], "hook": "Invented."})
-        self.assertEqual((out["bullets"], out["hook"]), ([], ""))
-
-    def test_unsupported_numbers_rejected(self):
-        b = self.brief("The Lok Sabha passed the banking Bill after 4 hours of debate.")
-        out = fc.apply_ai(b, {"topic": "Economy & Budget", "bullets": ["Debate took 4 hours.", "It cost 900 crore."]})
-        self.assertEqual(out["bullets"], ["Debate took 4 hours."])
-        self.assertEqual(out["paper"], "GS-3")
+        reply = mock.MagicMock()
+        payload = {
+            "items": [
+                {"id": id_a, "keep": True, "mustRead": True, "paper": "GS-3", "topic": "Economy & Banking", "tags": ["Editorial", "Prelims"], "title": "SHOULD BE IGNORED"},
+                {"id": id_b, "keep": True, "mustRead": False, "paper": "GS-3", "topic": "Economy & Banking", "duplicateOf": id_a},
+                {"id": id_c, "keep": False, "mustRead": False, "paper": "GS-2", "topic": "Local"},
+            ]
+        }
+        reply.__enter__.return_value.read.return_value = json.dumps({"output_text": json.dumps(payload)}).encode()
+        with mock.patch.object(fc.urllib.request, "urlopen", return_value=reply):
+            kept, dropped, merged = fc.ai_triage_clusters(clusters, "test-key")
+        self.assertEqual((len(kept), dropped, merged), (1, 1, 1))
+        self.assertEqual(kept[0]["primary"]["title"], "Parliament passes banking reform Bill")
+        self.assertEqual(kept[0]["primary"]["paper"], "GS-3")
+        self.assertEqual(kept[0]["primary"]["topic"], "Economy & Banking")
+        self.assertEqual(kept[0]["source_codes"], {"TH", "IE"})
 
     def test_outage_keeps_previous_edition(self):
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "edition.json"
-            out.write_text("previous")
-            with mock.patch.object(fc, "OUT_PATH", out), mock.patch.object(fc, "fetch_xml", side_effect=OSError), mock.patch("sys.argv", ["x", "--no-ai"]):
+            out.write_text("previous", encoding="utf-8")
+            with (
+                mock.patch.object(fc, "OUT_PATH", out),
+                mock.patch.object(fc, "fetch_th_items", return_value=[]),
+                mock.patch.object(fc, "fetch_ie_items", return_value=[]),
+                mock.patch("sys.argv", ["x", "--no-ai"]),
+            ):
                 self.assertEqual(fc.main(), 1)
-            self.assertEqual(out.read_text(), "previous")
+            self.assertEqual(out.read_text(encoding="utf-8"), "previous")
 
-    def test_full_run_and_evening_merge(self):
-        words = ["Parliament", "Supreme Court", "RBI inflation", "Climate emissions", "ISRO satellite",
-                 "Election Commission", "Finance Commission", "Aravalli wetland", "Nuclear treaty", "Delimitation Bill"]
+    def test_archive_pruning_14_days(self):
         with tempfile.TemporaryDirectory() as d:
-            d = Path(d)
-            patches = [mock.patch.object(fc, "OUT_PATH", d / "edition.json"),
-                       mock.patch.object(fc, "ARCHIVE_DIR", d / "archive"),
-                       mock.patch.object(fc, "ARCHIVE_INDEX_PATH", d / "archive/index.json"),
-                       mock.patch.object(fc, "fetch_ie_items", return_value=[]),
-                       mock.patch("sys.argv", ["x", "--no-ai"])]
-            for p in patches:
-                p.start()
-                self.addCleanup(p.stop)
-            for start in (0, 100):
-                rows = [item(f"{w} ruling number{start + i} update{i * 7 + start}", n=start + i) for i, w in enumerate(words)]
-                with mock.patch.object(fc, "fetch_th_items", return_value=rows):
-                    self.assertEqual(fc.main(), 0)
-            now = json.loads((d / "edition.json").read_text())
-            snap = json.loads(next((d / "archive").glob("2*.json")).read_text())
-            self.assertGreater(len(snap["briefs"]), len(now["briefs"]))
-            self.assertNotIn("_snippet", json.dumps(now))
-            self.assertIn("Indian Express", now["sourceWarning"])
-
-    def test_gemini_retry_duplicates_and_low_relevance(self):
-        def brief(i):
-            return fc.build_brief(fc.deduplicate_and_merge([fc.score_article(
-                item("Parliament passes banking Bill", "Passed in the Lok Sabha today.", n=i, section="Editorial"))])[0])
-        a, b, c = brief(1), brief(2), brief(3)
-        b["sources"][0]["code"] = "IE"
-        rows = [{"id": a["id"], "topic": "Economy & Budget", "relevance": 4},
-                {"id": b["id"], "duplicateOf": a["id"], "relevance": 4},
-                {"id": c["id"], "relevance": 1}]
-        reply = mock.MagicMock()
-        reply.__enter__.return_value.read.return_value = json.dumps({"output_text": json.dumps({"items": rows})}).encode()
-        limited = fc.urllib.error.HTTPError("u", 429, "slow down", {}, None)
-        with mock.patch.object(fc.urllib.request, "urlopen", side_effect=[limited, reply]), mock.patch.object(fc.time, "sleep"):
-            out, count = fc.enrich_with_gemini([a, b, c], "key")
-        self.assertEqual((count, [x["id"] for x in out]), (3, [a["id"]]))
-        self.assertEqual([s["code"] for s in out[0]["sources"]], ["TH", "IE"])
-
-    def test_gemini_skipped_items_are_requested_again(self):
-        briefs = []
-        for i in range(12):
-            art = fc.score_article(item("Parliament passes banking Bill", n=i + 1, section="Editorial"))
-            briefs.append(fc.build_brief(fc.deduplicate_and_merge([art])[0]))
-        sizes = []
-
-        def fake(body, key):
-            rows = json.loads(body["input"])
-            sizes.append(len(rows))
-            answered = rows[:2] if len(rows) == 12 else rows
-            return {"output_text": json.dumps({"items": [{"id": r["id"], "relevance": 3} for r in answered]})}
-
-        with mock.patch.object(fc, "call_gemini", side_effect=fake):
-            out, count = fc.enrich_with_gemini(briefs, "key")
-        self.assertEqual((count, len(out), sizes), (12, 12, [12, 5, 5]))
-
-    def test_repealed_law_and_reworded_duplicates(self):
-        card = {"prelims": [{"k": "Statute", "v": "Foreigners Act, 1946"}, {"k": "Article", "v": "Article 14"}],
-                "prelimsHook": "Set up under the Foreigners (Tribunals) Order, 1964."}
-        out = fc.scrub_repealed(card)
-        self.assertEqual(([x["k"] for x in out["prelims"]], out["prelimsHook"]), (["Article"], ""))
-        cards = [{"id": "a", "title": "Government agrees to debate tribal protests", "sources": [{"code": "TH"}]},
-                 {"id": "b", "title": "Government to discuss tribal issues Monday", "sources": [{"code": "IE"}]},
-                 {"id": "c", "title": "ISRO tests parachute", "sources": [{"code": "IE"}]}]
-        out = fc.merge_cards(cards, {"b": "a", "c": "a"})
-        self.assertEqual([x["id"] for x in out], ["a", "c"])
-        self.assertEqual(len(out[0]["sources"]), 2)
+            d_path = Path(d)
+            now = dt.datetime(2026, 12, 23, 6, 0, tzinfo=fc.IST)
+            for delta in (0, 5, 13, 14, 20):
+                day = (now.date() - dt.timedelta(days=delta)).isoformat()
+                (d_path / f"{day}.json").write_text(
+                    json.dumps({"stories": [], "stats": {"total": 10, "mustRead": 5}, "editionLabel": day}),
+                    encoding="utf-8",
+                )
+            with (
+                mock.patch.object(fc, "ARCHIVE_DIR", d_path),
+                mock.patch.object(fc, "ARCHIVE_INDEX_PATH", d_path / "index.json"),
+            ):
+                _, pruned = fc.update_archive(now, {"stories": [], "stats": {"total": 30, "mustRead": 12}, "editionLabel": "today"})
+                idx = json.loads((d_path / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual(pruned, 2)
+            self.assertEqual([x["date"] for x in idx["dates"]], ["2026-12-23", "2026-12-18", "2026-12-10"])
 
 
 if __name__ == "__main__":

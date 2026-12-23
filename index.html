@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <script src="theme.js?v=4"></script>
-  <meta name="description" content="Calm, zero-ad UPSC current affairs reader exclusively from The Hindu and The Indian Express." />
+  <meta name="description" content="Calm, ad-free, newspaper-only UPSC current affairs index linking directly to The Hindu and The Indian Express." />
   <meta name="theme-color" content="#FAF9F5" id="themeColorMeta" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -25,11 +25,7 @@
     <div class="topbar-inner">
       <div class="brand">
         <h1 class="brand-title">The Margin</h1>
-        <span class="brand-sub">The Hindu · Indian Express</span>
-      </div>
-
-      <div class="progress-meta" id="progressMeta" aria-live="polite">
-        <span id="progressText">0/0 read</span>
+        <span class="brand-sub" id="mastheadDate">Loading…</span>
       </div>
 
       <div class="topbar-actions">
@@ -39,15 +35,7 @@
           <button type="button" class="seg-btn" data-source="IE" aria-pressed="false" title="Indian Express only">IE</button>
         </div>
 
-        <button type="button" class="icon-btn" id="appearanceBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearanceMenu" aria-label="Reading appearance settings" title="Appearance (Theme, Font, Size)">Aa</button>
-
-        <button type="button" class="icon-btn" id="exportBtn" aria-label="Export saved briefs as Markdown" title="Export Saved Notes (.md)">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3v12"></path>
-            <path d="m7 10 5 5 5-5"></path>
-            <path d="M5 21h14"></path>
-          </svg>
-        </button>
+        <button type="button" class="icon-btn" id="appearanceBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="appearanceMenu" aria-label="Reading settings and backup" title="Appearance &amp; Backup (Aa)">Aa</button>
       </div>
     </div>
     <div class="progress-track" aria-hidden="true">
@@ -55,10 +43,10 @@
     </div>
   </header>
 
-  <div id="appearanceMenu" class="appearance-menu" role="dialog" aria-label="Appearance settings" hidden>
+  <div id="appearanceMenu" class="appearance-menu" role="dialog" aria-label="Reading settings" hidden>
     <div class="pop-header">
-      <p class="pop-title" style="margin:0">Appearance</p>
-      <button type="button" class="pop-close" id="appearanceCloseBtn" aria-label="Close appearance menu">×</button>
+      <p class="pop-title" style="margin:0">Reading Settings</p>
+      <button type="button" class="pop-close" id="appearanceCloseBtn" aria-label="Close settings menu">×</button>
     </div>
 
     <div class="pop-section">
@@ -96,7 +84,7 @@
     <div class="pop-section">
       <div class="pop-title-row">
         <p class="pop-title">Text Size</p>
-        <span class="pop-readout" id="sizeReadout">Medium · 16px</span>
+        <span class="pop-readout" id="sizeReadout">Medium</span>
       </div>
       <div class="pop-grid-4" role="group" aria-label="Reading text size">
         <button type="button" class="choice-btn" data-size-choice="sm" aria-pressed="false">S</button>
@@ -104,32 +92,30 @@
         <button type="button" class="choice-btn" data-size-choice="lg" aria-pressed="false">L</button>
         <button type="button" class="choice-btn" data-size-choice="xl" aria-pressed="false">XL</button>
       </div>
-      <div class="size-preview" aria-hidden="true">Cooperative federalism requires constitutional balance.</div>
     </div>
 
     <div class="pop-section">
-      <p class="pop-title">Layout (iPad / Desktop)</p>
-      <div class="pop-grid-2" role="group" aria-label="Reading layout">
-        <button type="button" class="choice-btn" data-layout-choice="split" aria-pressed="true">Split View</button>
-        <button type="button" class="choice-btn" data-layout-choice="focus" aria-pressed="false">Focus Mode</button>
-      </div>
+      <label class="toggle-row" for="autoReadToggle">
+        <span>Auto-mark read on open</span>
+        <input type="checkbox" id="autoReadToggle" checked />
+      </label>
     </div>
 
     <div class="pop-section">
       <p class="pop-title">Data &amp; Backup</p>
-      <div class="pop-grid-2">
-        <button type="button" class="choice-btn choice-btn-row" id="exportJsonBtn" title="Download bookmarks, read history, notes, and settings as JSON">
+      <button type="button" class="choice-btn choice-btn-wide" id="exportMdMenuBtn" title="Export saved stories, links, and notes as Markdown">
+        <span>Export Notes (.md)</span>
+      </button>
+      <div class="pop-grid-2" style="margin-top:6px">
+        <button type="button" class="choice-btn choice-btn-row" id="exportJsonBtn" title="Export bookmarks, read history, notes, and settings as JSON">
           <span>Export Backup</span>
           <span class="btn-ext">.json</span>
         </button>
-        <button type="button" class="choice-btn choice-btn-row" id="importJsonBtn" title="Merge a previously exported JSON backup without wiping current notes">
+        <button type="button" class="choice-btn choice-btn-row" id="importJsonBtn" title="Merge a JSON backup without wiping current notes">
           <span>Import Backup</span>
           <span class="btn-ext">.json</span>
         </button>
       </div>
-      <button type="button" class="choice-btn choice-btn-wide" id="exportMdMenuBtn" style="margin-top:6px" title="Export saved briefs and notes as Markdown">
-        <span>Export Notes (.md)</span>
-      </button>
       <input type="file" id="importBackupInput" accept=".json,application/json" hidden />
       <div class="backup-status" id="backupStatus" role="status" aria-live="polite" hidden></div>
     </div>
@@ -138,51 +124,60 @@
   </div>
 
   <nav class="tabs-bar" aria-label="UPSC subject filters">
-    <div class="tabs-scroll" role="group" aria-label="Subjects" id="subjectTabs">
-      <button type="button" class="tab-btn" data-cat="must-read" aria-pressed="true">Must-Read</button>
-      <button type="button" class="tab-btn" data-cat="all" aria-pressed="false">All</button>
-      <button type="button" class="tab-btn" data-cat="GS-1" aria-pressed="false">GS-1</button>
-      <button type="button" class="tab-btn" data-cat="GS-2" aria-pressed="false">GS-2</button>
-      <button type="button" class="tab-btn" data-cat="GS-3" aria-pressed="false">GS-3</button>
-      <button type="button" class="tab-btn" data-cat="GS-4" aria-pressed="false">GS-4</button>
-      <button type="button" class="tab-btn" data-cat="Prelims" aria-pressed="false">Prelims</button>
-      <button type="button" class="tab-btn" data-cat="Editorial" aria-pressed="false">Editorial</button>
-      <button type="button" class="tab-btn" data-cat="Explained" aria-pressed="false">Explained</button>
-      <button type="button" class="tab-btn" data-cat="saved" aria-pressed="false">Saved <span class="tab-count" id="savedCount">(0)</span></button>
+    <div class="tabs-inner">
+      <div class="tabs-scroll" role="tablist" id="subjectTabs">
+        <button type="button" class="tab-btn" role="tab" data-cat="must-read" aria-selected="true">Must-Read</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="all" aria-selected="false">All</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="GS-1" aria-selected="false">GS-1</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="GS-2" aria-selected="false">GS-2</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="GS-3" aria-selected="false">GS-3</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="GS-4" aria-selected="false">GS-4</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="Editorial" aria-selected="false">Editorial</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="Explained" aria-selected="false">Explained</button>
+        <button type="button" class="tab-btn" role="tab" data-cat="saved" aria-selected="false">Saved <span class="tab-count" id="savedCount">(0)</span></button>
+      </div>
     </div>
   </nav>
 
-  <main class="workspace" id="workspace" data-layout="split" data-view="list">
-    <section class="list-pane" aria-label="Filtered news briefs">
-      <div class="list-toolbar">
-        <div class="archive-bar">
-          <label class="sr-only" for="archiveSelect">Edition date</label>
-          <select id="archiveSelect" class="archive-select" aria-label="Choose edition date">
-            <option value="latest">Today (Latest)</option>
-          </select>
-          <button type="button" id="weeklyBtn" class="weekly-pill" aria-pressed="false" title="Aggregate unique Must-Read briefs from the last 7 archived days">7-Day Must-Read</button>
-        </div>
-        <div class="search-wrap">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="8"></circle>
-            <path d="m21 21-4.3-4.3"></path>
-          </svg>
-          <input type="search" id="searchInput" class="search-input" placeholder="Search topic, article, Act, committee…" aria-label="Search briefs" />
-        </div>
-        <div class="edition-strip">
-          <span id="editionLabel">Loading edition…</span>
-          <span id="resultCount">0 briefs</span>
-        </div>
+  <main class="feed-shell" aria-label="Curated newspaper index">
+    <section class="controls-bar" aria-label="Edition archive and search">
+      <div class="controls-row">
+        <label class="sr-only" for="archiveSelect">Edition date</label>
+        <select id="archiveSelect" class="archive-select" aria-label="Choose edition date">
+          <option value="latest">Today (Latest)</option>
+        </select>
+        <button type="button" id="weeklyBtn" class="weekly-pill" aria-pressed="false" title="Unique Must-Read headlines from the last 7 archived days">7-Day Must-Read</button>
       </div>
-      <ul class="story-list" id="storyList" role="list"></ul>
+
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input type="search" id="searchInput" class="search-input" placeholder="Filter headlines, topics, or papers…" aria-label="Search headlines" />
+      </div>
+
+      <div class="edition-strip">
+        <span id="editionSummary">Loading edition…</span>
+        <span class="edition-counts">
+          <span id="resultCount">0 stories</span>
+          <span aria-hidden="true">·</span>
+          <span id="progressText">0/0 read</span>
+        </span>
+      </div>
     </section>
 
-    <article class="reader-pane" id="readerPane" aria-label="Selected brief detail">
-      <div class="reader-inner" id="readerInner"></div>
-    </article>
+    <ul class="story-list" id="storyList" role="list"></ul>
+
+    <footer class="feed-footer">
+      Headlines and descriptions appear verbatim from <strong>The Hindu</strong> and <strong>The Indian Express</strong>. Every link opens the original article directly.
+    </footer>
   </main>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+    <button type="button" class="toast-undo" id="toastUndo" hidden>Undo</button>
+  </div>
 
   <script src="app.js?v=4" defer></script>
 </body>

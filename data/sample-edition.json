@@ -1,0 +1,127 @@
+{
+  "editionLabel": "Preview · Sample Edition",
+  "editionDate": "2026-12-23",
+  "generatedAt": "2026-12-23T06:30:00+05:30",
+  "generated_at_ist": "23 Dec 2026, 06:30 AM IST",
+  "updatedTimeIst": "6:30 AM IST",
+  "triage_mode": "rules",
+  "triage_model": "",
+  "sources": ["The Hindu", "The Indian Express"],
+  "stats": {
+    "total": 4,
+    "mustRead": 3,
+    "mergedDuplicates": 2,
+    "withTheHindu": 3,
+    "withIndianExpress": 3,
+    "withDeck": 2,
+    "ieDirectResolved": 0,
+    "ieGnewsAttempted": 0,
+    "byPaper": { "GS-2": 2, "GS-3": 2 }
+  },
+  "stories": [
+    {
+      "id": "fed-art200",
+      "title": "Supreme Court examines constitutional limits on Governors withholding assent to State Bills",
+      "deck": "A Constitution Bench reviews the scope of Article 200 and timelines for returning non-Money Bills passed by elected legislatures.",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": ["Must-Read", "Editorial", "Prelims"],
+      "priority": "must-read",
+      "publishedIso": "2026-12-23T06:10:00+05:30",
+      "publishedLabel": "23 Dec, 6:10 AM IST",
+      "score": 18,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/",
+          "publishedIso": "2026-12-23T06:10:00+05:30",
+          "publishedLabel": "23 Dec, 6:10 AM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/section/explained/",
+          "publishedIso": "2026-12-23T05:50:00+05:30",
+          "publishedLabel": "23 Dec, 5:50 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "rbi-mpc-inflation",
+      "title": "RBI Monetary Policy Committee keeps repo rate unchanged amid food inflation volatility",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": ["Must-Read", "Explained", "Prelims"],
+      "priority": "must-read",
+      "publishedIso": "2026-12-23T05:40:00+05:30",
+      "publishedLabel": "23 Dec, 5:40 AM IST",
+      "score": 16,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Economy",
+          "url": "https://indianexpress.com/section/business/economy/",
+          "publishedIso": "2026-12-23T05:40:00+05:30",
+          "publishedLabel": "23 Dec, 5:40 AM IST"
+        },
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Economy",
+          "url": "https://www.thehindu.com/business/Economy/",
+          "publishedIso": "2026-12-23T05:25:00+05:30",
+          "publishedLabel": "23 Dec, 5:25 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "western-ghats-esa",
+      "title": "Draft notification on Western Ghats Eco-Sensitive Areas draws fresh state submissions",
+      "deck": "Six states submit inputs on balancing biodiversity conservation with local livelihoods and landslide mitigation.",
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": ["Must-Read", "Prelims"],
+      "priority": "must-read",
+      "publishedIso": "2026-12-22T22:15:00+05:30",
+      "publishedLabel": "22 Dec, 10:15 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Environment",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/",
+          "publishedIso": "2026-12-22T22:15:00+05:30",
+          "publishedLabel": "22 Dec, 10:15 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "ai-dpdp-rules",
+      "title": "Centre publishes draft rules under Digital Personal Data Protection Act",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": ["Explained"],
+      "priority": "standard",
+      "publishedIso": "2026-12-22T18:30:00+05:30",
+      "publishedLabel": "22 Dec, 6:30 PM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/section/explained/",
+          "publishedIso": "2026-12-22T18:30:00+05:30",
+          "publishedLabel": "22 Dec, 6:30 PM IST"
+        }
+      ]
+    }
+  ]
+}

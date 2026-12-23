@@ -1,31 +1,27 @@
-const EDITION_URL = 'data/edition.json';
-const STALE_AFTER_HOURS = 18;
+const EDITION_URLS = ['data/edition.json', 'data/sample-edition.json'];
 const ARCHIVE_INDEX_URL = 'data/archive/index.json';
 const STORE_KEY = 'the_margin_state_v1';
 const VALID_THEMES = new Set(['paper', 'crisp', 'night']);
 const VALID_FONTS = new Set(['serif', 'sans']);
-const VALID_LAYOUTS = new Set(['split', 'focus']);
 const VALID_SOURCES = new Set(['all', 'TH', 'IE']);
 const SIZE_LABELS = {
-  sm: 'Small · 14px',
-  md: 'Medium · 16px',
-  lg: 'Large · 19px',
-  xl: 'Extra Large · 21px'
+  sm: 'Small',
+  md: 'Medium',
+  lg: 'Large',
+  xl: 'Extra Large'
 };
 
 const defaultState = {
   theme: 'paper',
   font: 'serif',
   size: 'md',
-  layout: 'split',
   source: 'all',
   cat: 'must-read',
   query: '',
-  selectedId: '',
+  autoRead: true,
   readIds: [],
   savedIds: [],
-  notes: {},
-  library: {} // full copies of saved/annotated briefs, so they outlive the daily edition
+  notes: {}
 };
 
 function loadState() {
@@ -36,16 +32,17 @@ function loadState() {
     if (!VALID_THEMES.has(merged.theme)) merged.theme = 'paper';
     if (!VALID_FONTS.has(merged.font)) merged.font = 'serif';
     if (!SIZE_LABELS[merged.size]) merged.size = 'md';
-    if (!VALID_LAYOUTS.has(merged.layout)) merged.layout = 'split';
     if (!VALID_SOURCES.has(merged.source)) merged.source = 'all';
+    if (typeof merged.autoRead !== 'boolean') merged.autoRead = true;
     if (!Array.isArray(merged.readIds)) merged.readIds = [];
     if (!Array.isArray(merged.savedIds)) merged.savedIds = [];
     if (!merged.notes || typeof merged.notes !== 'object' || Array.isArray(merged.notes)) merged.notes = {};
-    if (!merged.library || typeof merged.library !== 'object' || Array.isArray(merged.library)) merged.library = {};
-    merged.query = '';
+    // Keep category valid if user had an old removed tab selected
+    const validCats = new Set(['must-read', 'all', 'GS-1', 'GS-2', 'GS-3', 'GS-4', 'Editorial', 'Explained', 'saved']);
+    if (!validCats.has(merged.cat)) merged.cat = 'must-read';
     return merged;
   } catch (_) {
-    return { ...defaultState, readIds: [], savedIds: [], notes: {}, library: {} };
+    return { ...defaultState };
   }
 }
 
@@ -55,56 +52,73 @@ function saveState(immediate = false) {
   const persist = () => {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (_) {}
   };
-  if (immediate) {
-    persist();
-  } else {
-    saveTimer = setTimeout(persist, 120);
-  }
+  if (immediate) persist();
+  else saveTimer = setTimeout(persist, 120);
 }
 
-let briefs = [];
+let stories = [];
 let filteredCache = [];
 let archiveDates = [];
 let currentArchiveMode = 'latest'; // 'latest' | 'weekly' | 'YYYY-MM-DD'
-let editionMeta = 'Preview Edition · Sample UPSC Briefs';
-let editionNote = 'Links open official newspaper sections of The Hindu and The Indian Express.';
-let editionStatus = 'Preview edition';
-let isLiveEdition = false;
+let openNoteIds = new Set();
+let editionSummaryText = 'Loading edition…';
+let mastheadDateText = 'Loading…';
+let editionStatus = 'Loading status…';
 let state = loadState();
 let toastTimer = null;
+let undoHandler = null;
 let searchTimer = null;
 let backupStatusTimer = null;
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
 
-const workspace = $('#workspace');
 const storyList = $('#storyList');
-const readerPane = $('#readerPane');
-const readerInner = $('#readerInner');
 const searchInput = $('#searchInput');
 const savedCountEl = $('#savedCount');
 const resultCountEl = $('#resultCount');
-const editionLabelEl = $('#editionLabel');
+const editionSummaryEl = $('#editionSummary');
+const mastheadDateEl = $('#mastheadDate');
 const editionStatusLine = $('#editionStatusLine');
 const progressText = $('#progressText');
 const progressFill = $('#progressFill');
 const toastEl = $('#toast');
+const toastTextEl = $('#toastText');
+const toastUndoBtn = $('#toastUndo');
 const themeColorMeta = $('#themeColorMeta');
 const appearanceBtn = $('#appearanceBtn');
 const appearanceMenu = $('#appearanceMenu');
 const appearanceCloseBtn = $('#appearanceCloseBtn');
 const sizeReadout = $('#sizeReadout');
+const autoReadToggle = $('#autoReadToggle');
 const archiveSelect = $('#archiveSelect');
 const weeklyBtn = $('#weeklyBtn');
 const backupStatusEl = $('#backupStatus');
 const importBackupInput = $('#importBackupInput');
 
-function showToast(msg) {
-  toastEl.textContent = msg;
+const ICON_CHECK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`;
+const ICON_BOOKMARK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>`;
+const ICON_BOOKMARK_FILLED = `<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>`;
+const ICON_NOTE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`;
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function showToast(msg, onUndo = null) {
+  toastTextEl.textContent = msg;
+  undoHandler = onUndo;
+  toastUndoBtn.hidden = !onUndo;
   toastEl.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2100);
+  toastTimer = setTimeout(() => {
+    toastEl.classList.remove('show');
+    undoHandler = null;
+  }, onUndo ? 3600 : 2100);
 }
 
 function showBackupStatus(msg, isError = false) {
@@ -118,59 +132,56 @@ function showBackupStatus(msg, isError = false) {
   }, 5500);
 }
 
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+function normalizeEditionItems(data) {
+  const raw = Array.isArray(data.stories) ? data.stories : (Array.isArray(data.briefs) ? data.briefs : []);
+  return raw.map((item) => {
+    const sources = (item.sources || []).map((s) => {
+      const code = s.code === 'IE' ? 'IE' : 'TH';
+      const fallbackName = code === 'IE' ? 'The Indian Express' : 'The Hindu';
+      let section = s.section || '';
+      if (!section && typeof s.label === 'string' && s.label.includes('·')) {
+        section = s.label.split('·').slice(1).join('·').trim();
+      }
+      return {
+        code,
+        name: s.name || fallbackName,
+        section,
+        url: String(s.url || '').trim(),
+        publishedIso: s.publishedIso || item.publishedIso || '',
+        publishedLabel: s.publishedLabel || item.publishedLabel || ''
+      };
+    }).filter((s) => s.url);
+
+    let topic = item.topic || '';
+    if (!topic && typeof item.syllabus === 'string') {
+      topic = item.syllabus.includes('·') ? item.syllabus.split('·').slice(1).join('·').trim() : item.syllabus;
+    }
+
+    // Strict verbatim deck only (null if absent; never synthesize prose)
+    const deck = (typeof item.deck === 'string' && item.deck.trim().length > 0) ? item.deck.trim() : null;
+
+    return {
+      id: item.id,
+      title: String(item.title || '').trim(),
+      deck,
+      paper: item.paper || 'GS-2',
+      topic: topic || '',
+      tags: Array.isArray(item.tags) ? item.tags : [],
+      priority: item.priority === 'must-read' ? 'must-read' : 'standard',
+      publishedIso: item.publishedIso || '',
+      publishedLabel: item.publishedLabel || '',
+      score: Number(item.score || 0),
+      sources,
+      _archiveDateLabel: item._archiveDateLabel || ''
+    };
+  }).filter((s) => s.id && s.title && s.sources.length > 0);
 }
 
-function safeUrl(url) {
-  return /^https:\/\/([a-z0-9-]+\.)*(thehindu\.com|indianexpress\.com|news\.google\.com)\//i.test(String(url)) ? String(url) : '#';
-}
-
-function isKept(id) {
-  return state.savedIds.includes(id) || Boolean(state.notes[id] && state.notes[id].trim());
-}
-
-function findBrief(id) {
-  return filteredCache.find(b => b.id === id) || briefs.find(b => b.id === id) || state.library[id] || null;
-}
-
-// Copy (or drop) a brief in the on-device library as it is saved or annotated
-function syncLibrary(id) {
-  const b = findBrief(id);
-  if (!isKept(id)) delete state.library[id];
-  else if (b) {
-    const { _search, _archiveDateLabel, ...copy } = b;
-    state.library[id] = copy;
-  }
-}
-
-// Recover briefs saved by the previous version, which stored only ids
-async function backfillLibrary() {
-  const missing = () => [...new Set([...state.savedIds, ...Object.keys(state.notes)])]
-    .filter(id => isKept(id) && !state.library[id]);
-  briefs.forEach(b => { if (isKept(b.id)) syncLibrary(b.id); });
-  for (const entry of archiveDates) {
-    const want = new Set(missing());
-    if (!want.size) break;
-    try {
-      const res = await fetch(`data/archive/${encodeURIComponent(entry.date)}.json`);
-      if (!res.ok) continue;
-      const data = await res.json();
-      (data.briefs || []).forEach(b => { if (want.has(b.id)) state.library[b.id] = b; });
-    } catch (_) {}
-  }
-  saveState();
-}
-
-function formatEditionStatus(data, fallbackLabel = 'Preview') {
-  const modeRaw = (data && typeof data.enrichment_mode === 'string')
-    ? data.enrichment_mode.toLowerCase()
-    : (data && data.aiEnriched ? 'ai' : 'rules');
-  const modeText = modeRaw === 'ai' ? 'AI' : 'Rules';
+function formatEditionStatus(data, fallbackLabel = 'Edition') {
+  const modeRaw = (data && typeof data.triage_mode === 'string')
+    ? data.triage_mode.toLowerCase()
+    : (data && typeof data.enrichment_mode === 'string' ? data.enrichment_mode.toLowerCase() : 'rules');
+  const modeText = modeRaw === 'ai' ? 'AI Triage' : 'Rule Triage';
 
   if (data && typeof data.updatedTimeIst === 'string' && data.updatedTimeIst.trim()) {
     return `Updated ${data.updatedTimeIst.trim()} · ${modeText}`;
@@ -180,18 +191,19 @@ function formatEditionStatus(data, fallbackLabel = 'Preview') {
     const timePart = (parts.length > 1 ? parts[1] : parts[0]).trim().replace(/^0(\d:)/, '$1');
     return `Updated ${timePart} · ${modeText}`;
   }
-  if (data && typeof data.editionLabel === 'string' && data.editionLabel.includes(',')) {
-    const timePart = data.editionLabel.split(',').slice(1).join(',').trim().replace(/^0(\d:)/, '$1');
-    return `Updated ${timePart} · ${modeText}`;
-  }
   return `${fallbackLabel} · ${modeText}`;
 }
 
-function updateEditionStatusUI() {
-  if (editionStatusLine) {
-    editionStatusLine.textContent = editionStatus;
-    editionStatusLine.title = editionStatus;
+function formatShortTime(story) {
+  if (story.publishedIso) {
+    const dt = new Date(story.publishedIso);
+    if (!Number.isNaN(dt.getTime())) {
+      const diffMins = Math.round((Date.now() - dt.getTime()) / 60000);
+      if (diffMins >= 0 && diffMins < 60) return `${Math.max(1, diffMins)}m ago`;
+      if (diffMins >= 60 && diffMins < 24 * 60) return `${Math.floor(diffMins / 60)}h ago`;
+    }
   }
+  return story.publishedLabel || '';
 }
 
 function applyAppearance() {
@@ -199,17 +211,16 @@ function applyAppearance() {
   root.dataset.theme = state.theme;
   root.dataset.font = state.font;
   root.dataset.size = state.size;
-  workspace.dataset.layout = state.layout;
 
   if (themeColorMeta) {
     themeColorMeta.content = state.theme === 'night' ? '#1A1917' : state.theme === 'crisp' ? '#FFFFFF' : '#FAF9F5';
   }
   if (sizeReadout) sizeReadout.textContent = SIZE_LABELS[state.size] || SIZE_LABELS.md;
+  if (autoReadToggle) autoReadToggle.checked = Boolean(state.autoRead);
 
   $$('[data-theme-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === state.theme)));
   $$('[data-font-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.fontChoice === state.font)));
   $$('[data-size-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sizeChoice === state.size)));
-  $$('[data-layout-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.layoutChoice === state.layout)));
   $$('[data-source]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.source === state.source)));
 }
 
@@ -218,24 +229,34 @@ function setMenuOpen(open) {
   appearanceBtn.setAttribute('aria-expanded', String(open));
 }
 
+function updateHeaderAndStatus() {
+  if (mastheadDateEl) mastheadDateEl.textContent = mastheadDateText;
+  if (editionSummaryEl) editionSummaryEl.textContent = editionSummaryText;
+  if (editionStatusLine) {
+    editionStatusLine.textContent = editionStatus;
+    editionStatusLine.title = editionStatus;
+  }
+}
+
 function computeFiltered() {
   const q = state.query.trim().toLowerCase();
-  const pool = state.cat === 'saved'
-    ? state.savedIds.map(id => state.library[id] || briefs.find(b => b.id === id)).filter(Boolean)
-    : briefs;
-  filteredCache = pool.filter((b) => {
-    if (state.source !== 'all' && !(b.sources || []).some(s => s.code === state.source)) return false;
-    if (state.cat === 'must-read' && b.priority !== 'must-read') return false;
+  filteredCache = stories.filter((s) => {
+    if (state.source !== 'all' && !s.sources.some(src => src.code === state.source)) return false;
+    if (state.cat === 'must-read' && s.priority !== 'must-read') return false;
+    if (state.cat === 'saved' && !state.savedIds.includes(s.id)) return false;
     if (!['all', 'must-read', 'saved'].includes(state.cat)) {
-      if (b.paper !== state.cat && !(b.tags || []).includes(state.cat)) return false;
+      if (s.paper !== state.cat && !s.tags.includes(state.cat)) return false;
     }
     if (q) {
-      const hay = b._search || [
-        b.title, b.hook, b.syllabus, b.paper, b.why, b.prelimsHook || '',
-        ...(b.tags || []), ...(b.bullets || []), ...(b.keywords || []),
-        ...((b.prelims || []).map(p => `${p.k} ${p.v}`))
+      const hay = s._search || [
+        s.title,
+        s.deck || '',
+        s.paper,
+        s.topic,
+        ...s.tags,
+        ...s.sources.map(src => `${src.name} ${src.section}`)
       ].join(' ').toLowerCase();
-      b._search = hay;
+      s._search = hay;
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -244,9 +265,9 @@ function computeFiltered() {
 }
 
 function updateProgress() {
-  const total = briefs.length || 1;
-  const done = state.readIds.filter(id => briefs.some(b => b.id === id)).length;
-  progressText.textContent = `${done}/${briefs.length} read`;
+  const total = stories.length || 1;
+  const done = state.readIds.filter(id => stories.some(s => s.id === id)).length;
+  progressText.textContent = `${done}/${stories.length} read`;
   progressFill.style.transform = `scaleX(${Math.min(1, done / total)})`;
   savedCountEl.textContent = `(${state.savedIds.length})`;
 }
@@ -254,7 +275,7 @@ function updateProgress() {
 function renderTabs(scrollActive = false) {
   $$('#subjectTabs .tab-btn').forEach(btn => {
     const active = btn.dataset.cat === state.cat;
-    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    btn.setAttribute('aria-selected', active ? 'true' : 'false');
     if (active && scrollActive) {
       btn.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
     }
@@ -275,260 +296,156 @@ function renderArchiveControls() {
   }
 }
 
-function buildMetaSpacer(b) {
-  const isSaved = state.savedIds.includes(b.id);
-  const isRead = state.readIds.includes(b.id);
-  return `${isSaved ? '<span role="img" aria-label="Saved">★</span>' : ''}${isRead ? '<span role="img" aria-label="Read">✓</span>' : `${Number(b.readMins) || 2}m`}`;
-}
+function renderFeed() {
+  updateHeaderAndStatus();
+  resultCountEl.textContent = `${filteredCache.length} ${filteredCache.length === 1 ? 'story' : 'stories'}`;
 
-function renderList() {
-  const filtered = filteredCache;
-  editionLabelEl.textContent = editionMeta;
-  resultCountEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'brief' : 'briefs'}`;
-
-  if (filtered.length === 0) {
-    storyList.innerHTML = `<li class="empty-state">No briefs match this filter.<br><button type="button" class="action-pill" style="margin-top:12px" data-action="reset-filters">Reset filters</button></li>`;
+  if (filteredCache.length === 0) {
+    storyList.innerHTML = `<li class="empty-state">No stories match this filter.<br><button type="button" class="reset-btn" data-action="reset-filters">Reset filters</button></li>`;
     return;
   }
 
-  if (!filtered.some(b => b.id === state.selectedId)) {
-    state.selectedId = filtered[0].id;
-  }
+  storyList.innerHTML = filteredCache.map((s) => {
+    const isRead = state.readIds.includes(s.id);
+    const isSaved = state.savedIds.includes(s.id);
+    const noteVal = typeof state.notes[s.id] === 'string' ? state.notes[s.id] : '';
+    const hasNote = noteVal.trim().length > 0;
+    const isNoteOpen = openNoteIds.has(s.id);
+    const primarySource = s.sources[0];
+    const timeLabel = formatShortTime(s);
+    const syllabusLabel = s.topic ? `${s.paper} · ${s.topic}` : s.paper;
+    const extraTags = s.tags.filter(t => t === 'Editorial' || t === 'Explained');
 
-  storyList.innerHTML = filtered.map((b) => {
-    const isSelected = b.id === state.selectedId;
-    const isRead = state.readIds.includes(b.id);
-    const srcBadges = (b.sources || []).map(s => `<span class="chip ${s.code === 'TH' ? 'chip-th' : 'chip-ie'}">${escapeHtml(s.code)}</span>`).join('');
-    const extraTag = (b.tags || []).find(t => t !== b.paper && t !== 'Prelims') || '';
-    const dateChip = b._archiveDateLabel ? `<span class="chip chip-date">${escapeHtml(b._archiveDateLabel)}</span>` : '';
+    const sourceButtonsHtml = s.sources.map((src) => {
+      const shortName = src.code === 'TH' ? 'The Hindu' : 'Indian Express';
+      const secPart = src.section ? ` <span class="src-section">· ${escapeHtml(src.section)}</span>` : '';
+      return `<a href="${escapeHtml(src.url)}" target="_blank" rel="noopener noreferrer" class="src-btn ${src.code === 'TH' ? 'src-btn-th' : 'src-btn-ie'}" data-story-link="${escapeHtml(s.id)}">${shortName}${secPart} <span aria-hidden="true">↗</span></a>`;
+    }).join('');
+
     return `
-      <li class="story-item">
-        <button type="button" class="story-card" data-id="${escapeHtml(b.id)}" aria-current="${isSelected ? 'true' : 'false'}" data-read="${isRead}">
-          <div class="meta-row">
-            ${b.priority === 'must-read' ? '<span class="priority-dot" title="Must-Read"></span>' : ''}
-            <span class="chip chip-gs">${escapeHtml(b.paper)}</span>
-            <span class="chip chip-type">${escapeHtml(String(b.syllabus || '').split('·').slice(1).join('·').trim())}</span>
-            ${extraTag ? `<span class="chip chip-type">${escapeHtml(extraTag)}</span>` : ''}
-            ${srcBadges}
-            ${dateChip}
-            <span class="meta-spacer" data-spacer-for="${escapeHtml(b.id)}">${buildMetaSpacer(b)}</span>
+      <li class="story-row" data-story-id="${escapeHtml(s.id)}" data-read="${isRead}">
+        <div class="story-meta">
+          <span class="meta-syllabus">${escapeHtml(syllabusLabel)}</span>
+          ${s.priority === 'must-read' ? '<span class="meta-tag meta-tag-must"><span class="must-dot" aria-hidden="true"></span>Must-Read</span>' : ''}
+          ${extraTags.map(t => `<span class="meta-tag">${escapeHtml(t)}</span>`).join('')}
+          ${s._archiveDateLabel ? `<span class="meta-date-chip">${escapeHtml(s._archiveDateLabel)}</span>` : ''}
+          ${timeLabel ? `<span class="meta-time" title="${escapeHtml(s.publishedLabel)}">${escapeHtml(timeLabel)}</span>` : ''}
+        </div>
+
+        <h2 class="story-headline-wrap">
+          <a href="${escapeHtml(primarySource.url)}" target="_blank" rel="noopener noreferrer" class="story-headline" data-story-link="${escapeHtml(s.id)}">${escapeHtml(s.title)}</a>
+        </h2>
+
+        ${s.deck ? `<p class="story-deck">${escapeHtml(s.deck)}</p>` : ''}
+
+        <div class="story-actions">
+          <div class="source-links" aria-label="Read original article">
+            ${sourceButtonsHtml}
           </div>
-          <span class="story-title">${escapeHtml(b.title)}</span>
-          ${b.hook && !b.headlineOnly ? `<span class="story-hook">${escapeHtml(b.hook)}</span>` : ''}
-        </button>
+
+          <div class="util-group" aria-label="Story actions">
+            <button type="button" class="util-btn" data-action="toggle-read" data-kind="read" data-id="${escapeHtml(s.id)}" aria-pressed="${isRead}" aria-label="${isRead ? 'Mark unread' : 'Mark read'}" title="${isRead ? 'Read (tap to undo)' : 'Mark read'}">
+              ${ICON_CHECK}
+            </button>
+            <button type="button" class="util-btn" data-action="toggle-save" data-kind="save" data-id="${escapeHtml(s.id)}" aria-pressed="${isSaved}" aria-label="${isSaved ? 'Remove bookmark' : 'Save story'}" title="${isSaved ? 'Saved' : 'Save'}">
+              ${isSaved ? ICON_BOOKMARK_FILLED : ICON_BOOKMARK}
+            </button>
+            <button type="button" class="util-btn" data-action="toggle-note" data-kind="note" data-id="${escapeHtml(s.id)}" aria-expanded="${isNoteOpen}" aria-pressed="${isNoteOpen}" aria-label="Personal note" title="Personal note">
+              ${ICON_NOTE}
+              ${hasNote ? '<span class="note-dot" aria-hidden="true"></span>' : ''}
+            </button>
+          </div>
+        </div>
+
+        <div class="inline-note" data-note-panel="${escapeHtml(s.id)}" ${isNoteOpen ? '' : 'hidden'}>
+          <label class="inline-note-label" for="note-${escapeHtml(s.id)}">
+            <span>Personal Note</span>
+            <span class="inline-note-status" data-note-status="${escapeHtml(s.id)}">${hasNote ? 'Saved on device' : 'Private · local only'}</span>
+          </label>
+          <textarea id="note-${escapeHtml(s.id)}" class="note-textarea" data-note-for="${escapeHtml(s.id)}" placeholder="Jot a quick static link, Article, or revision takeaway…">${escapeHtml(noteVal)}</textarea>
+        </div>
       </li>
     `;
   }).join('');
 }
 
-function patchCardState(id) {
-  const b = findBrief(id);
-  if (!b) return;
-  const card = storyList.querySelector(`.story-card[data-id="${CSS.escape(id)}"]`);
-  if (!card) return;
-  card.dataset.read = String(state.readIds.includes(id));
-  const spacer = card.querySelector('.meta-spacer');
-  if (spacer) spacer.innerHTML = buildMetaSpacer(b);
-}
+function patchRowState(id) {
+  const row = storyList.querySelector(`.story-row[data-story-id="${CSS.escape(id)}"]`);
+  if (!row) return;
+  const isRead = state.readIds.includes(id);
+  const isSaved = state.savedIds.includes(id);
+  const hasNote = Boolean(state.notes[id] && state.notes[id].trim());
+  const isNoteOpen = openNoteIds.has(id);
 
-function selectCardInDom(prevId, nextId) {
-  if (prevId) {
-    const oldEl = storyList.querySelector(`.story-card[data-id="${CSS.escape(prevId)}"]`);
-    if (oldEl) oldEl.setAttribute('aria-current', 'false');
-  }
-  const newEl = storyList.querySelector(`.story-card[data-id="${CSS.escape(nextId)}"]`);
-  if (newEl) newEl.setAttribute('aria-current', 'true');
-}
+  row.dataset.read = String(isRead);
 
-function renderReader() {
-  const filtered = filteredCache;
-  if (filtered.length === 0) {
-    readerInner.innerHTML = `<div class="empty-state">Select a subject or reset filters to read briefs.</div>`;
-    return;
+  const readBtn = row.querySelector('[data-action="toggle-read"]');
+  if (readBtn) {
+    readBtn.setAttribute('aria-pressed', String(isRead));
+    readBtn.setAttribute('aria-label', isRead ? 'Mark unread' : 'Mark read');
+    readBtn.title = isRead ? 'Read (tap to undo)' : 'Mark read';
   }
 
-  const idx = Math.max(0, filtered.findIndex(b => b.id === state.selectedId));
-  const b = filtered[idx];
-  const prev = filtered[idx - 1] || null;
-  const next = filtered[idx + 1] || null;
-  const isRead = state.readIds.includes(b.id);
-  const isSaved = state.savedIds.includes(b.id);
-  const noteVal = state.notes[b.id] || '';
-  const publishedStr = b.publishedLabel ? `<span>·</span><span>${escapeHtml(b.publishedLabel)}</span>` : '';
-
-  const sourceLinksHtml = (b.sources || []).map(s => `
-    <a href="${escapeHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer" class="src-link ${s.code === 'TH' ? 'src-link-th' : 'src-link-ie'}">
-      ${escapeHtml(s.label)} <span aria-hidden="true">↗</span>
-    </a>
-  `).join('');
-
-  const hasPrelimsHook = Boolean(b.prelimsHook && String(b.prelimsHook).trim());
-  const hasPrelimsGrid = Boolean(b.prelims && b.prelims.length);
-  const prelimsHtml = (hasPrelimsHook || hasPrelimsGrid)
-    ? `<section class="brief-section">
-         <h3 class="section-label">Prelims Pointers</h3>
-         ${hasPrelimsHook ? `<p class="prelims-hook"><strong>Hook:</strong>${escapeHtml(b.prelimsHook)}</p>` : ''}
-         ${hasPrelimsGrid ? `<ul class="prelims-grid">${b.prelims.map(p => `<li class="prelims-item"><strong>${escapeHtml(p.k)}</strong>${escapeHtml(p.v)}</li>`).join('')}</ul>` : ''}
-       </section>`
-    : '';
-
-  readerInner.innerHTML = `
-    <button type="button" class="mobile-back" data-action="back">← Back to feed</button>
-
-    <div class="reader-kicker">
-      ${b.priority === 'must-read' ? '<span class="chip chip-gs">Must-Read</span>' : '<span class="chip chip-type">Good to Know</span>'}
-      <span>·</span>
-      <span class="syllabus-path">${escapeHtml(b.syllabus)}</span>
-      <span>·</span>
-      <span>${Number(b.readMins) || 2} min brief</span>
-      ${publishedStr}
-    </div>
-
-    <h2 class="reader-title">${escapeHtml(b.title)}</h2>
-
-    <div class="source-bar">
-      <div class="source-links" aria-label="Original newspaper links">
-        ${sourceLinksHtml}
-        ${(b.sources || []).length > 1 ? '<span style="font-size:0.72rem;color:var(--text-muted)">Merged duplicate</span>' : ''}
-      </div>
-      <div class="reader-actions">
-        <button type="button" class="action-pill" data-action="toggle-read" data-done="${isRead}" aria-pressed="${isRead}">
-          ${isRead ? '✓ Read' : 'Mark Read'}
-        </button>
-        <button type="button" class="action-pill" data-action="toggle-save" aria-pressed="${isSaved}">
-          ${isSaved ? '★ Saved' : '☆ Save'}
-        </button>
-        <button type="button" class="action-pill" data-action="copy" title="Copy clean summary">Copy</button>
-      </div>
-    </div>
-
-    <section class="brief-section">
-      <h3 class="section-label">What Happened</h3>
-      ${(b.bullets || []).length && !b.headlineOnly
-        ? `<ul class="brief-list">${b.bullets.map(line => `<li>${escapeHtml(line)}</li>`).join('')}</ul>`
-        : '<p class="muted-note">The feed carried only the headline. Open the original above for the facts.</p>'}
-    </section>
-
-    ${b.why ? `<section class="brief-section">
-      <h3 class="section-label">Why It Matters for UPSC</h3>
-      <div class="why-box"><p>${escapeHtml(b.why)}</p></div>
-    </section>` : ''}
-
-    ${prelimsHtml}
-
-    ${b.mainsQ ? `<section class="brief-section">
-      <details class="mains-details">
-        <summary>Mains Practice Question &amp; Keywords</summary>
-        <div class="mains-body">
-          <p>${escapeHtml(b.mainsQ)}</p>
-          <div class="keywords">${(b.keywords || []).map(k => `<span class="kw-tag">${escapeHtml(k)}</span>`).join('')}</div>
-        </div>
-      </details>
-    </section>` : ''}
-
-    ${b.aiEnriched ? '<p class="muted-note">Study notes are AI-generated from the headline and feed summary. Check facts against the original.</p>' : ''}
-
-    <section class="brief-section">
-      <label class="section-label" for="personalNote" style="display:block">Your 1-Line Revision Note (saved on this device)</label>
-      <textarea id="personalNote" class="note-area" data-note-for="${escapeHtml(b.id)}" placeholder="e.g., Link with Sarkaria recommendation + recent SC observation…">${escapeHtml(noteVal)}</textarea>
-      <div class="note-status" id="noteStatus">${noteVal ? 'Saved locally on your device.' : 'Private · zero login required.'}</div>
-    </section>
-
-    <div class="reader-nav">
-      <button type="button" class="nav-btn" data-action="prev" ${prev ? '' : 'disabled'}>← Previous</button>
-      <span style="font-size:0.75rem;color:var(--text-muted)">${idx + 1} / ${filtered.length}</span>
-      <button type="button" class="nav-btn" data-action="next" ${next ? '' : 'disabled'}>Next Brief →</button>
-    </div>
-
-    <footer class="demo-footer">
-      <strong>${currentArchiveMode === 'weekly' ? 'Weekly Revision:' : isLiveEdition ? 'Live Edition:' : 'Preview Edition:'}</strong> ${escapeHtml(editionNote)}
-    </footer>
-  `;
-}
-
-let listScrollY = 0;
-
-function isStacked() {
-  return state.layout === 'focus' || !window.matchMedia('(min-width: 744px) and (min-height: 600px)').matches;
-}
-
-function showList() {
-  workspace.dataset.view = 'list';
-  if (isStacked()) window.scrollTo(0, listScrollY);
-}
-
-function closeReader() {
-  if (history.state && history.state.reader) history.back();
-  else showList();
-}
-
-function goToBrief(id, openReader = true) {
-  const prevId = state.selectedId;
-  state.selectedId = id;
-  if (openReader && isStacked() && workspace.dataset.view !== 'reader') {
-    listScrollY = window.scrollY;
-    history.pushState({ reader: true }, '');
+  const saveBtn = row.querySelector('[data-action="toggle-save"]');
+  if (saveBtn) {
+    saveBtn.setAttribute('aria-pressed', String(isSaved));
+    saveBtn.setAttribute('aria-label', isSaved ? 'Remove bookmark' : 'Save story');
+    saveBtn.title = isSaved ? 'Saved' : 'Save';
+    saveBtn.innerHTML = isSaved ? ICON_BOOKMARK_FILLED : ICON_BOOKMARK;
   }
-  if (openReader) workspace.dataset.view = 'reader';
-  saveState();
-  selectCardInDom(prevId, id);
-  renderReader();
-  readerPane.scrollTop = 0;
-  if (isStacked()) window.scrollTo(0, 0);
+
+  const noteBtn = row.querySelector('[data-action="toggle-note"]');
+  if (noteBtn) {
+    noteBtn.setAttribute('aria-expanded', String(isNoteOpen));
+    noteBtn.setAttribute('aria-pressed', String(isNoteOpen));
+    noteBtn.innerHTML = `${ICON_NOTE}${hasNote ? '<span class="note-dot" aria-hidden="true"></span>' : ''}`;
+  }
 }
 
-async function deliverFile(content, filename, mimeType) {
-  const file = new File([content], filename, { type: mimeType });
-  // The share sheet is the reliable way to save a file from an installed iOS app
-  if (window.matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file] }); return true; }
-    catch (err) { if (err && err.name === 'AbortError') return false; }
-  }
-  const url = URL.createObjectURL(file);
+function renderFiltered(scrollTab = false) {
+  updateProgress();
+  renderTabs(scrollTab);
+  computeFiltered();
+  renderFeed();
+}
+
+function triggerDownload(content, filename, mimeType) {
+  const blob = new Blob([content], { type: mimeType });
+  const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
   a.download = filename;
   document.body.appendChild(a);
   a.click();
   a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 30000);
-  return true;
+  URL.revokeObjectURL(url);
 }
 
 function exportMarkdown() {
-  const ids = [...new Set([...state.savedIds, ...Object.keys(state.notes)])].filter(isKept);
-  const items = ids.map(id => state.library[id] || briefs.find(b => b.id === id)).filter(Boolean);
-  if (!items.length) {
-    showToast('Nothing saved yet. Tap ☆ Save on a brief first.');
-    return;
-  }
-  const heading = '# The Margin — Saved UPSC Revision Notes';
+  const target = stories.filter(s => state.savedIds.includes(s.id) || (state.notes[s.id] && state.notes[s.id].trim()));
+  const items = target.length > 0 ? target : stories;
+  const heading = target.length > 0 ? '# The Margin — Saved Headlines & Notes' : '# The Margin — Newspaper Index';
   const md = [
     heading,
-    `*Sources: The Hindu & The Indian Express*`,
+    `*${editionSummaryText} · Sources: The Hindu & The Indian Express*`,
     '',
-    ...items.flatMap(b => [
-      `## ${b.title}`,
-      `**Paper:** ${b.paper} | **Syllabus:** ${b.syllabus}`,
-      `**Sources:** ${(b.sources || []).map(s => `[${s.label}](${safeUrl(s.url)})`).join(' · ')}`,
-      '',
-      ...(b.bullets || []).map(x => `- ${x}`),
-      '',
-      ...(b.why ? [`> **Why it matters:** ${b.why}`] : []),
-      ...(b.prelimsHook ? ['', `**Prelims Hook:** ${b.prelimsHook}`] : []),
-      ...(state.notes[b.id] && state.notes[b.id].trim() ? ['', `**My Revision Note:** ${state.notes[b.id].trim()}`] : []),
+    ...items.flatMap(s => [
+      `## ${s.title}`,
+      `**${s.paper}${s.topic ? ` · ${s.topic}` : ''}**${s.publishedLabel ? ` | ${s.publishedLabel}` : ''}`,
+      `**Links:** ${s.sources.map(src => `[${src.name}${src.section ? ` (${src.section})` : ''}](${src.url})`).join(' · ')}`,
+      ...(s.deck ? ['', `> ${s.deck}`] : []),
+      ...(state.notes[s.id] && state.notes[s.id].trim() ? ['', `**Note:** ${state.notes[s.id].trim()}`] : []),
       '',
       '---',
       ''
     ])
   ].join('\n');
 
-  deliverFile(md, 'the-margin-upsc-notes.md', 'text/markdown').then(ok => {
-    if (ok) showToast(`Exported ${items.length} saved notes`);
-  });
+  triggerDownload(md, 'the-margin-notes.md', 'text/markdown;charset=utf-8');
+  showToast(target.length > 0 ? `Exported ${target.length} saved stories` : 'Exported edition as Markdown');
 }
 
-async function exportJsonBackup() {
+function exportJsonBackup() {
   const backup = {
     app: 'the-margin',
     version: 1,
@@ -537,19 +454,18 @@ async function exportJsonBackup() {
       theme: state.theme,
       font: state.font,
       size: state.size,
-      layout: state.layout,
-      source: state.source
+      source: state.source,
+      autoRead: state.autoRead
     },
     savedIds: [...new Set(state.savedIds)],
     readIds: [...new Set(state.readIds)],
-    notes: { ...state.notes },
-    library: state.library
+    notes: { ...state.notes }
   };
   const dateStamp = new Date().toISOString().slice(0, 10);
-  if (!await deliverFile(JSON.stringify(backup, null, 2), `the-margin-backup-${dateStamp}.json`, 'application/json')) return;
+  triggerDownload(JSON.stringify(backup, null, 2), `the-margin-backup-${dateStamp}.json`, 'application/json;charset=utf-8');
   const noteCount = Object.values(backup.notes).filter(v => typeof v === 'string' && v.trim()).length;
   showBackupStatus(`Exported ${backup.savedIds.length} saved, ${backup.readIds.length} read, ${noteCount} notes.`);
-  showToast('Backup exported (.json)');
+  showToast('Backup downloaded (.json)');
 }
 
 function mergeJsonBackup(rawText) {
@@ -580,7 +496,6 @@ function mergeJsonBackup(rawText) {
     return;
   }
 
-  const hadData = state.savedIds.length || state.readIds.length || Object.keys(state.notes).length;
   let addedSaved = 0;
   let addedRead = 0;
   let addedNotes = 0;
@@ -613,37 +528,25 @@ function mergeJsonBackup(rawText) {
       const incoming = val.trim();
       if (!incoming) return;
       const current = typeof state.notes[id] === 'string' ? state.notes[id].trim() : '';
-      // Never lose either side: append an imported note that differs from the local one
       if (!current) {
         state.notes[id] = val;
-        addedNotes += 1;
-      } else if (!current.includes(incoming)) {
-        state.notes[id] = `${current}\n${incoming}`;
         addedNotes += 1;
       }
     });
   }
 
-  if (parsed.library && typeof parsed.library === 'object') {
-    Object.values(parsed.library).forEach((b) => {
-      const ok = b && typeof b.id === 'string' && typeof b.title === 'string' &&
-        ['sources', 'bullets', 'tags', 'keywords', 'prelims'].every(k => b[k] === undefined || Array.isArray(b[k]));
-      if (ok && !state.library[b.id]) state.library[b.id] = b;
-    });
-  }
-
-  if (hasPrefs && !hadData) {
+  if (hasPrefs) {
     const p = parsed.preferences;
     if (VALID_THEMES.has(p.theme)) state.theme = p.theme;
     if (VALID_FONTS.has(p.font)) state.font = p.font;
     if (SIZE_LABELS[p.size]) state.size = p.size;
-    if (VALID_LAYOUTS.has(p.layout)) state.layout = p.layout;
     if (VALID_SOURCES.has(p.source)) state.source = p.source;
+    if (typeof p.autoRead === 'boolean') state.autoRead = p.autoRead;
   }
 
   saveState(true);
   applyAppearance();
-  backfillLibrary().then(() => renderFiltered(false));
+  renderFiltered(false);
 
   const summary = `Merged: +${addedSaved} saved, +${addedRead} read, +${addedNotes} notes.`;
   showBackupStatus(summary, false);
@@ -686,52 +589,46 @@ async function fetchArchiveIndex() {
   }
 }
 
-let lastLoadAt = 0;
-
 async function loadLatestEdition() {
-  try {
-    const res = await fetch(EDITION_URL, { cache: 'no-cache' });
-    if (!res.ok) return false;
-    const data = await res.json();
-    if (!Array.isArray(data.briefs) || !data.briefs.length) return false;
-    briefs = data.briefs;
-    lastLoadAt = Date.now();
-    currentArchiveMode = 'latest';
-    isLiveEdition = true;
-    const ageHours = (Date.now() - Date.parse(data.generatedAt)) / 36e5;
-    editionMeta = ageHours > STALE_AFTER_HOURS
-      ? `Not updated since ${data.generated_at_ist}`
-      : (data.editionLabel || editionMeta);
-    editionNote = [data.sourceWarning, data.note].filter(Boolean).join(' ');
-    editionStatus = formatEditionStatus(data, 'Live');
-    if (!state.selectedId) state.selectedId = briefs[0].id;
-    updateEditionStatusUI();
-    renderArchiveControls();
-    return true;
-  } catch (_) {
-    return false;
+  for (const url of EDITION_URLS) {
+    try {
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (!res.ok) continue;
+      const data = await res.json();
+      const items = normalizeEditionItems(data);
+      if (items.length > 0) {
+        stories = items;
+        currentArchiveMode = 'latest';
+        const isLive = url.includes('edition.json') && !url.includes('sample-');
+        mastheadDateText = data.editionLabel || (isLive ? 'Latest Edition' : 'Preview');
+        editionSummaryText = data.editionLabel || 'The Hindu & The Indian Express';
+        editionStatus = formatEditionStatus(data, isLive ? 'Live' : 'Preview');
+        openNoteIds.clear();
+        updateHeaderAndStatus();
+        renderArchiveControls();
+        return true;
+      }
+    } catch (_) {}
   }
+  return false;
 }
 
 async function loadArchivedDate(dateStr) {
-  editionLabelEl.textContent = `Loading ${shortDateLabel(dateStr)}…`;
+  editionSummaryEl.textContent = `Loading ${shortDateLabel(dateStr)}…`;
   try {
     const res = await fetch(`data/archive/${encodeURIComponent(dateStr)}.json`, { cache: 'no-cache' });
     if (!res.ok) throw new Error('Archive missing');
     const data = await res.json();
-    if (!Array.isArray(data.briefs)) throw new Error('Invalid archive');
-    briefs = data.briefs;
+    stories = normalizeEditionItems(data);
     currentArchiveMode = dateStr;
-    editionMeta = `Archive · ${shortDateLabel(dateStr)}`;
-    isLiveEdition = true;
-    editionNote = data.note || editionNote;
+    mastheadDateText = `Archive · ${shortDateLabel(dateStr)}`;
+    editionSummaryText = `Archive · ${shortDateLabel(dateStr)}`;
     editionStatus = formatEditionStatus(data, shortDateLabel(dateStr));
-    state.selectedId = briefs[0] ? briefs[0].id : '';
-    workspace.dataset.view = 'list';
-    updateEditionStatusUI();
+    openNoteIds.clear();
+    updateHeaderAndStatus();
     renderArchiveControls();
     renderFiltered(false);
-    showToast(`Opened ${shortDateLabel(dateStr)} archive`);
+    showToast(`Opened ${shortDateLabel(dateStr)} edition`);
   } catch (_) {
     showToast(`Could not load archive for ${dateStr}`);
     renderArchiveControls();
@@ -739,16 +636,7 @@ async function loadArchivedDate(dateStr) {
 }
 
 async function loadWeeklyMustRead() {
-  if (archiveDates.length === 0) {
-    // Graceful fallback: aggregate current loaded edition's Must-Read briefs
-    const mustOnly = briefs.filter(b => b.priority === 'must-read');
-    if (mustOnly.length === 0) {
-      showToast('No archived Must-Read editions available yet');
-      return;
-    }
-  }
-
-  editionLabelEl.textContent = 'Aggregating 7-Day Must-Read…';
+  editionSummaryEl.textContent = 'Loading 7-Day Must-Read…';
   const last7 = archiveDates.slice(0, 7);
   const snapshots = [];
 
@@ -762,20 +650,15 @@ async function loadWeeklyMustRead() {
       })
     );
     settled.forEach((s) => {
-      if (s.status === 'fulfilled' && s.value && Array.isArray(s.value.data.briefs)) {
-        snapshots.push(s.value);
-      }
+      if (s.status === 'fulfilled' && s.value) snapshots.push(s.value);
     });
   }
 
   if (snapshots.length === 0) {
-    // Fallback to latest edition
-    const res = await fetch(EDITION_URL, { cache: 'no-cache' }).catch(() => null);
+    const res = await fetch(EDITION_URLS[0], { cache: 'no-cache' }).catch(() => null);
     if (res && res.ok) {
       const data = await res.json();
-      if (Array.isArray(data.briefs)) {
-        snapshots.push({ date: data.editionDate || 'Latest', data });
-      }
+      snapshots.push({ date: data.editionDate || 'Latest', data });
     }
   }
 
@@ -783,47 +666,40 @@ async function loadWeeklyMustRead() {
   const seenUrls = new Set();
   const aggregated = [];
 
-  // Process newest first so fresher / merged / AI-enriched entries win deduplication
   snapshots.sort((a, b) => String(b.date).localeCompare(String(a.date)));
   snapshots.forEach(({ date, data }) => {
     const dayTag = /^\d{4}-\d{2}-\d{2}$/.test(date) ? shortDateLabel(date) : date;
-    (data.briefs || []).forEach((b) => {
-      if (b.priority !== 'must-read') return;
-      const tKey = normalizeTitleKey(b.title);
-      const urls = (b.sources || []).map(s => String(s.url || '').split('?')[0].replace(/\/$/, '').toLowerCase()).filter(Boolean);
-      const dupTitle = tKey && seenTitles.has(tKey);
-      const dupUrl = urls.some(u => seenUrls.has(u));
-      if (dupTitle || dupUrl) return;
+    normalizeEditionItems(data).forEach((s) => {
+      if (s.priority !== 'must-read') return;
+      const tKey = normalizeTitleKey(s.title);
+      const urls = s.sources.map(src => src.url.split('?')[0].replace(/\/$/, '').toLowerCase()).filter(Boolean);
+      if ((tKey && seenTitles.has(tKey)) || urls.some(u => seenUrls.has(u))) return;
       if (tKey) seenTitles.add(tKey);
       urls.forEach(u => seenUrls.add(u));
-      aggregated.push({ ...b, _archiveDateLabel: dayTag });
+      aggregated.push({ ...s, _archiveDateLabel: dayTag });
     });
   });
 
-  briefs = aggregated;
+  stories = aggregated;
   currentArchiveMode = 'weekly';
   state.cat = 'must-read';
-  editionMeta = `7-Day Must-Read · ${snapshots.length} ${snapshots.length === 1 ? 'day' : 'days'}`;
-  editionNote = `Deduplicated Must-Read revision feed across the last ${snapshots.length} archived ${snapshots.length === 1 ? 'edition' : 'editions'}.`;
+  mastheadDateText = `7-Day Must-Read`;
+  editionSummaryText = `7-Day Must-Read · ${snapshots.length} ${snapshots.length === 1 ? 'day' : 'days'}`;
   editionStatus = snapshots.length > 0 ? formatEditionStatus(snapshots[0].data, '7-Day') : editionStatus;
-  state.selectedId = briefs[0] ? briefs[0].id : '';
-  workspace.dataset.view = 'list';
-  updateEditionStatusUI();
+  openNoteIds.clear();
+  updateHeaderAndStatus();
   renderArchiveControls();
   renderFiltered(true);
-  showToast(`Loaded ${aggregated.length} unique Must-Read briefs`);
-}
-
-function renderFiltered(scrollTab = false) {
-  updateProgress();
-  renderTabs(scrollTab);
-  computeFiltered();
-  renderList();
-  renderReader();
+  showToast(`Loaded ${aggregated.length} unique Must-Read stories`);
 }
 
 function bindEvents() {
-  // Source toggle (delegated)
+  toastUndoBtn.addEventListener('click', () => {
+    if (typeof undoHandler === 'function') undoHandler();
+    undoHandler = null;
+    toastEl.classList.remove('show');
+  });
+
   $('#sourceGroup').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-source]');
     if (!btn) return;
@@ -833,15 +709,12 @@ function bindEvents() {
     renderFiltered(false);
   });
 
-  // Archive selector & 7-Day Must-Read toggle
   if (archiveSelect) {
     archiveSelect.addEventListener('change', async () => {
       const val = archiveSelect.value;
       if (val === 'latest') {
         await loadLatestEdition();
-        workspace.dataset.view = 'list';
         renderFiltered(false);
-        showToast('Showing today’s latest edition');
       } else {
         await loadArchivedDate(val);
       }
@@ -852,33 +725,27 @@ function bindEvents() {
     weeklyBtn.addEventListener('click', async () => {
       if (currentArchiveMode === 'weekly') {
         await loadLatestEdition();
-        workspace.dataset.view = 'list';
         renderFiltered(false);
-        showToast('Returned to latest edition');
       } else {
         await loadWeeklyMustRead();
       }
     });
   }
 
-  // Subject tabs (delegated)
   $('#subjectTabs').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-cat]');
     if (!btn) return;
     state.cat = btn.dataset.cat;
-    workspace.dataset.view = 'list';
     saveState();
     renderFiltered(true);
   });
 
-  // Appearance menu open/close
   appearanceBtn.addEventListener('click', (e) => {
     e.stopPropagation();
     setMenuOpen(appearanceMenu.hidden);
   });
   appearanceCloseBtn.addEventListener('click', () => setMenuOpen(false));
 
-  // Appearance & backup choices (delegated)
   appearanceMenu.addEventListener('click', (e) => {
     const themeBtn = e.target.closest('[data-theme-choice]');
     if (themeBtn) {
@@ -901,12 +768,8 @@ function bindEvents() {
       applyAppearance();
       return;
     }
-    const layoutBtn = e.target.closest('[data-layout-choice]');
-    if (layoutBtn) {
-      state.layout = layoutBtn.dataset.layoutChoice;
-      if (state.layout === 'focus') workspace.dataset.view = 'list';
-      saveState();
-      applyAppearance();
+    if (e.target.closest('#exportMdMenuBtn')) {
+      exportMarkdown();
       return;
     }
     if (e.target.closest('#exportJsonBtn')) {
@@ -915,12 +778,15 @@ function bindEvents() {
     }
     if (e.target.closest('#importJsonBtn')) {
       if (importBackupInput) importBackupInput.click();
-      return;
-    }
-    if (e.target.closest('#exportMdMenuBtn')) {
-      exportMarkdown();
     }
   });
+
+  if (autoReadToggle) {
+    autoReadToggle.addEventListener('change', () => {
+      state.autoRead = autoReadToggle.checked;
+      saveState();
+    });
+  }
 
   if (importBackupInput) {
     importBackupInput.addEventListener('change', async () => {
@@ -946,17 +812,10 @@ function bindEvents() {
     if (e.key === 'Escape' && !appearanceMenu.hidden) {
       setMenuOpen(false);
       appearanceBtn.focus();
-      return;
     }
-    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
-    if (e.metaKey || e.ctrlKey || e.altKey || (e.key !== 'j' && e.key !== 'k')) return;
-    if (!filteredCache.length) return;
-    const cur = Math.max(0, filteredCache.findIndex(b => b.id === state.selectedId));
-    const next = e.key === 'j' ? Math.min(filteredCache.length - 1, cur + 1) : Math.max(0, cur - 1);
-    if (next !== cur) goToBrief(filteredCache[next].id, false);
   });
 
-  // Story list clicks (delegated)
+  // Feed actions (delegated)
   storyList.addEventListener('click', (e) => {
     if (e.target.closest('[data-action="reset-filters"]')) {
       state.cat = 'all';
@@ -968,90 +827,84 @@ function bindEvents() {
       renderFiltered(true);
       return;
     }
-    const card = e.target.closest('.story-card');
-    if (!card) return;
-    goToBrief(card.dataset.id, true);
-  });
 
-  // Reader actions (delegated)
-  readerInner.addEventListener('click', async (e) => {
-    const actionEl = e.target.closest('[data-action]');
-    if (!actionEl) return;
-    const action = actionEl.dataset.action;
-    const idx = Math.max(0, filteredCache.findIndex(x => x.id === state.selectedId));
-    const b = filteredCache[idx];
-    if (!b) return;
+    // Auto-mark read when clicking directly through to a newspaper article (with one-tap Undo)
+    const linkEl = e.target.closest('a[data-story-link]');
+    if (linkEl && state.autoRead) {
+      const id = linkEl.dataset.storyLink;
+      if (id && !state.readIds.includes(id)) {
+        state.readIds = [...state.readIds, id];
+        saveState();
+        updateProgress();
+        patchRowState(id);
+        showToast('Marked as read', () => {
+          state.readIds = state.readIds.filter(x => x !== id);
+          saveState();
+          updateProgress();
+          patchRowState(id);
+        });
+      }
+      return;
+    }
 
-    if (action === 'back') {
-      closeReader();
-      return;
-    }
-    if (action === 'prev' && filteredCache[idx - 1]) {
-      goToBrief(filteredCache[idx - 1].id, true);
-      return;
-    }
-    if (action === 'next' && filteredCache[idx + 1]) {
-      goToBrief(filteredCache[idx + 1].id, true);
-      return;
-    }
+    const btn = e.target.closest('[data-action]');
+    if (!btn) return;
+    const action = btn.dataset.action;
+    const id = btn.dataset.id;
+    if (!id) return;
+
     if (action === 'toggle-read') {
-      const done = state.readIds.includes(b.id);
-      state.readIds = done ? state.readIds.filter(id => id !== b.id) : [...state.readIds, b.id];
-      if (!done) showToast('Marked as read');
+      const wasRead = state.readIds.includes(id);
+      state.readIds = wasRead ? state.readIds.filter(x => x !== id) : [...state.readIds, id];
       saveState();
       updateProgress();
-      patchCardState(b.id);
-      actionEl.dataset.done = String(!done);
-      actionEl.setAttribute('aria-pressed', String(!done));
-      actionEl.textContent = !done ? '✓ Read' : 'Mark Read';
+      patchRowState(id);
+      showToast(wasRead ? 'Marked unread' : 'Marked read');
       return;
     }
+
     if (action === 'toggle-save') {
-      const saved = state.savedIds.includes(b.id);
-      state.savedIds = saved ? state.savedIds.filter(id => id !== b.id) : [...state.savedIds, b.id];
-      showToast(saved ? 'Removed from Saved' : 'Saved for revision');
-      syncLibrary(b.id);
+      const wasSaved = state.savedIds.includes(id);
+      state.savedIds = wasSaved ? state.savedIds.filter(x => x !== id) : [...state.savedIds, id];
       saveState();
       updateProgress();
       if (state.cat === 'saved') {
         renderFiltered(false);
       } else {
-        patchCardState(b.id);
-        actionEl.setAttribute('aria-pressed', String(!saved));
-        actionEl.textContent = !saved ? '★ Saved' : '☆ Save';
+        patchRowState(id);
       }
+      showToast(wasSaved ? 'Removed from Saved' : 'Saved story');
       return;
     }
-    if (action === 'copy') {
-      const text = [
-        `${b.title} [${b.paper}]`,
-        `Syllabus: ${b.syllabus}`,
-        '',
-        ...(b.bullets || []).map(x => `• ${x}`),
-        '',
-        b.why ? `Why it matters: ${b.why}` : '',
-        b.prelimsHook ? `Prelims Hook: ${b.prelimsHook}` : '',
-        state.notes[b.id] ? `\nMy Note: ${state.notes[b.id]}` : ''
-      ].filter(Boolean).join('\n').trim();
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast('Brief copied');
-      } catch (_) {
-        showToast('Copy unavailable in this context');
+
+    if (action === 'toggle-note') {
+      const panel = storyList.querySelector(`[data-note-panel="${CSS.escape(id)}"]`);
+      if (openNoteIds.has(id)) {
+        openNoteIds.delete(id);
+        if (panel) panel.hidden = true;
+      } else {
+        openNoteIds.add(id);
+        if (panel) {
+          panel.hidden = false;
+          const ta = panel.querySelector('textarea');
+          if (ta) ta.focus();
+        }
       }
+      patchRowState(id);
     }
   });
 
-  // Delegated personal note saving (debounced)
-  readerInner.addEventListener('input', (e) => {
-    const noteEl = e.target.closest('.note-area');
-    if (!noteEl) return;
-    const id = noteEl.dataset.noteFor;
-    state.notes[id] = noteEl.value;
-    syncLibrary(id);
+  // Inline note auto-save (debounced)
+  storyList.addEventListener('input', (e) => {
+    const ta = e.target.closest('.note-textarea');
+    if (!ta) return;
+    const id = ta.dataset.noteFor;
+    if (!id) return;
+    state.notes[id] = ta.value;
     saveState();
-    const status = $('#noteStatus');
-    if (status) status.textContent = 'Saved locally on your device.';
+    const stEl = storyList.querySelector(`[data-note-status="${CSS.escape(id)}"]`);
+    if (stEl) stEl.textContent = ta.value.trim() ? 'Saved on device' : 'Private · local only';
+    patchRowState(id);
   });
 
   // Debounced search
@@ -1062,24 +915,7 @@ function bindEvents() {
     searchTimer = setTimeout(() => {
       saveState();
       renderFiltered(false);
-    }, 110);
-  });
-
-  $('#exportBtn').addEventListener('click', exportMarkdown);
-
-  window.addEventListener('popstate', showList);
-  window.addEventListener('pagehide', () => saveState(true));
-
-  // A Home Screen app is resumed, not reloaded: refetch when it comes back
-  document.addEventListener('visibilitychange', async () => {
-    if (document.visibilityState === 'hidden') { saveState(true); return; }
-    if (currentArchiveMode !== 'latest' || Date.now() - lastLoadAt < 10 * 60 * 1000) return;
-    if (document.activeElement && document.activeElement.classList.contains('note-area')) return;
-    if (await loadLatestEdition()) {
-      archiveDates = await fetchArchiveIndex();
-      populateArchiveSelect();
-      renderFiltered(false);
-    }
+    }, 100);
   });
 }
 
@@ -1087,25 +923,27 @@ async function init() {
   applyAppearance();
   bindEvents();
 
-  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
-  }
-
   const [ok, dates] = await Promise.all([loadLatestEdition(), fetchArchiveIndex()]);
   archiveDates = dates;
   populateArchiveSelect();
 
   if (!ok) {
-    editionMeta = 'Offline';
-    editionStatus = 'Today’s edition is not available offline';
-    updateEditionStatusUI();
-    showToast('Could not load today’s news. Saved briefs still work.');
-  } else if (state.cat === 'must-read' && !briefs.some(b => b.priority === 'must-read')) {
+    mastheadDateText = 'Offline';
+    editionSummaryText = 'Could not load edition';
+    editionStatus = 'Edition unavailable offline';
+    updateHeaderAndStatus();
+    storyList.innerHTML = `<li class="empty-state">Could not load edition data. Open via HTTP/HTTPS to fetch The Hindu &amp; Indian Express headlines.</li>`;
+    return;
+  }
+
+  if (state.cat === 'must-read' && !stories.some(s => s.priority === 'must-read')) {
     state.cat = 'all';
   }
   renderFiltered(false);
-  await backfillLibrary();
-  if (state.cat === 'saved') renderFiltered(false);
+
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
 }
 
 init();
