@@ -1,9 +1,9 @@
 {
-  "editionLabel": "26 Dec 2026 · 11:25 AM IST",
+  "editionLabel": "26 Dec 2026 · 11:09 PM IST",
   "editionDate": "2026-12-26",
-  "generatedAt": "2026-12-26T11:25:29.172068+05:30",
-  "generated_at_ist": "26 Dec 2026, 11:25 AM IST",
-  "updatedTimeIst": "11:25 AM IST",
+  "generatedAt": "2026-12-26T23:09:08.914119+05:30",
+  "generated_at_ist": "26 Dec 2026, 11:09 PM IST",
+  "updatedTimeIst": "11:09 PM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -12,7 +12,7 @@
   ],
   "stats": {
     "total": 30,
-    "mustRead": 10,
+    "mustRead": 11,
     "mergedDuplicates": 5,
     "withTheHindu": 18,
     "withIndianExpress": 17,
@@ -20,9 +20,9 @@
     "ieDirectResolved": 17,
     "ieGnewsAttempted": 17,
     "byPaper": {
+      "GS-2": 10,
       "GS-3": 14,
-      "GS-2": 12,
-      "GS-1": 4
+      "GS-1": 6
     }
   },
   "stories": [
@@ -30,8 +30,8 @@
       "id": "cadd7e269d61",
       "title": "Lok Sabha passes 3 GST amendment Bills; officers’ arrest powers curbed, prosecution limit raised to Rs 5 cr",
       "deck": "The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
       "tags": [
         "Must-Read",
         "Prelims"
@@ -60,34 +60,36 @@
       ]
     },
     {
-      "id": "2b9d645749b6",
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
-      "deck": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
+      "id": "7aba6e1a5d3c",
+      "title": "Hezbollah vs Lebanon’s government: What’s behind the protests and the fight over weapons?",
+      "deck": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Editorial",
+        "Explained"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-25T21:32:26+05:30",
-      "publishedLabel": "25 Dec, 9:32 PM IST",
-      "score": 17,
+      "publishedIso": "2026-12-24T13:33:23+05:30",
+      "publishedLabel": "24 Dec, 1:33 PM IST",
+      "score": 12,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
-          "publishedIso": "2026-12-25T21:32:26+05:30",
-          "publishedLabel": "25 Dec, 9:32 PM IST"
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/hezbollah-vs-lebanon-government-protests-weapons-israel-11019358/",
+          "publishedIso": "2026-12-24T13:33:23+05:30",
+          "publishedLabel": "24 Dec, 1:33 PM IST"
         },
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
-          "publishedIso": "2026-12-25T17:18:00+05:30",
-          "publishedLabel": "25 Dec, 5:18 PM IST"
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+          "publishedIso": "2026-12-25T00:50:30+05:30",
+          "publishedLabel": "25 Dec, 12:50 AM IST"
         }
       ]
     },
@@ -98,8 +100,7 @@
       "paper": "GS-3",
       "topic": "Economy & RBI",
       "tags": [
-        "Must-Read",
-        "Prelims"
+        "Must-Read"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-24T22:20:51+05:30",
@@ -123,46 +124,20 @@
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
-        "Must-Read",
-        "Prelims"
+        "Must-Read"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-25T23:06:19+05:30",
       "publishedLabel": "25 Dec, 11:06 PM IST",
-      "score": 19,
+      "score": 18,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "National",
+          "section": "Business",
           "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
           "publishedIso": "2026-12-25T23:06:19+05:30",
           "publishedLabel": "25 Dec, 11:06 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "6ba3012bc79c",
-      "title": "DRDO successfully completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
-      "deck": "According to the Ministry of Defence, the three-day trials, conducted in December 2026, saw the HEAUV undertake multiple dives, demonstrating its autonomous navigation, guidance and control systems, along with an indigenously developed autopilot",
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-26T07:31:31+05:30",
-      "publishedLabel": "26 Dec, 7:31 AM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
-          "publishedIso": "2026-12-26T07:31:31+05:30",
-          "publishedLabel": "26 Dec, 7:31 AM IST"
         }
       ]
     },
@@ -198,8 +173,7 @@
       "paper": "GS-3",
       "topic": "Economy & RBI",
       "tags": [
-        "Must-Read",
-        "Prelims"
+        "Must-Read"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-24T21:42:33+05:30",
@@ -217,27 +191,26 @@
       ]
     },
     {
-      "id": "c20cdf224a85",
-      "title": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
-      "deck": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
+      "id": "46af4d1d3042",
+      "title": "The invisible population: how India erases intersex persons",
+      "deck": "Delimitation converts population into political voice, reserved seats, and the distribution of public resources. When the Census systematically undercounts or misclassifies an entire population, the resulting electoral map is built on a lie",
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
       "tags": [
-        "Must-Read",
-        "Explained"
+        "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-25T15:55:26+05:30",
-      "publishedLabel": "25 Dec, 3:55 PM IST",
-      "score": 12,
+      "publishedIso": "2026-12-25T21:51:00+05:30",
+      "publishedLabel": "25 Dec, 9:51 PM IST",
+      "score": 11,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Environment",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
-          "publishedIso": "2026-12-25T15:55:26+05:30",
-          "publishedLabel": "25 Dec, 3:55 PM IST"
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece",
+          "publishedIso": "2026-12-25T21:51:00+05:30",
+          "publishedLabel": "25 Dec, 9:51 PM IST"
         }
       ]
     },
@@ -266,36 +239,136 @@
       ]
     },
     {
-      "id": "7aba6e1a5d3c",
-      "title": "Hezbollah vs Lebanon’s government: What’s behind the protests and the fight over weapons?",
-      "deck": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
-      "paper": "GS-2",
-      "topic": "International Relations",
+      "id": "0d808965d27c",
+      "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
       "tags": [
-        "Must-Read",
-        "Explained",
-        "Editorial"
+        "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-24T13:33:23+05:30",
-      "publishedLabel": "24 Dec, 1:33 PM IST",
-      "score": 12,
+      "publishedIso": "2026-12-25T07:01:49+05:30",
+      "publishedLabel": "25 Dec, 7:01 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Economy",
+          "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
+          "publishedIso": "2026-12-25T07:01:49+05:30",
+          "publishedLabel": "25 Dec, 7:01 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "dc55e94d692b",
+      "title": "Caste after conversion: The debate revived by Madras HC ruling on Christian job quotas",
+      "deck": null,
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
+      "tags": [
+        "Must-Read",
+        "Explained"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-24T17:01:54+05:30",
+      "publishedLabel": "24 Dec, 5:01 PM IST",
+      "score": 11,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/hezbollah-vs-lebanon-government-protests-weapons-israel-11019358/",
-          "publishedIso": "2026-12-24T13:33:23+05:30",
-          "publishedLabel": "24 Dec, 1:33 PM IST"
+          "url": "https://indianexpress.com/article/explained/explained-law/madras-high-court-christians-job-reservation-tamil-nadu-explained-11019740/",
+          "publishedIso": "2026-12-24T17:01:54+05:30",
+          "publishedLabel": "24 Dec, 5:01 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "aa809915a3b0",
+      "title": "Madras High Court is right. Backwardness must be established on its own merits, not assumed",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T18:57:55+05:30",
+      "publishedLabel": "26 Dec, 6:57 PM IST",
+      "score": 9,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/madras-high-court-backwardness-merit-reservation-11021950/",
+          "publishedIso": "2026-12-26T18:57:55+05:30",
+          "publishedLabel": "26 Dec, 6:57 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "2b9d645749b6",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+      "deck": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T21:32:26+05:30",
+      "publishedLabel": "25 Dec, 9:32 PM IST",
+      "score": 17,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+          "publishedIso": "2026-12-25T21:32:26+05:30",
+          "publishedLabel": "25 Dec, 9:32 PM IST"
         },
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
-          "publishedIso": "2026-12-25T00:50:30+05:30",
-          "publishedLabel": "25 Dec, 12:50 AM IST"
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+          "publishedIso": "2026-12-25T17:18:00+05:30",
+          "publishedLabel": "25 Dec, 5:18 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "c4c486646663",
+      "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
+      "deck": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T17:37:51+05:30",
+      "publishedLabel": "26 Dec, 5:37 PM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+          "publishedIso": "2026-12-26T17:37:51+05:30",
+          "publishedLabel": "26 Dec, 5:37 PM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/sheikh-hasina-bangladesh-return-december-28-death-sentence-11021897/",
+          "publishedIso": "2026-12-26T16:27:42+05:30",
+          "publishedLabel": "26 Dec, 4:27 PM IST"
         }
       ]
     },
@@ -314,7 +387,7 @@
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "National",
+          "section": "International",
           "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
           "publishedIso": "2026-12-26T02:16:47+05:30",
           "publishedLabel": "26 Dec, 2:16 AM IST"
@@ -326,60 +399,6 @@
           "url": "https://indianexpress.com/article/india/after-phone-call-with-nepal-pm-modi-says-committed-to-take-friendship-to-new-heights-11020210/",
           "publishedIso": "2026-12-25T00:17:34+05:30",
           "publishedLabel": "25 Dec, 12:17 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "9aad8179c7a0",
-      "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
-      "deck": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-25T20:04:11+05:30",
-      "publishedLabel": "25 Dec, 8:04 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
-          "publishedIso": "2026-12-25T20:04:11+05:30",
-          "publishedLabel": "25 Dec, 8:04 PM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-awami-league-petrapole-benapole-border-return-bangladesh-unrest-11021099/",
-          "publishedIso": "2026-12-25T20:12:19+05:30",
-          "publishedLabel": "25 Dec, 8:12 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "6169961fc9bc",
-      "title": "Competent care: On the High Court and the Maharashtra homoeopathic (Amendment) Act",
-      "deck": "Qualifications to practise evidence-based medicine must not be diluted",
-      "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T00:49:56+05:30",
-      "publishedLabel": "24 Dec, 12:49 AM IST",
-      "score": 21,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
-          "publishedIso": "2026-12-24T00:49:56+05:30",
-          "publishedLabel": "24 Dec, 12:49 AM IST"
         }
       ]
     },
@@ -408,46 +427,24 @@
       ]
     },
     {
-      "id": "85d5be85d066",
-      "title": "Lok Sabha to take up JPC extension motions on simultaneous elections, higher education Bills on December 28",
-      "deck": "These Bills are unlikely to be moved in the Budget Session of Parliament",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
+      "id": "3a96bc32432a",
+      "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+      "deck": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-25T23:16:07+05:30",
-      "publishedLabel": "25 Dec, 11:16 PM IST",
-      "score": 15,
+      "publishedIso": "2026-12-26T21:02:40+05:30",
+      "publishedLabel": "26 Dec, 9:02 PM IST",
+      "score": 14,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/lok-sabha-to-take-up-jpc-extensions-motion-on-simultaneous-elections-higher-education-bills-on-december-28/article71856885.ece",
-          "publishedIso": "2026-12-25T23:16:07+05:30",
-          "publishedLabel": "25 Dec, 11:16 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "57ca8675da29",
-      "title": "Rajya Sabha takes up private Bill for 45-day paid elderly care leave",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-25T00:19:29+05:30",
-      "publishedLabel": "25 Dec, 12:19 AM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/rajya-sabha-takes-up-private-bill-for-45-day-paid-elderly-care-leave-11020211/",
-          "publishedIso": "2026-12-25T00:19:29+05:30",
-          "publishedLabel": "25 Dec, 12:19 AM IST"
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+          "publishedIso": "2026-12-26T21:02:40+05:30",
+          "publishedLabel": "26 Dec, 9:02 PM IST"
         }
       ]
     },
@@ -474,46 +471,26 @@
       ]
     },
     {
-      "id": "acd1249a78d0",
-      "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-      "deck": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts",
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [],
+      "id": "d3b2e38baea0",
+      "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
+      "deck": null,
+      "paper": "GS-1",
+      "topic": "Art, Culture & History",
+      "tags": [
+        "Explained"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-24T18:05:53+05:30",
-      "publishedLabel": "24 Dec, 6:05 PM IST",
-      "score": 14,
+      "publishedIso": "2026-12-26T16:01:14+05:30",
+      "publishedLabel": "26 Dec, 4:01 PM IST",
+      "score": 13,
       "sources": [
         {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
-          "publishedIso": "2026-12-24T18:05:53+05:30",
-          "publishedLabel": "24 Dec, 6:05 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "a24e9bcdd4bd",
-      "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
-      "deck": "A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine. The strikes reportedly killed several people, damaged residential buildings and critical infrastructure, and disrupted electricity supplies. The temporary truce is the first of three planned ceasefires over the festive period. With previous ceasefires marred by accusations of violations and no breakthrough in negotiations for lasting peace, questions remain over whether the Christmas truce will hold.",
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T17:01:31+05:30",
-      "publishedLabel": "24 Dec, 5:01 PM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
-          "publishedIso": "2026-12-24T17:01:31+05:30",
-          "publishedLabel": "24 Dec, 5:01 PM IST"
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-history/jinnah-150-birth-anniversary-pakistan-founder-facts-myths-11021863/",
+          "publishedIso": "2026-12-26T16:01:14+05:30",
+          "publishedLabel": "26 Dec, 4:01 PM IST"
         }
       ]
     },
@@ -542,24 +519,26 @@
       ]
     },
     {
-      "id": "b813e1cb2d16",
-      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
-      "deck": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+      "id": "c20cdf224a85",
+      "title": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
+      "deck": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
       "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [],
+      "topic": "Environment & Climate",
+      "tags": [
+        "Explained"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-24T06:48:42+05:30",
-      "publishedLabel": "24 Dec, 6:48 AM IST",
+      "publishedIso": "2026-12-25T15:55:26+05:30",
+      "publishedLabel": "25 Dec, 3:55 PM IST",
       "score": 12,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Sci-Tech",
-          "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-          "publishedIso": "2026-12-24T06:48:42+05:30",
-          "publishedLabel": "24 Dec, 6:48 AM IST"
+          "section": "Environment",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
+          "publishedIso": "2026-12-25T15:55:26+05:30",
+          "publishedLabel": "25 Dec, 3:55 PM IST"
         }
       ]
     },
@@ -588,6 +567,28 @@
       ]
     },
     {
+      "id": "3465ca8f3173",
+      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+      "deck": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo",
+      "paper": "GS-3",
+      "topic": "Security & Defence",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T08:03:22+05:30",
+      "publishedLabel": "26 Dec, 8:03 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+          "publishedIso": "2026-12-26T08:03:22+05:30",
+          "publishedLabel": "26 Dec, 8:03 AM IST"
+        }
+      ]
+    },
+    {
       "id": "1ebb7aab6ea9",
       "title": "Energy crisis was well managed. Now, food",
       "deck": null,
@@ -612,96 +613,46 @@
       ]
     },
     {
-      "id": "0d808965d27c",
-      "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
-      "deck": null,
+      "id": "67924fd842ee",
+      "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
+      "deck": "The Bill proposes to introduce the term ‘notified railway’, which will empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T22:43:50+05:30",
+      "publishedLabel": "26 Dec, 10:43 PM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+          "publishedIso": "2026-12-26T22:43:50+05:30",
+          "publishedLabel": "26 Dec, 10:43 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "1d80a62d01c1",
+      "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
+      "deck": "On November 4, 2026, in the journal Nature, researchers from Shanghai Jiao Tong University presented their findings on an Agentic laboratory platform, “AutoDNA”. It is an artificial intelligence system with agents performing the function of humans who usually perform complex experiments",
       "paper": "GS-3",
       "topic": "Science & Tech",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-25T07:01:49+05:30",
-      "publishedLabel": "25 Dec, 7:01 AM IST",
-      "score": 11,
+      "publishedIso": "2026-12-26T13:26:55+05:30",
+      "publishedLabel": "26 Dec, 1:26 PM IST",
+      "score": 10,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Economy",
-          "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
-          "publishedIso": "2026-12-25T07:01:49+05:30",
-          "publishedLabel": "25 Dec, 7:01 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "dc55e94d692b",
-      "title": "Caste after conversion: The debate revived by Madras HC ruling on Christian job quotas",
-      "deck": null,
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T17:01:54+05:30",
-      "publishedLabel": "24 Dec, 5:01 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-law/madras-high-court-christians-job-reservation-tamil-nadu-explained-11019740/",
-          "publishedIso": "2026-12-24T17:01:54+05:30",
-          "publishedLabel": "24 Dec, 5:01 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "9e128cf41f6e",
-      "title": "Why Nagaland wants a register of its ‘indigenous tribes’, who fears losing out",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T06:39:01+05:30",
-      "publishedLabel": "24 Dec, 6:39 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-politics/why-nagaland-indigenous-tribes-fears-riin-bill-11018803/",
-          "publishedIso": "2026-12-24T06:39:01+05:30",
-          "publishedLabel": "24 Dec, 6:39 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "9e1cf54d5a02",
-      "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T05:55:57+05:30",
-      "publishedLabel": "24 Dec, 5:55 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/",
-          "publishedIso": "2026-12-24T05:55:57+05:30",
-          "publishedLabel": "24 Dec, 5:55 AM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
+          "publishedIso": "2026-12-26T13:26:55+05:30",
+          "publishedLabel": "26 Dec, 1:26 PM IST"
         }
       ]
     },
@@ -752,24 +703,72 @@
       ]
     },
     {
-      "id": "546547cca6be",
-      "title": "Who gets to nominate J&K MLAs? NC challenges LG’s move in high court",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
+      "id": "fe3a4dc7a574",
+      "title": "Centre commits ₹1,214-cr. to 23 R&D projects under second RDI cohort",
+      "deck": "Bengaluru accounts for 10 selected projects, followed by Chennai, Telangana and Delhi with three each; the projects span AI, robotics, energy storage, biotechnology and advanced manufacturing",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-24T20:02:03+05:30",
-      "publishedLabel": "24 Dec, 8:02 PM IST",
+      "publishedIso": "2026-12-24T19:56:01+05:30",
+      "publishedLabel": "24 Dec, 7:56 PM IST",
       "score": 10,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece",
+          "publishedIso": "2026-12-24T19:56:01+05:30",
+          "publishedLabel": "24 Dec, 7:56 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "079794908ee2",
+      "title": "On Vajpayee’s birth anniversary, recalling his landmark visits to improve India-China ties",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T15:25:19+05:30",
+      "publishedLabel": "25 Dec, 3:25 PM IST",
+      "score": 9,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/jk-nc-challenges-lg-manoj-sinha-assembly-nominations-high-court-omar-abdullah-11020031/",
-          "publishedIso": "2026-12-24T20:02:03+05:30",
-          "publishedLabel": "24 Dec, 8:02 PM IST"
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-history/vajpayee-birth-anniversary-china-relations-11020628/",
+          "publishedIso": "2026-12-25T15:25:19+05:30",
+          "publishedLabel": "25 Dec, 3:25 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "172a72442b8a",
+      "title": "Suhas Palshikar: Fusion of ruling party and state has shrunk space for regional parties",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T15:20:08+05:30",
+      "publishedLabel": "25 Dec, 3:20 PM IST",
+      "score": 9,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/bjp-ruling-party-state-has-shrunk-space-for-regional-parties-11020854/",
+          "publishedIso": "2026-12-25T15:20:08+05:30",
+          "publishedLabel": "25 Dec, 3:20 PM IST"
         }
       ]
     }
