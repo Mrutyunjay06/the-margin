@@ -1,9 +1,9 @@
 {
-  "editionLabel": "26 Dec 2026 · 12:11 AM IST",
+  "editionLabel": "26 Dec 2026 · 11:25 AM IST",
   "editionDate": "2026-12-26",
-  "generatedAt": "2026-12-26T00:11:44.724785+05:30",
-  "generated_at_ist": "26 Dec 2026, 12:11 AM IST",
-  "updatedTimeIst": "12:11 AM IST",
+  "generatedAt": "2026-12-26T11:25:29.172068+05:30",
+  "generated_at_ist": "26 Dec 2026, 11:25 AM IST",
+  "updatedTimeIst": "11:25 AM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -12,86 +12,20 @@
   ],
   "stats": {
     "total": 30,
-    "mustRead": 12,
-    "mergedDuplicates": 7,
-    "withTheHindu": 19,
-    "withIndianExpress": 18,
-    "withDeck": 19,
-    "ieDirectResolved": 18,
-    "ieGnewsAttempted": 18,
+    "mustRead": 10,
+    "mergedDuplicates": 5,
+    "withTheHindu": 18,
+    "withIndianExpress": 17,
+    "withDeck": 18,
+    "ieDirectResolved": 17,
+    "ieGnewsAttempted": 17,
     "byPaper": {
-      "GS-3": 13,
-      "GS-2": 14,
-      "GS-1": 3
+      "GS-3": 14,
+      "GS-2": 12,
+      "GS-1": 4
     }
   },
   "stories": [
-    {
-      "id": "cf8bd43de4ff",
-      "title": "Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why",
-      "deck": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-24T19:41:27+05:30",
-      "publishedLabel": "24 Dec, 7:41 PM IST",
-      "score": 23,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/trump-new-us-bill-ai-chips-china-trade-war-tariff-11019998/",
-          "publishedIso": "2026-12-24T19:41:27+05:30",
-          "publishedLabel": "24 Dec, 7:41 PM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
-          "publishedIso": "2026-12-25T17:18:00+05:30",
-          "publishedLabel": "25 Dec, 5:18 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "87660fe202a3",
-      "title": "SEBI scraps post-Hindenburg rules for foreign investors. Will this help India attract more capital?",
-      "deck": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-23T17:43:45+05:30",
-      "publishedLabel": "23 Dec, 5:43 PM IST",
-      "score": 20,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-economics/sebi-scraps-additional-disclosure-framework-fpi-rules-explained-11018248/",
-          "publishedIso": "2026-12-23T17:43:45+05:30",
-          "publishedLabel": "23 Dec, 5:43 PM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
-          "publishedIso": "2026-12-25T09:00:35+05:30",
-          "publishedLabel": "25 Dec, 9:00 AM IST"
-        }
-      ]
-    },
     {
       "id": "cadd7e269d61",
       "title": "Lok Sabha passes 3 GST amendment Bills; officers’ arrest powers curbed, prosecution limit raised to Rs 5 cr",
@@ -126,6 +60,38 @@
       ]
     },
     {
+      "id": "2b9d645749b6",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+      "deck": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T21:32:26+05:30",
+      "publishedLabel": "25 Dec, 9:32 PM IST",
+      "score": 17,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+          "publishedIso": "2026-12-25T21:32:26+05:30",
+          "publishedLabel": "25 Dec, 9:32 PM IST"
+        },
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+          "publishedIso": "2026-12-25T17:18:00+05:30",
+          "publishedLabel": "25 Dec, 5:18 PM IST"
+        }
+      ]
+    },
+    {
       "id": "86301b39921c",
       "title": "Food inflation broadens as price pressures spread across states: RBI",
       "deck": "Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.",
@@ -147,31 +113,6 @@
           "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
           "publishedIso": "2026-12-24T22:20:51+05:30",
           "publishedLabel": "24 Dec, 10:20 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "6169961fc9bc",
-      "title": "Competent care: On the High Court and the Maharashtra homoeopathic (Amendment) Act",
-      "deck": "Qualifications to practise evidence-based medicine must not be diluted",
-      "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
-      "tags": [
-        "Must-Read",
-        "Editorial"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-24T00:49:56+05:30",
-      "publishedLabel": "24 Dec, 12:49 AM IST",
-      "score": 21,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
-          "publishedIso": "2026-12-24T00:49:56+05:30",
-          "publishedLabel": "24 Dec, 12:49 AM IST"
         }
       ]
     },
@@ -201,11 +142,36 @@
       ]
     },
     {
+      "id": "6ba3012bc79c",
+      "title": "DRDO successfully completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
+      "deck": "According to the Ministry of Defence, the three-day trials, conducted in December 2026, saw the HEAUV undertake multiple dives, demonstrating its autonomous navigation, guidance and control systems, along with an indigenously developed autopilot",
+      "paper": "GS-3",
+      "topic": "Security & Defence",
+      "tags": [
+        "Must-Read",
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T07:31:31+05:30",
+      "publishedLabel": "26 Dec, 7:31 AM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+          "publishedIso": "2026-12-26T07:31:31+05:30",
+          "publishedLabel": "26 Dec, 7:31 AM IST"
+        }
+      ]
+    },
+    {
       "id": "32df5852228f",
       "title": "Delimitation and the risk of erasing a political voice",
       "deck": "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
       "tags": [
         "Must-Read",
         "Editorial"
@@ -222,31 +188,6 @@
           "url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
           "publishedIso": "2026-12-25T00:46:33+05:30",
           "publishedLabel": "25 Dec, 12:46 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "d39eb7cfd02e",
-      "title": "Urban planning needs a gender lens. But first, collect data",
-      "deck": null,
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
-      "tags": [
-        "Must-Read",
-        "Editorial"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-25T06:58:15+05:30",
-      "publishedLabel": "25 Dec, 6:58 AM IST",
-      "score": 13,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/urban-planning-needs-a-gender-lens-but-first-collect-data-11020183/",
-          "publishedIso": "2026-12-25T06:58:15+05:30",
-          "publishedLabel": "25 Dec, 6:58 AM IST"
         }
       ]
     },
@@ -276,155 +217,51 @@
       ]
     },
     {
-      "id": "ddf2b4eccc60",
-      "title": "The Union Budget — keeping fiscal arithmetic on track",
-      "deck": "The Budget for 2027-28 may be on course with the new fiscal consolidation path",
+      "id": "c20cdf224a85",
+      "title": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
+      "deck": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
       "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Must-Read",
-        "Editorial"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-24T00:57:43+05:30",
-      "publishedLabel": "24 Dec, 12:57 AM IST",
-      "score": 12,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Lead",
-          "url": "https://www.thehindu.com/opinion/lead/the-union-budget-keeping-fiscal-arithmetic-on-track/article71849828.ece",
-          "publishedIso": "2026-12-24T00:57:43+05:30",
-          "publishedLabel": "24 Dec, 12:57 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "0d808965d27c",
-      "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-25T07:01:49+05:30",
-      "publishedLabel": "25 Dec, 7:01 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Economy",
-          "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
-          "publishedIso": "2026-12-25T07:01:49+05:30",
-          "publishedLabel": "25 Dec, 7:01 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "dc55e94d692b",
-      "title": "Caste after conversion: The debate revived by Madras HC ruling on Christian job quotas",
-      "deck": null,
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
+      "topic": "Environment & Climate",
       "tags": [
         "Must-Read",
         "Explained"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-24T17:01:54+05:30",
-      "publishedLabel": "24 Dec, 5:01 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-law/madras-high-court-christians-job-reservation-tamil-nadu-explained-11019740/",
-          "publishedIso": "2026-12-24T17:01:54+05:30",
-          "publishedLabel": "24 Dec, 5:01 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "fe3a4dc7a574",
-      "title": "Centre commits ₹1,214-cr. to 23 R&D projects under second RDI cohort",
-      "deck": "Bengaluru accounts for 10 selected projects, followed by Chennai, Telangana and Delhi with three each; the projects span AI, robotics, energy storage, biotechnology and advanced manufacturing",
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T19:56:01+05:30",
-      "publishedLabel": "24 Dec, 7:56 PM IST",
-      "score": 10,
+      "publishedIso": "2026-12-25T15:55:26+05:30",
+      "publishedLabel": "25 Dec, 3:55 PM IST",
+      "score": 12,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece",
-          "publishedIso": "2026-12-24T19:56:01+05:30",
-          "publishedLabel": "24 Dec, 7:56 PM IST"
+          "section": "Environment",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
+          "publishedIso": "2026-12-25T15:55:26+05:30",
+          "publishedLabel": "25 Dec, 3:55 PM IST"
         }
       ]
     },
     {
-      "id": "df3bbde8f887",
-      "title": "Government eases FDI disclosure norms for investors linked to land-border countries",
-      "deck": "The relaxation applies to Land Bordering Countries investments that qualify for exemptions from prior government approval under the existing foreign direct investment (FDI) policy",
+      "id": "bf0c47d28c4f",
+      "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+      "deck": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
       "paper": "GS-3",
       "topic": "Economy & RBI",
       "tags": [
-        "Prelims"
+        "Must-Read"
       ],
-      "priority": "standard",
-      "publishedIso": "2026-12-23T22:31:29+05:30",
-      "publishedLabel": "23 Dec, 10:31 PM IST",
-      "score": 10,
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T09:00:35+05:30",
+      "publishedLabel": "25 Dec, 9:00 AM IST",
+      "score": 11,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/government-eases-fdi-disclosure-norms-for-investors-linked-to-land-border-countries/article71850178.ece",
-          "publishedIso": "2026-12-23T22:31:29+05:30",
-          "publishedLabel": "23 Dec, 10:31 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "43a6a3c6be9c",
-      "title": "US and China agree to extend Busan trade agreement for six more months",
-      "deck": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T09:36:08+05:30",
-      "publishedLabel": "24 Dec, 9:36 AM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/us-china-trade-truce-six-months-11018964/",
-          "publishedIso": "2026-12-24T09:36:08+05:30",
-          "publishedLabel": "24 Dec, 9:36 AM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
-          "publishedIso": "2026-12-24T11:36:52+05:30",
-          "publishedLabel": "24 Dec, 11:36 AM IST"
+          "section": "Economy",
+          "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
+          "publishedIso": "2026-12-25T09:00:35+05:30",
+          "publishedLabel": "25 Dec, 9:00 AM IST"
         }
       ]
     },
@@ -435,10 +272,11 @@
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
-        "Editorial",
-        "Explained"
+        "Must-Read",
+        "Explained",
+        "Editorial"
       ],
-      "priority": "standard",
+      "priority": "must-read",
       "publishedIso": "2026-12-24T13:33:23+05:30",
       "publishedLabel": "24 Dec, 1:33 PM IST",
       "score": 12,
@@ -458,6 +296,36 @@
           "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
           "publishedIso": "2026-12-25T00:50:30+05:30",
           "publishedLabel": "25 Dec, 12:50 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "17ddf00bebd7",
+      "title": "India, Nepal committed to taking ties to new heights: Modi",
+      "deck": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T02:16:47+05:30",
+      "publishedLabel": "26 Dec, 2:16 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+          "publishedIso": "2026-12-26T02:16:47+05:30",
+          "publishedLabel": "26 Dec, 2:16 AM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/after-phone-call-with-nepal-pm-modi-says-committed-to-take-friendship-to-new-heights-11020210/",
+          "publishedIso": "2026-12-25T00:17:34+05:30",
+          "publishedLabel": "25 Dec, 12:17 AM IST"
         }
       ]
     },
@@ -492,76 +360,50 @@
       ]
     },
     {
-      "id": "17ddf00bebd7",
-      "title": "India, Nepal committed to taking ties to new heights: Modi",
-      "deck": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+      "id": "6169961fc9bc",
+      "title": "Competent care: On the High Court and the Maharashtra homoeopathic (Amendment) Act",
+      "deck": "Qualifications to practise evidence-based medicine must not be diluted",
       "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
+      "topic": "Judiciary & Constitution",
+      "tags": [
+        "Editorial"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-25T02:15:20+05:30",
-      "publishedLabel": "25 Dec, 2:15 AM IST",
-      "score": 11,
+      "publishedIso": "2026-12-24T00:49:56+05:30",
+      "publishedLabel": "24 Dec, 12:49 AM IST",
+      "score": 21,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-          "publishedIso": "2026-12-25T02:15:20+05:30",
-          "publishedLabel": "25 Dec, 2:15 AM IST"
-        },
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
+          "publishedIso": "2026-12-24T00:49:56+05:30",
+          "publishedLabel": "24 Dec, 12:49 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "cf8bd43de4ff",
+      "title": "Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-24T19:41:27+05:30",
+      "publishedLabel": "24 Dec, 7:41 PM IST",
+      "score": 18,
+      "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/after-phone-call-with-nepal-pm-modi-says-committed-to-take-friendship-to-new-heights-11020210/",
-          "publishedIso": "2026-12-25T00:17:34+05:30",
-          "publishedLabel": "25 Dec, 12:17 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "3fa452d12e2f",
-      "title": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
-      "deck": "The new caretaker Secretary-General was administered the oath of office by President of the 81st session of the General Assembly Khalilur Rahman in the United Nations General Assembly hall",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T09:07:28+05:30",
-      "publishedLabel": "24 Dec, 9:07 AM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
-          "publishedIso": "2026-12-24T09:07:28+05:30",
-          "publishedLabel": "24 Dec, 9:07 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "933947116fa9",
-      "title": "Gauhati High Court seeks Assam’s response on wildlife justice, pangolin conservation",
-      "deck": "The direction was based on a petition by Rizaul Haque, an advocate working to strengthen the legal capacity of frontline forest personnel in handling wildlife crime cases across the State",
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-23T17:22:38+05:30",
-      "publishedLabel": "23 Dec, 5:22 PM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Environment",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/gauhati-high-court-seeks-assams-response-on-wildlife-justice-pangolin-conservation/article71848207.ece",
-          "publishedIso": "2026-12-23T17:22:38+05:30",
-          "publishedLabel": "23 Dec, 5:22 PM IST"
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/trump-new-us-bill-ai-chips-china-trade-war-tariff-11019998/",
+          "publishedIso": "2026-12-24T19:41:27+05:30",
+          "publishedLabel": "24 Dec, 7:41 PM IST"
         }
       ]
     },
@@ -632,46 +474,186 @@
       ]
     },
     {
-      "id": "2b9d645749b6",
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "International Relations",
+      "id": "acd1249a78d0",
+      "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+      "deck": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts",
+      "paper": "GS-3",
+      "topic": "Security & Defence",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-25T21:32:26+05:30",
-      "publishedLabel": "25 Dec, 9:32 PM IST",
-      "score": 12,
+      "publishedIso": "2026-12-24T18:05:53+05:30",
+      "publishedLabel": "24 Dec, 6:05 PM IST",
+      "score": 14,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
-          "publishedIso": "2026-12-25T21:32:26+05:30",
-          "publishedLabel": "25 Dec, 9:32 PM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+          "publishedIso": "2026-12-24T18:05:53+05:30",
+          "publishedLabel": "24 Dec, 6:05 PM IST"
         }
       ]
     },
     {
-      "id": "6dbdd2a3561f",
-      "title": "Have Muslim students vanished from J&K’s higher education? Parliament data sparks fears",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
+      "id": "a24e9bcdd4bd",
+      "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+      "deck": "A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine. The strikes reportedly killed several people, damaged residential buildings and critical infrastructure, and disrupted electricity supplies. The temporary truce is the first of three planned ceasefires over the festive period. With previous ceasefires marred by accusations of violations and no breakthrough in negotiations for lasting peace, questions remain over whether the Christmas truce will hold.",
+      "paper": "GS-3",
+      "topic": "Security & Defence",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-24T06:50:05+05:30",
-      "publishedLabel": "24 Dec, 6:50 AM IST",
-      "score": 12,
+      "publishedIso": "2026-12-24T17:01:31+05:30",
+      "publishedLabel": "24 Dec, 5:01 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+          "publishedIso": "2026-12-24T17:01:31+05:30",
+          "publishedLabel": "24 Dec, 5:01 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "d39eb7cfd02e",
+      "title": "Urban planning needs a gender lens. But first, collect data",
+      "deck": null,
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T06:58:15+05:30",
+      "publishedLabel": "25 Dec, 6:58 AM IST",
+      "score": 13,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/this-is-a-structural-collapse-alarm-over-33-5-fall-in-muslim-students-enrolment-in-jk-11018746/",
-          "publishedIso": "2026-12-24T06:50:05+05:30",
-          "publishedLabel": "24 Dec, 6:50 AM IST"
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/urban-planning-needs-a-gender-lens-but-first-collect-data-11020183/",
+          "publishedIso": "2026-12-25T06:58:15+05:30",
+          "publishedLabel": "25 Dec, 6:58 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "b813e1cb2d16",
+      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+      "deck": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-24T06:48:42+05:30",
+      "publishedLabel": "24 Dec, 6:48 AM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+          "publishedIso": "2026-12-24T06:48:42+05:30",
+          "publishedLabel": "24 Dec, 6:48 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "ac91efc39e03",
+      "title": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T09:47:30+05:30",
+      "publishedLabel": "26 Dec, 9:47 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/meta-ai-glasses-ban-netherlands-privacy-concerns-explained-11021502/",
+          "publishedIso": "2026-12-26T09:47:30+05:30",
+          "publishedLabel": "26 Dec, 9:47 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "1ebb7aab6ea9",
+      "title": "Energy crisis was well managed. Now, food",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T06:24:49+05:30",
+      "publishedLabel": "26 Dec, 6:24 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/energy-crisis-was-well-managed-now-food-11021211/",
+          "publishedIso": "2026-12-26T06:24:49+05:30",
+          "publishedLabel": "26 Dec, 6:24 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "0d808965d27c",
+      "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T07:01:49+05:30",
+      "publishedLabel": "25 Dec, 7:01 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Economy",
+          "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
+          "publishedIso": "2026-12-25T07:01:49+05:30",
+          "publishedLabel": "25 Dec, 7:01 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "dc55e94d692b",
+      "title": "Caste after conversion: The debate revived by Madras HC ruling on Christian job quotas",
+      "deck": null,
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-24T17:01:54+05:30",
+      "publishedLabel": "24 Dec, 5:01 PM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-law/madras-high-court-christians-job-reservation-tamil-nadu-explained-11019740/",
+          "publishedIso": "2026-12-24T17:01:54+05:30",
+          "publishedLabel": "24 Dec, 5:01 PM IST"
         }
       ]
     },
@@ -703,8 +685,8 @@
       "id": "9e1cf54d5a02",
       "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
       "deck": null,
-      "paper": "GS-3",
-      "topic": "Science & Tech",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
       "tags": [
         "Explained"
       ],
@@ -720,30 +702,6 @@
           "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/",
           "publishedIso": "2026-12-24T05:55:57+05:30",
           "publishedLabel": "24 Dec, 5:55 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "7a6fd030784f",
-      "title": "How AI-powered hacking tools like ARTEX threaten banks and financial institutions",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-23T14:54:56+05:30",
-      "publishedLabel": "23 Dec, 2:54 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-ai/how-ai-powered-hacking-tools-like-artex-threaten-banks-and-financial-institutions-11017927/",
-          "publishedIso": "2026-12-23T14:54:56+05:30",
-          "publishedLabel": "23 Dec, 2:54 PM IST"
         }
       ]
     },
@@ -790,6 +748,28 @@
           "url": "https://indianexpress.com/article/india/india-has-signed-34-migration-and-mobility-pacts-with-30-countries-jaishankar-in-rajya-sabha-11020231/",
           "publishedIso": "2026-12-25T02:57:44+05:30",
           "publishedLabel": "25 Dec, 2:57 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "546547cca6be",
+      "title": "Who gets to nominate J&K MLAs? NC challenges LG’s move in high court",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-24T20:02:03+05:30",
+      "publishedLabel": "24 Dec, 8:02 PM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/jk-nc-challenges-lg-manoj-sinha-assembly-nominations-high-court-omar-abdullah-11020031/",
+          "publishedIso": "2026-12-24T20:02:03+05:30",
+          "publishedLabel": "24 Dec, 8:02 PM IST"
         }
       ]
     }
