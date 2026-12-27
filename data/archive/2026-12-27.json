@@ -1,0 +1,664 @@
+{
+  "editionLabel": "27 Dec 2026 · 11:18 AM IST",
+  "editionDate": "2026-12-27",
+  "generatedAt": "2026-12-27T11:18:32.405011+05:30",
+  "generated_at_ist": "27 Dec 2026, 11:18 AM IST",
+  "updatedTimeIst": "11:18 AM IST",
+  "triage_mode": "ai",
+  "triage_model": "gemini-3.5-flash-lite",
+  "sources": [
+    "The Hindu",
+    "The Indian Express"
+  ],
+  "stats": {
+    "total": 26,
+    "mustRead": 10,
+    "mergedDuplicates": 3,
+    "withTheHindu": 17,
+    "withIndianExpress": 12,
+    "withDeck": 17,
+    "ieDirectResolved": 12,
+    "ieGnewsAttempted": 12,
+    "byPaper": {
+      "GS-2": 11,
+      "GS-1": 3,
+      "GS-3": 12
+    }
+  },
+  "stories": [
+    {
+      "id": "2b9d645749b6",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+      "deck": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T21:32:26+05:30",
+      "publishedLabel": "25 Dec, 9:32 PM IST",
+      "score": 17,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+          "publishedIso": "2026-12-25T21:32:26+05:30",
+          "publishedLabel": "25 Dec, 9:32 PM IST"
+        },
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+          "publishedIso": "2026-12-25T17:18:00+05:30",
+          "publishedLabel": "25 Dec, 5:18 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "faee3c19c3e0",
+      "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
+      "deck": "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Must-Read",
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T23:06:19+05:30",
+      "publishedLabel": "25 Dec, 11:06 PM IST",
+      "score": 18,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
+          "publishedIso": "2026-12-25T23:06:19+05:30",
+          "publishedLabel": "25 Dec, 11:06 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "32df5852228f",
+      "title": "Delimitation and the risk of erasing a political voice",
+      "deck": "By tying Scheduled Caste and Scheduled Tribe seats to 2011 Census figures until after 2051, the new delimitation law risks leaving marginalised communities underrepresented",
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T00:46:33+05:30",
+      "publishedLabel": "25 Dec, 12:46 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Lead",
+          "url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
+          "publishedIso": "2026-12-25T00:46:33+05:30",
+          "publishedLabel": "25 Dec, 12:46 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "1ebb7aab6ea9",
+      "title": "Energy crisis was well managed. Now, food",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T06:24:49+05:30",
+      "publishedLabel": "26 Dec, 6:24 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/energy-crisis-was-well-managed-now-food-11021211/",
+          "publishedIso": "2026-12-26T06:24:49+05:30",
+          "publishedLabel": "26 Dec, 6:24 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "46af4d1d3042",
+      "title": "The invisible population: how India erases intersex persons",
+      "deck": "Delimitation converts population into political voice, reserved seats, and the distribution of public resources. When the Census systematically undercounts or misclassifies an entire population, the resulting electoral map is built on a lie",
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T21:51:00+05:30",
+      "publishedLabel": "25 Dec, 9:51 PM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece",
+          "publishedIso": "2026-12-25T21:51:00+05:30",
+          "publishedLabel": "25 Dec, 9:51 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "bf0c47d28c4f",
+      "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+      "deck": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T09:00:35+05:30",
+      "publishedLabel": "25 Dec, 9:00 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Economy",
+          "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
+          "publishedIso": "2026-12-25T09:00:35+05:30",
+          "publishedLabel": "25 Dec, 9:00 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "67924fd842ee",
+      "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
+      "deck": "The Bill proposes to introduce the term ‘notified railway’, which will empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T22:43:50+05:30",
+      "publishedLabel": "26 Dec, 10:43 PM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+          "publishedIso": "2026-12-26T22:43:50+05:30",
+          "publishedLabel": "26 Dec, 10:43 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "dc64ae3247d2",
+      "title": "Ties in turmoil: on India-Bangladesh ties",
+      "deck": "Bangladesh missed an opportunity to rebuild its democracy",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T12:56:48+05:30",
+      "publishedLabel": "26 Dec, 12:56 PM IST",
+      "score": 9,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
+          "publishedIso": "2026-12-26T12:56:48+05:30",
+          "publishedLabel": "26 Dec, 12:56 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "7d66783fccbe",
+      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "deck": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T22:54:24+05:30",
+      "publishedLabel": "25 Dec, 10:54 PM IST",
+      "score": 8,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
+          "publishedIso": "2026-12-25T22:54:24+05:30",
+          "publishedLabel": "25 Dec, 10:54 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "ce4f3f0b178a",
+      "title": "Tribal department’s name to be unchanged, reservation to continue: Chhattisgarh Minister after panel meeting",
+      "deck": "The government had formed the committee to address various demands raised by the tribal collective Sarv Adivasi Samaj after the December 15 Assembly protest in Raipur",
+      "paper": "GS-2",
+      "topic": "Social Justice & Welfare",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T22:45:01+05:30",
+      "publishedLabel": "26 Dec, 10:45 PM IST",
+      "score": 19,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
+          "publishedIso": "2026-12-26T22:45:01+05:30",
+          "publishedLabel": "26 Dec, 10:45 PM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/",
+          "publishedIso": "2026-12-26T19:58:27+05:30",
+          "publishedLabel": "26 Dec, 7:58 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "5c08c79e567c",
+      "title": "Sheikh Hasina’s return: Bangladesh tribunal delegation to visit Benapole border crossing; security tightened amid tensions",
+      "deck": "Officials and Bangladeshi newspapers reported that clashes spread to at least eight districts, disrupting road connectivity between Dhaka and 21 southern and southwestern districts through the crucial Padma Bridge",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T11:01:05+05:30",
+      "publishedLabel": "27 Dec, 11:01 AM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+          "publishedIso": "2026-12-27T11:01:05+05:30",
+          "publishedLabel": "27 Dec, 11:01 AM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/sheikh-hasina-bangladesh-return-when-why-december-2026-11020549/",
+          "publishedIso": "2026-12-25T17:16:09+05:30",
+          "publishedLabel": "25 Dec, 5:16 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "a0f07502e9a2",
+      "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+      "deck": "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T08:43:23+05:30",
+      "publishedLabel": "27 Dec, 8:43 AM IST",
+      "score": 16,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+          "publishedIso": "2026-12-27T08:43:23+05:30",
+          "publishedLabel": "27 Dec, 8:43 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "3a96bc32432a",
+      "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+      "deck": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T21:02:40+05:30",
+      "publishedLabel": "26 Dec, 9:02 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+          "publishedIso": "2026-12-26T21:02:40+05:30",
+          "publishedLabel": "26 Dec, 9:02 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "9512c2ef3172",
+      "title": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken",
+      "deck": "He says Delhi recorded only 63 days of good or satisfactory air quality this year; other MPs seek ₹30,221 crore for drought-hit Maharashtra and sign language telecast of parliamentary debates",
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T10:17:15+05:30",
+      "publishedLabel": "25 Dec, 10:17 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Environment",
+          "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
+          "publishedIso": "2026-12-25T10:17:15+05:30",
+          "publishedLabel": "25 Dec, 10:17 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "f3a1eaba7076",
+      "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+      "deck": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T00:24:13+05:30",
+      "publishedLabel": "27 Dec, 12:24 AM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+          "publishedIso": "2026-12-27T00:24:13+05:30",
+          "publishedLabel": "27 Dec, 12:24 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "d3b2e38baea0",
+      "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
+      "deck": null,
+      "paper": "GS-1",
+      "topic": "Art, Culture & History",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T16:01:14+05:30",
+      "publishedLabel": "26 Dec, 4:01 PM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-history/jinnah-150-birth-anniversary-pakistan-founder-facts-myths-11021863/",
+          "publishedIso": "2026-12-26T16:01:14+05:30",
+          "publishedLabel": "26 Dec, 4:01 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "b165f2964ce1",
+      "title": "World in 2026: A year of fire, fury, fall and freeze",
+      "deck": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T07:42:50+05:30",
+      "publishedLabel": "27 Dec, 7:42 AM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+          "publishedIso": "2026-12-27T07:42:50+05:30",
+          "publishedLabel": "27 Dec, 7:42 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "c20cdf224a85",
+      "title": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
+      "deck": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T15:55:26+05:30",
+      "publishedLabel": "25 Dec, 3:55 PM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Environment",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
+          "publishedIso": "2026-12-25T15:55:26+05:30",
+          "publishedLabel": "25 Dec, 3:55 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "6d386463069b",
+      "title": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T05:55:53+05:30",
+      "publishedLabel": "27 Dec, 5:55 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/openai-anthropic-frontier-ai-models-selective-access-pricing-11022109/",
+          "publishedIso": "2026-12-27T05:55:53+05:30",
+          "publishedLabel": "27 Dec, 5:55 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "ac91efc39e03",
+      "title": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T09:47:30+05:30",
+      "publishedLabel": "26 Dec, 9:47 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/meta-ai-glasses-ban-netherlands-privacy-concerns-explained-11021502/",
+          "publishedIso": "2026-12-26T09:47:30+05:30",
+          "publishedLabel": "26 Dec, 9:47 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "3cd4f22e59c1",
+      "title": "Border security tightened, Awami League mobilising supporters: Unease in Bangladesh ahead of Hasina’s return",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Security & Defence",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T08:13:22+05:30",
+      "publishedLabel": "27 Dec, 8:13 AM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/bangladesh-tightens-border-security-arrest-plan-for-hasina-return-from-india-11022284/",
+          "publishedIso": "2026-12-27T08:13:22+05:30",
+          "publishedLabel": "27 Dec, 8:13 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "1d80a62d01c1",
+      "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
+      "deck": "On November 4, 2026, in the journal Nature, researchers from Shanghai Jiao Tong University presented their findings on an Agentic laboratory platform, “AutoDNA”. It is an artificial intelligence system with agents performing the function of humans who usually perform complex experiments",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T13:26:55+05:30",
+      "publishedLabel": "26 Dec, 1:26 PM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
+          "publishedIso": "2026-12-26T13:26:55+05:30",
+          "publishedLabel": "26 Dec, 1:26 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "e28cd6f25c81",
+      "title": "How do you prevent an AI takeover? India’s reservation policy has a model",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Social Justice & Welfare",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T15:46:06+05:30",
+      "publishedLabel": "25 Dec, 3:46 PM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/ai-takeover-indias-reservation-policy-has-a-model-11020799/",
+          "publishedIso": "2026-12-25T15:46:06+05:30",
+          "publishedLabel": "25 Dec, 3:46 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "aa809915a3b0",
+      "title": "Madras High Court is right. Backwardness must be established on its own merits, not assumed",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T18:57:55+05:30",
+      "publishedLabel": "26 Dec, 6:57 PM IST",
+      "score": 9,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/madras-high-court-backwardness-merit-reservation-11021950/",
+          "publishedIso": "2026-12-26T18:57:55+05:30",
+          "publishedLabel": "26 Dec, 6:57 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "079794908ee2",
+      "title": "On Vajpayee’s birth anniversary, recalling his landmark visits to improve India-China ties",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T15:25:19+05:30",
+      "publishedLabel": "25 Dec, 3:25 PM IST",
+      "score": 9,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-history/vajpayee-birth-anniversary-china-relations-11020628/",
+          "publishedIso": "2026-12-25T15:25:19+05:30",
+          "publishedLabel": "25 Dec, 3:25 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "172a72442b8a",
+      "title": "Suhas Palshikar: Fusion of ruling party and state has shrunk space for regional parties",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-25T15:20:08+05:30",
+      "publishedLabel": "25 Dec, 3:20 PM IST",
+      "score": 9,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/bjp-ruling-party-state-has-shrunk-space-for-regional-parties-11020854/",
+          "publishedIso": "2026-12-25T15:20:08+05:30",
+          "publishedLabel": "25 Dec, 3:20 PM IST"
+        }
+      ]
+    }
+  ]
+}

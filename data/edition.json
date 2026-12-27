@@ -1,9 +1,9 @@
 {
-  "editionLabel": "26 Dec 2026 · 11:09 PM IST",
-  "editionDate": "2026-12-26",
-  "generatedAt": "2026-12-26T23:09:08.914119+05:30",
-  "generated_at_ist": "26 Dec 2026, 11:09 PM IST",
-  "updatedTimeIst": "11:09 PM IST",
+  "editionLabel": "27 Dec 2026 · 11:18 AM IST",
+  "editionDate": "2026-12-27",
+  "generatedAt": "2026-12-27T11:18:32.405011+05:30",
+  "generated_at_ist": "27 Dec 2026, 11:18 AM IST",
+  "updatedTimeIst": "11:18 AM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -11,109 +11,50 @@
     "The Indian Express"
   ],
   "stats": {
-    "total": 30,
-    "mustRead": 11,
-    "mergedDuplicates": 5,
-    "withTheHindu": 18,
-    "withIndianExpress": 17,
-    "withDeck": 18,
-    "ieDirectResolved": 17,
-    "ieGnewsAttempted": 17,
+    "total": 26,
+    "mustRead": 10,
+    "mergedDuplicates": 3,
+    "withTheHindu": 17,
+    "withIndianExpress": 12,
+    "withDeck": 17,
+    "ieDirectResolved": 12,
+    "ieGnewsAttempted": 12,
     "byPaper": {
-      "GS-2": 10,
-      "GS-3": 14,
-      "GS-1": 6
+      "GS-2": 11,
+      "GS-1": 3,
+      "GS-3": 12
     }
   },
   "stories": [
     {
-      "id": "cadd7e269d61",
-      "title": "Lok Sabha passes 3 GST amendment Bills; officers’ arrest powers curbed, prosecution limit raised to Rs 5 cr",
-      "deck": "The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-25T01:24:59+05:30",
-      "publishedLabel": "25 Dec, 1:24 AM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/lok-sabha-passes-3-gst-amendment-bills-officers-arrest-powers-curbed-11020234/",
-          "publishedIso": "2026-12-25T01:24:59+05:30",
-          "publishedLabel": "25 Dec, 1:24 AM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
-          "publishedIso": "2026-12-24T22:31:32+05:30",
-          "publishedLabel": "24 Dec, 10:31 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "7aba6e1a5d3c",
-      "title": "Hezbollah vs Lebanon’s government: What’s behind the protests and the fight over weapons?",
-      "deck": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
+      "id": "2b9d645749b6",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+      "deck": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
       "paper": "GS-2",
       "topic": "International Relations",
-      "tags": [
-        "Must-Read",
-        "Editorial",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-24T13:33:23+05:30",
-      "publishedLabel": "24 Dec, 1:33 PM IST",
-      "score": 12,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/hezbollah-vs-lebanon-government-protests-weapons-israel-11019358/",
-          "publishedIso": "2026-12-24T13:33:23+05:30",
-          "publishedLabel": "24 Dec, 1:33 PM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
-          "publishedIso": "2026-12-25T00:50:30+05:30",
-          "publishedLabel": "25 Dec, 12:50 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "86301b39921c",
-      "title": "Food inflation broadens as price pressures spread across states: RBI",
-      "deck": "Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-24T22:20:51+05:30",
-      "publishedLabel": "24 Dec, 10:20 PM IST",
-      "score": 21,
+      "publishedIso": "2026-12-25T21:32:26+05:30",
+      "publishedLabel": "25 Dec, 9:32 PM IST",
+      "score": 17,
       "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+          "publishedIso": "2026-12-25T21:32:26+05:30",
+          "publishedLabel": "25 Dec, 9:32 PM IST"
+        },
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
-          "publishedIso": "2026-12-24T22:20:51+05:30",
-          "publishedLabel": "24 Dec, 10:20 PM IST"
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+          "publishedIso": "2026-12-25T17:18:00+05:30",
+          "publishedLabel": "25 Dec, 5:18 PM IST"
         }
       ]
     },
@@ -124,7 +65,8 @@
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Prelims"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-25T23:06:19+05:30",
@@ -167,26 +109,27 @@
       ]
     },
     {
-      "id": "c5645e0e5a63",
-      "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
-      "deck": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
+      "id": "1ebb7aab6ea9",
+      "title": "Energy crisis was well managed. Now, food",
+      "deck": null,
       "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "topic": "Economy & Policy",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Editorial"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-24T21:42:33+05:30",
-      "publishedLabel": "24 Dec, 9:42 PM IST",
-      "score": 13,
+      "publishedIso": "2026-12-26T06:24:49+05:30",
+      "publishedLabel": "26 Dec, 6:24 AM IST",
+      "score": 11,
       "sources": [
         {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
-          "publishedIso": "2026-12-24T21:42:33+05:30",
-          "publishedLabel": "24 Dec, 9:42 PM IST"
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/energy-crisis-was-well-managed-now-food-11021211/",
+          "publishedIso": "2026-12-26T06:24:49+05:30",
+          "publishedLabel": "26 Dec, 6:24 AM IST"
         }
       ]
     },
@@ -239,190 +182,159 @@
       ]
     },
     {
-      "id": "0d808965d27c",
-      "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Science & Tech",
+      "id": "67924fd842ee",
+      "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
+      "deck": "The Bill proposes to introduce the term ‘notified railway’, which will empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-25T07:01:49+05:30",
-      "publishedLabel": "25 Dec, 7:01 AM IST",
-      "score": 11,
+      "publishedIso": "2026-12-26T22:43:50+05:30",
+      "publishedLabel": "26 Dec, 10:43 PM IST",
+      "score": 10,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Economy",
-          "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
-          "publishedIso": "2026-12-25T07:01:49+05:30",
-          "publishedLabel": "25 Dec, 7:01 AM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
+          "publishedIso": "2026-12-26T22:43:50+05:30",
+          "publishedLabel": "26 Dec, 10:43 PM IST"
         }
       ]
     },
     {
-      "id": "dc55e94d692b",
-      "title": "Caste after conversion: The debate revived by Madras HC ruling on Christian job quotas",
-      "deck": null,
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-24T17:01:54+05:30",
-      "publishedLabel": "24 Dec, 5:01 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-law/madras-high-court-christians-job-reservation-tamil-nadu-explained-11019740/",
-          "publishedIso": "2026-12-24T17:01:54+05:30",
-          "publishedLabel": "24 Dec, 5:01 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "aa809915a3b0",
-      "title": "Madras High Court is right. Backwardness must be established on its own merits, not assumed",
-      "deck": null,
+      "id": "dc64ae3247d2",
+      "title": "Ties in turmoil: on India-Bangladesh ties",
+      "deck": "Bangladesh missed an opportunity to rebuild its democracy",
       "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
+      "topic": "International Relations",
       "tags": [
         "Must-Read",
         "Editorial"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-26T18:57:55+05:30",
-      "publishedLabel": "26 Dec, 6:57 PM IST",
+      "publishedIso": "2026-12-26T12:56:48+05:30",
+      "publishedLabel": "26 Dec, 12:56 PM IST",
       "score": 9,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/madras-high-court-backwardness-merit-reservation-11021950/",
-          "publishedIso": "2026-12-26T18:57:55+05:30",
-          "publishedLabel": "26 Dec, 6:57 PM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
+          "publishedIso": "2026-12-26T12:56:48+05:30",
+          "publishedLabel": "26 Dec, 12:56 PM IST"
         }
       ]
     },
     {
-      "id": "2b9d645749b6",
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
-      "deck": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-25T21:32:26+05:30",
-      "publishedLabel": "25 Dec, 9:32 PM IST",
-      "score": 17,
+      "id": "7d66783fccbe",
+      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "deck": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-25T22:54:24+05:30",
+      "publishedLabel": "25 Dec, 10:54 PM IST",
+      "score": 8,
       "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
-          "publishedIso": "2026-12-25T21:32:26+05:30",
-          "publishedLabel": "25 Dec, 9:32 PM IST"
-        },
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
-          "publishedIso": "2026-12-25T17:18:00+05:30",
-          "publishedLabel": "25 Dec, 5:18 PM IST"
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
+          "publishedIso": "2026-12-25T22:54:24+05:30",
+          "publishedLabel": "25 Dec, 10:54 PM IST"
         }
       ]
     },
     {
-      "id": "c4c486646663",
-      "title": "Sheikh Hasina vows to return to Bangladesh, says death warrant will not deter her",
-      "deck": "Hasina’s remarks came a day after the Awami League announced that she will return home on the morning of December 28 through the Benapole land port on the India-Bangladesh border; however, it is not immediately clear how she will travel without the necessary travel documents",
+      "id": "ce4f3f0b178a",
+      "title": "Tribal department’s name to be unchanged, reservation to continue: Chhattisgarh Minister after panel meeting",
+      "deck": "The government had formed the committee to address various demands raised by the tribal collective Sarv Adivasi Samaj after the December 15 Assembly protest in Raipur",
       "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-26T17:37:51+05:30",
-      "publishedLabel": "26 Dec, 5:37 PM IST",
-      "score": 11,
+      "topic": "Social Justice & Welfare",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T22:45:01+05:30",
+      "publishedLabel": "26 Dec, 10:45 PM IST",
+      "score": 19,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
-          "publishedIso": "2026-12-26T17:37:51+05:30",
-          "publishedLabel": "26 Dec, 5:37 PM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/sheikh-hasina-bangladesh-return-december-28-death-sentence-11021897/",
-          "publishedIso": "2026-12-26T16:27:42+05:30",
-          "publishedLabel": "26 Dec, 4:27 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "17ddf00bebd7",
-      "title": "India, Nepal committed to taking ties to new heights: Modi",
-      "deck": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-26T02:16:47+05:30",
-      "publishedLabel": "26 Dec, 2:16 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-          "publishedIso": "2026-12-26T02:16:47+05:30",
-          "publishedLabel": "26 Dec, 2:16 AM IST"
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-departments-name-to-be-unchanged-reservation-to-continue-chhattisgarh-minister-after-panel-meeting/article71859904.ece",
+          "publishedIso": "2026-12-26T22:45:01+05:30",
+          "publishedLabel": "26 Dec, 10:45 PM IST"
         },
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "India",
-          "url": "https://indianexpress.com/article/india/after-phone-call-with-nepal-pm-modi-says-committed-to-take-friendship-to-new-heights-11020210/",
-          "publishedIso": "2026-12-25T00:17:34+05:30",
-          "publishedLabel": "25 Dec, 12:17 AM IST"
+          "url": "https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/",
+          "publishedIso": "2026-12-26T19:58:27+05:30",
+          "publishedLabel": "26 Dec, 7:58 PM IST"
         }
       ]
     },
     {
-      "id": "cf8bd43de4ff",
-      "title": "Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Explained"
-      ],
+      "id": "5c08c79e567c",
+      "title": "Sheikh Hasina’s return: Bangladesh tribunal delegation to visit Benapole border crossing; security tightened amid tensions",
+      "deck": "Officials and Bangladeshi newspapers reported that clashes spread to at least eight districts, disrupting road connectivity between Dhaka and 21 southern and southwestern districts through the crucial Padma Bridge",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-24T19:41:27+05:30",
-      "publishedLabel": "24 Dec, 7:41 PM IST",
-      "score": 18,
+      "publishedIso": "2026-12-27T11:01:05+05:30",
+      "publishedLabel": "27 Dec, 11:01 AM IST",
+      "score": 15,
       "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+          "publishedIso": "2026-12-27T11:01:05+05:30",
+          "publishedLabel": "27 Dec, 11:01 AM IST"
+        },
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/trump-new-us-bill-ai-chips-china-trade-war-tariff-11019998/",
-          "publishedIso": "2026-12-24T19:41:27+05:30",
-          "publishedLabel": "24 Dec, 7:41 PM IST"
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/sheikh-hasina-bangladesh-return-when-why-december-2026-11020549/",
+          "publishedIso": "2026-12-25T17:16:09+05:30",
+          "publishedLabel": "25 Dec, 5:16 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "a0f07502e9a2",
+      "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+      "deck": "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T08:43:23+05:30",
+      "publishedLabel": "27 Dec, 8:43 AM IST",
+      "score": 16,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+          "publishedIso": "2026-12-27T08:43:23+05:30",
+          "publishedLabel": "27 Dec, 8:43 AM IST"
         }
       ]
     },
@@ -449,24 +361,46 @@
       ]
     },
     {
-      "id": "264b2ae2807e",
-      "title": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
-      "deck": "Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000",
+      "id": "9512c2ef3172",
+      "title": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken",
+      "deck": "He says Delhi recorded only 63 days of good or satisfactory air quality this year; other MPs seek ₹30,221 crore for drought-hit Maharashtra and sign language telecast of parliamentary debates",
       "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "topic": "Environment & Climate",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-24T21:50:35+05:30",
-      "publishedLabel": "24 Dec, 9:50 PM IST",
+      "publishedIso": "2026-12-25T10:17:15+05:30",
+      "publishedLabel": "25 Dec, 10:17 AM IST",
       "score": 14,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
-          "publishedIso": "2026-12-24T21:50:35+05:30",
-          "publishedLabel": "24 Dec, 9:50 PM IST"
+          "section": "Environment",
+          "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
+          "publishedIso": "2026-12-25T10:17:15+05:30",
+          "publishedLabel": "25 Dec, 10:17 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "f3a1eaba7076",
+      "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+      "deck": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T00:24:13+05:30",
+      "publishedLabel": "27 Dec, 12:24 AM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+          "publishedIso": "2026-12-27T00:24:13+05:30",
+          "publishedLabel": "27 Dec, 12:24 AM IST"
         }
       ]
     },
@@ -495,26 +429,24 @@
       ]
     },
     {
-      "id": "d39eb7cfd02e",
-      "title": "Urban planning needs a gender lens. But first, collect data",
-      "deck": null,
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
-      "tags": [
-        "Editorial"
-      ],
+      "id": "b165f2964ce1",
+      "title": "World in 2026: A year of fire, fury, fall and freeze",
+      "deck": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-25T06:58:15+05:30",
-      "publishedLabel": "25 Dec, 6:58 AM IST",
-      "score": 13,
+      "publishedIso": "2026-12-27T07:42:50+05:30",
+      "publishedLabel": "27 Dec, 7:42 AM IST",
+      "score": 12,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/urban-planning-needs-a-gender-lens-but-first-collect-data-11020183/",
-          "publishedIso": "2026-12-25T06:58:15+05:30",
-          "publishedLabel": "25 Dec, 6:58 AM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+          "publishedIso": "2026-12-27T07:42:50+05:30",
+          "publishedLabel": "27 Dec, 7:42 AM IST"
         }
       ]
     },
@@ -524,9 +456,7 @@
       "deck": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
       "paper": "GS-3",
       "topic": "Environment & Climate",
-      "tags": [
-        "Explained"
-      ],
+      "tags": [],
       "priority": "standard",
       "publishedIso": "2026-12-25T15:55:26+05:30",
       "publishedLabel": "25 Dec, 3:55 PM IST",
@@ -539,6 +469,30 @@
           "url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
           "publishedIso": "2026-12-25T15:55:26+05:30",
           "publishedLabel": "25 Dec, 3:55 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "6d386463069b",
+      "title": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T05:55:53+05:30",
+      "publishedLabel": "27 Dec, 5:55 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/openai-anthropic-frontier-ai-models-selective-access-pricing-11022109/",
+          "publishedIso": "2026-12-27T05:55:53+05:30",
+          "publishedLabel": "27 Dec, 5:55 AM IST"
         }
       ]
     },
@@ -567,70 +521,24 @@
       ]
     },
     {
-      "id": "3465ca8f3173",
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "deck": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo",
+      "id": "3cd4f22e59c1",
+      "title": "Border security tightened, Awami League mobilising supporters: Unease in Bangladesh ahead of Hasina’s return",
+      "deck": null,
       "paper": "GS-3",
       "topic": "Security & Defence",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-26T08:03:22+05:30",
-      "publishedLabel": "26 Dec, 8:03 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
-          "publishedIso": "2026-12-26T08:03:22+05:30",
-          "publishedLabel": "26 Dec, 8:03 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "1ebb7aab6ea9",
-      "title": "Energy crisis was well managed. Now, food",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & Policy",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-26T06:24:49+05:30",
-      "publishedLabel": "26 Dec, 6:24 AM IST",
-      "score": 11,
+      "publishedIso": "2026-12-27T08:13:22+05:30",
+      "publishedLabel": "27 Dec, 8:13 AM IST",
+      "score": 10,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/energy-crisis-was-well-managed-now-food-11021211/",
-          "publishedIso": "2026-12-26T06:24:49+05:30",
-          "publishedLabel": "26 Dec, 6:24 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "67924fd842ee",
-      "title": "Centre proposes separate regulatory framework, safety oversight for bullet trains",
-      "deck": "The Bill proposes to introduce the term ‘notified railway’, which will empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act",
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-26T22:43:50+05:30",
-      "publishedLabel": "26 Dec, 10:43 PM IST",
-      "score": 10,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/centre-proposes-separate-regulatory-framework-safety-oversight-for-bullet-trains/article71859854.ece",
-          "publishedIso": "2026-12-26T22:43:50+05:30",
-          "publishedLabel": "26 Dec, 10:43 PM IST"
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/bangladesh-tightens-border-security-arrest-plan-for-hasina-return-from-india-11022284/",
+          "publishedIso": "2026-12-27T08:13:22+05:30",
+          "publishedLabel": "27 Dec, 8:13 AM IST"
         }
       ]
     },
@@ -681,46 +589,26 @@
       ]
     },
     {
-      "id": "5535968a875a",
-      "title": "India has signed 34 migration and mobility pacts with 30 countries: Jaishankar in Rajya Sabha",
+      "id": "aa809915a3b0",
+      "title": "Madras High Court is right. Backwardness must be established on its own merits, not assumed",
       "deck": null,
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
-      "tags": [],
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [
+        "Editorial"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-25T02:57:44+05:30",
-      "publishedLabel": "25 Dec, 2:57 AM IST",
-      "score": 10,
+      "publishedIso": "2026-12-26T18:57:55+05:30",
+      "publishedLabel": "26 Dec, 6:57 PM IST",
+      "score": 9,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/india-has-signed-34-migration-and-mobility-pacts-with-30-countries-jaishankar-in-rajya-sabha-11020231/",
-          "publishedIso": "2026-12-25T02:57:44+05:30",
-          "publishedLabel": "25 Dec, 2:57 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "fe3a4dc7a574",
-      "title": "Centre commits ₹1,214-cr. to 23 R&D projects under second RDI cohort",
-      "deck": "Bengaluru accounts for 10 selected projects, followed by Chennai, Telangana and Delhi with three each; the projects span AI, robotics, energy storage, biotechnology and advanced manufacturing",
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-24T19:56:01+05:30",
-      "publishedLabel": "24 Dec, 7:56 PM IST",
-      "score": 10,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece",
-          "publishedIso": "2026-12-24T19:56:01+05:30",
-          "publishedLabel": "24 Dec, 7:56 PM IST"
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/madras-high-court-backwardness-merit-reservation-11021950/",
+          "publishedIso": "2026-12-26T18:57:55+05:30",
+          "publishedLabel": "26 Dec, 6:57 PM IST"
         }
       ]
     },
