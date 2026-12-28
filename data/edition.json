@@ -1,35 +1,36 @@
 {
-  "editionLabel": "27 Dec 2026 · 11:32 PM IST",
-  "editionDate": "2026-12-27",
-  "generatedAt": "2026-12-27T23:32:22.779525+05:30",
-  "generated_at_ist": "27 Dec 2026, 11:32 PM IST",
-  "updatedTimeIst": "11:32 PM IST",
-  "triage_mode": "ai",
-  "triage_model": "gemini-3.5-flash-lite",
+  "editionLabel": "28 Dec 2026 · 12:09 PM IST",
+  "editionDate": "2026-12-28",
+  "generatedAt": "2026-12-28T12:09:53.406842+05:30",
+  "generated_at_ist": "28 Dec 2026, 12:09 PM IST",
+  "updatedTimeIst": "12:09 PM IST",
+  "triage_mode": "rules",
+  "triage_model": "",
   "sources": [
     "The Hindu",
     "The Indian Express"
   ],
   "stats": {
-    "total": 28,
-    "mustRead": 10,
-    "mergedDuplicates": 1,
-    "withTheHindu": 15,
-    "withIndianExpress": 14,
-    "withDeck": 15,
-    "ieDirectResolved": 14,
-    "ieGnewsAttempted": 14,
+    "total": 30,
+    "mustRead": 12,
+    "mergedDuplicates": 2,
+    "withTheHindu": 16,
+    "withIndianExpress": 16,
+    "withDeck": 13,
+    "ieDirectResolved": 15,
+    "ieGnewsAttempted": 16,
     "byPaper": {
-      "GS-2": 11,
-      "GS-3": 14,
-      "GS-1": 3
+      "GS-2": 14,
+      "GS-3": 13,
+      "GS-4": 1,
+      "GS-1": 2
     }
   },
   "stories": [
     {
       "id": "b3c49be2fc5f",
       "title": "Homecoming or extradition? The questions over Sheikh Hasina’s return to Bangladesh",
-      "deck": "Cultural organisation erects stage in Petrapole for Sheikh Hasina’s address; Awami League yet to confirm if it will take place",
+      "deck": "Bangladesh has called the deposed prime minister’s planned entry “illegal”; here’s a timeline detailing Sheikh Hasina’s exile in India and planned return to her home country.",
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
@@ -53,232 +54,138 @@
           "code": "TH",
           "name": "The Hindu",
           "section": "International",
-          "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-          "publishedIso": "2026-12-27T15:31:25+05:30",
-          "publishedLabel": "27 Dec, 3:31 PM IST"
+          "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
+          "publishedIso": "2026-12-28T11:18:57+05:30",
+          "publishedLabel": "28 Dec, 11:18 AM IST"
         }
       ]
     },
     {
-      "id": "faee3c19c3e0",
-      "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
-      "deck": "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015",
+      "id": "f54755c06dd3",
+      "title": "At least four killed as Simrik Air helicopter crashes in Nepal’s Dolakha",
+      "deck": "The helicopter, bearing call sign 9N-AKD, reportedly struck a cable bridge connecting Lamabagar with Riku in Gaurishankar Rural Municipality before crashing. The exact circumstances of the accident have not been established",
       "paper": "GS-2",
       "topic": "International Relations",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-25T23:06:19+05:30",
-      "publishedLabel": "25 Dec, 11:06 PM IST",
-      "score": 18,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
-          "publishedIso": "2026-12-25T23:06:19+05:30",
-          "publishedLabel": "25 Dec, 11:06 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "d19f5310539b",
-      "title": "Congress writes to CJI, flags Madras HC judge’s remarks on reservation",
-      "deck": "Letter written by AICC general secretary K.C. Venugopal expresses hope that steps will be taken to curb such statements which he says could damage the credibility of the judicial system",
-      "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-27T22:00:52+05:30",
-      "publishedLabel": "27 Dec, 10:00 PM IST",
-      "score": 15,
+      "publishedIso": "2026-12-27T13:20:00+05:30",
+      "publishedLabel": "27 Dec, 1:20 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece",
+          "publishedIso": "2026-12-27T13:20:00+05:30",
+          "publishedLabel": "27 Dec, 1:20 PM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/four-bodies-found-simrik-air-helicopter-crashes-nepal-dolakha-zipline-11022602/",
+          "publishedIso": "2026-12-27T11:54:26+05:30",
+          "publishedLabel": "27 Dec, 11:54 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "985673add42d",
+      "title": "Delimitation exercise is against the Constitution, will phase out regional parties: VCK president",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-27T23:00:40+05:30",
+      "publishedLabel": "27 Dec, 11:00 PM IST",
+      "score": 20,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "National",
-          "url": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece",
-          "publishedIso": "2026-12-27T22:00:52+05:30",
-          "publishedLabel": "27 Dec, 10:00 PM IST"
+          "url": "https://www.thehindu.com/news/cities/Coimbatore/delimitation-exercise-is-against-the-constitution-will-phase-out-regional-parties-vck-president/article71861879.ece",
+          "publishedIso": "2026-12-27T23:00:40+05:30",
+          "publishedLabel": "27 Dec, 11:00 PM IST"
         }
       ]
     },
     {
-      "id": "c20cdf224a85",
-      "title": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
-      "deck": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-25T15:55:26+05:30",
-      "publishedLabel": "25 Dec, 3:55 PM IST",
-      "score": 12,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Environment",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
-          "publishedIso": "2026-12-25T15:55:26+05:30",
-          "publishedLabel": "25 Dec, 3:55 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "46af4d1d3042",
-      "title": "The invisible population: how India erases intersex persons",
-      "deck": "Delimitation converts population into political voice, reserved seats, and the distribution of public resources. When the Census systematically undercounts or misclassifies an entire population, the resulting electoral map is built on a lie",
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
+      "id": "f8c6eee39822",
+      "title": "Winter Session of Parliament Day 5 LIVE: Zero Hour begins in Lok Sabha; tribal issues to be taken up next",
+      "deck": "The Parliament is expected to hold discussions on tribal rights during the proceedings",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-27T11:08:41+05:30",
-      "publishedLabel": "27 Dec, 11:08 AM IST",
-      "score": 11,
+      "publishedIso": "2026-12-28T12:07:52+05:30",
+      "publishedLabel": "28 Dec, 12:07 PM IST",
+      "score": 18,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Sci-Tech",
-          "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece",
-          "publishedIso": "2026-12-27T11:08:41+05:30",
-          "publishedLabel": "27 Dec, 11:08 AM IST"
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+          "publishedIso": "2026-12-28T12:07:52+05:30",
+          "publishedLabel": "28 Dec, 12:07 PM IST"
         }
       ]
     },
     {
-      "id": "1ebb7aab6ea9",
-      "title": "Energy crisis was well managed. Now, food",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & Policy",
-      "tags": [
-        "Must-Read",
-        "Editorial"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-26T06:24:49+05:30",
-      "publishedLabel": "26 Dec, 6:24 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/energy-crisis-was-well-managed-now-food-11021211/",
-          "publishedIso": "2026-12-26T06:24:49+05:30",
-          "publishedLabel": "26 Dec, 6:24 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "aa809915a3b0",
-      "title": "Madras High Court is right. Backwardness must be established on its own merits, not assumed",
-      "deck": null,
+      "id": "d25621a04776",
+      "title": "Election Commission has become a loudspeaker for the ruling BJP: Akhilesh Yadav",
+      "deck": "The SP chief claims that a firm connected to the BJP’s poll campaigns and governments has been hired to manage social media communications for the ECI; poll body denies the claim, says same firm has also worked for SP government",
       "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
+      "topic": "Polity & Federalism",
       "tags": [
         "Must-Read",
-        "Editorial"
+        "Prelims"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-26T18:57:55+05:30",
-      "publishedLabel": "26 Dec, 6:57 PM IST",
-      "score": 9,
+      "publishedIso": "2026-12-27T23:19:36+05:30",
+      "publishedLabel": "27 Dec, 11:19 PM IST",
+      "score": 16,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/madras-high-court-backwardness-merit-reservation-11021950/",
-          "publishedIso": "2026-12-26T18:57:55+05:30",
-          "publishedLabel": "26 Dec, 6:57 PM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
+          "publishedIso": "2026-12-27T23:19:36+05:30",
+          "publishedLabel": "27 Dec, 11:19 PM IST"
         }
       ]
     },
     {
-      "id": "dc64ae3247d2",
-      "title": "Ties in turmoil: on India-Bangladesh ties",
-      "deck": "Bangladesh missed an opportunity to rebuild its democracy",
+      "id": "65ece1edc223",
+      "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+      "deck": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology",
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
-        "Must-Read",
-        "Editorial"
+        "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-26T12:56:48+05:30",
-      "publishedLabel": "26 Dec, 12:56 PM IST",
-      "score": 9,
+      "publishedIso": "2026-12-28T09:45:43+05:30",
+      "publishedLabel": "28 Dec, 9:45 AM IST",
+      "score": 15,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
-          "publishedIso": "2026-12-26T12:56:48+05:30",
-          "publishedLabel": "26 Dec, 12:56 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "55819a85ac26",
-      "title": "Why proposed changes to India’s patent law could delay access to affordable medicines",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & Policy",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-26T14:33:34+05:30",
-      "publishedLabel": "26 Dec, 2:33 PM IST",
-      "score": 7,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-health/india-patent-law-changes-generic-drugs-affordable-medicines-11021744/",
-          "publishedIso": "2026-12-26T14:33:34+05:30",
-          "publishedLabel": "26 Dec, 2:33 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "f6d834d80fd4",
-      "title": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-26T10:32:07+05:30",
-      "publishedLabel": "26 Dec, 10:32 AM IST",
-      "score": 7,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/htt-40-ankur-iaf-pilot-training-aircraft-explained-11021540/",
-          "publishedIso": "2026-12-26T10:32:07+05:30",
-          "publishedLabel": "26 Dec, 10:32 AM IST"
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+          "publishedIso": "2026-12-28T09:45:43+05:30",
+          "publishedLabel": "28 Dec, 9:45 AM IST"
         }
       ]
     },
@@ -288,8 +195,10 @@
       "deck": "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [],
-      "priority": "standard",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
       "publishedIso": "2026-12-27T08:43:23+05:30",
       "publishedLabel": "27 Dec, 8:43 AM IST",
       "score": 15,
@@ -305,13 +214,39 @@
       ]
     },
     {
+      "id": "ffe79d4283b4",
+      "title": "CPI(M) wants T.N. govt. to cancel Vettri Thiruvizha, says holding festival amid drought is inappropriate",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-27T23:03:34+05:30",
+      "publishedLabel": "27 Dec, 11:03 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
+          "publishedIso": "2026-12-27T23:03:34+05:30",
+          "publishedLabel": "27 Dec, 11:03 PM IST"
+        }
+      ]
+    },
+    {
       "id": "3a96bc32432a",
       "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
       "deck": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
       "paper": "GS-3",
       "topic": "Science & Tech",
-      "tags": [],
-      "priority": "standard",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
       "publishedIso": "2026-12-26T21:02:40+05:30",
       "publishedLabel": "26 Dec, 9:02 PM IST",
       "score": 14,
@@ -327,15 +262,41 @@
       ]
     },
     {
+      "id": "787946134e4c",
+      "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+      "deck": "Ambuja Cements said it has received an order from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab, raising a tax demand of ₹68.85 crore, along with a penalty of ₹6.88 crore and interest of ₹21.23 crore",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read",
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-26T23:12:18+05:30",
+      "publishedLabel": "26 Dec, 11:12 PM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+          "publishedIso": "2026-12-26T23:12:18+05:30",
+          "publishedLabel": "26 Dec, 11:12 PM IST"
+        }
+      ]
+    },
+    {
       "id": "d3b2e38baea0",
       "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
       "deck": null,
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
+        "Must-Read",
         "Explained"
       ],
-      "priority": "standard",
+      "priority": "must-read",
       "publishedIso": "2026-12-26T16:01:14+05:30",
       "publishedLabel": "26 Dec, 4:01 PM IST",
       "score": 13,
@@ -347,6 +308,31 @@
           "url": "https://indianexpress.com/article/explained/explained-history/jinnah-150-birth-anniversary-pakistan-founder-facts-myths-11021863/",
           "publishedIso": "2026-12-26T16:01:14+05:30",
           "publishedLabel": "26 Dec, 4:01 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "c5adc45d7e4a",
+      "title": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist?",
+      "deck": null,
+      "paper": "GS-4",
+      "topic": "Ethics & Governance",
+      "tags": [
+        "Must-Read",
+        "Explained"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-28T07:00:52+05:30",
+      "publishedLabel": "28 Dec, 7:00 AM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/china-corruption-xi-jinping-persistence-reason-criticism-11022992/",
+          "publishedIso": "2026-12-28T07:00:52+05:30",
+          "publishedLabel": "28 Dec, 7:00 AM IST"
         }
       ]
     },
@@ -373,11 +359,79 @@
       ]
     },
     {
+      "id": "dc5372514e77",
+      "title": "Supreme Court in 2026: On finding finality in questions of urgency",
+      "deck": "Disputes evoking the right to vote, be heard, transparency, and peaceful protest remain to be answered authoritatively, though the court briskly handled matters involving compliance with its orders and institutional authority",
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-28T11:06:12+05:30",
+      "publishedLabel": "28 Dec, 11:06 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece",
+          "publishedIso": "2026-12-28T11:06:12+05:30",
+          "publishedLabel": "28 Dec, 11:06 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "69bb2642e2ed",
+      "title": "Open up conversation on online safety, freedom",
+      "deck": null,
+      "paper": "GS-1",
+      "topic": "History & Society",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-28T06:00:16+05:30",
+      "publishedLabel": "28 Dec, 6:00 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/india-online-safety-regulations-cybercrime-digital-fraud-11023214/",
+          "publishedIso": "2026-12-28T06:00:16+05:30",
+          "publishedLabel": "28 Dec, 6:00 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "f1d99d459866",
+      "title": "Nature enthusiasts explore biodiversity at Narsingi",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-28T05:57:50+05:30",
+      "publishedLabel": "28 Dec, 5:57 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece",
+          "publishedIso": "2026-12-28T05:57:50+05:30",
+          "publishedLabel": "28 Dec, 5:57 AM IST"
+        }
+      ]
+    },
+    {
       "id": "9e1cf54d5a02",
       "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
       "deck": null,
-      "paper": "GS-3",
-      "topic": "Science & Tech",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
       "tags": [
         "Explained"
       ],
@@ -393,6 +447,74 @@
           "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/",
           "publishedIso": "2026-12-27T19:59:00+05:30",
           "publishedLabel": "27 Dec, 7:59 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "46af4d1d3042",
+      "title": "The invisible population: how India erases intersex persons",
+      "deck": "Delimitation converts population into political voice, reserved seats, and the distribution of public resources. When the Census systematically undercounts or misclassifies an entire population, the resulting electoral map is built on a lie",
+      "paper": "GS-1",
+      "topic": "Society & Demographics",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T11:08:41+05:30",
+      "publishedLabel": "27 Dec, 11:08 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece",
+          "publishedIso": "2026-12-27T11:08:41+05:30",
+          "publishedLabel": "27 Dec, 11:08 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "6d386463069b",
+      "title": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-27T05:55:53+05:30",
+      "publishedLabel": "27 Dec, 5:55 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/openai-anthropic-frontier-ai-models-selective-access-pricing-11022109/",
+          "publishedIso": "2026-12-27T05:55:53+05:30",
+          "publishedLabel": "27 Dec, 5:55 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "428670a82e90",
+      "title": "2 women killed in Saudi capital by debris from intercepted missile",
+      "deck": "The Saudi Civil Defence said the dead were an Egyptian and a Syrian national; the injured included eight Saudis, with the rest from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia",
+      "paper": "GS-3",
+      "topic": "Security & Defence",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T21:56:51+05:30",
+      "publishedLabel": "26 Dec, 9:56 PM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
+          "publishedIso": "2026-12-26T21:56:51+05:30",
+          "publishedLabel": "26 Dec, 9:56 PM IST"
         }
       ]
     },
@@ -421,90 +543,120 @@
       ]
     },
     {
-      "id": "25c1c19545bf",
-      "title": "Iran says it will continue nuclear activities 'stronger than before'",
-      "deck": "Tehran has ‌not ⁠disclosed what happened to its stock ⁠of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+      "id": "1ebb7aab6ea9",
+      "title": "Energy crisis was well managed. Now, food",
+      "deck": null,
       "paper": "GS-3",
-      "topic": "Science & Tech",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-26T06:24:49+05:30",
+      "publishedLabel": "26 Dec, 6:24 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/energy-crisis-was-well-managed-now-food-11021211/",
+          "publishedIso": "2026-12-26T06:24:49+05:30",
+          "publishedLabel": "26 Dec, 6:24 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "86c26957ba0c",
+      "title": "U.P. Police bust inter-State illegal sand mining network near Bihar border, seize 22 trucks",
+      "deck": "A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connection with the alleged racket, says police",
+      "paper": "GS-3",
+      "topic": "Security & Defence",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-27T20:12:35+05:30",
-      "publishedLabel": "27 Dec, 8:12 PM IST",
+      "publishedIso": "2026-12-28T12:05:21+05:30",
+      "publishedLabel": "28 Dec, 12:05 PM IST",
       "score": 10,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
-          "publishedIso": "2026-12-27T20:12:35+05:30",
-          "publishedLabel": "27 Dec, 8:12 PM IST"
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-police-bust-inter-state-illegal-sand-mining-network-near-bihar-border-seize-22-trucks/article71864121.ece",
+          "publishedIso": "2026-12-28T12:05:21+05:30",
+          "publishedLabel": "28 Dec, 12:05 PM IST"
         }
       ]
     },
     {
-      "id": "5815d8ab3b3e",
-      "title": "Ahead of House debate next week, Government preps its tribal welfare pitch",
+      "id": "8331479030f0",
+      "title": "In 2026, the glacier had the last word",
       "deck": null,
-      "paper": "GS-2",
-      "topic": "Social Justice & Welfare",
-      "tags": [],
+      "paper": "GS-3",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Editorial"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-26T19:58:27+05:30",
-      "publishedLabel": "26 Dec, 7:58 PM IST",
+      "publishedIso": "2026-12-28T06:22:54+05:30",
+      "publishedLabel": "28 Dec, 6:22 AM IST",
       "score": 10,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/",
-          "publishedIso": "2026-12-26T19:58:27+05:30",
-          "publishedLabel": "26 Dec, 7:58 PM IST"
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/in-2026-the-glacier-had-the-last-word-11023227/",
+          "publishedIso": "2026-12-28T06:22:54+05:30",
+          "publishedLabel": "28 Dec, 6:22 AM IST"
         }
       ]
     },
     {
-      "id": "1d80a62d01c1",
-      "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
-      "deck": "On November 4, 2026, in the journal Nature, researchers from Shanghai Jiao Tong University presented their findings on an Agentic laboratory platform, “AutoDNA”. It is an artificial intelligence system with agents performing the function of humans who usually perform complex experiments",
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-26T13:26:55+05:30",
-      "publishedLabel": "26 Dec, 1:26 PM IST",
-      "score": 10,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Sci-Tech",
-          "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
-          "publishedIso": "2026-12-26T13:26:55+05:30",
-          "publishedLabel": "26 Dec, 1:26 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "7d66783fccbe",
-      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
-      "deck": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products",
+      "id": "da8cef8970ec",
+      "title": "The legal services gap in the trade deal",
+      "deck": null,
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [],
+      "tags": [
+        "Editorial"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-25T22:54:24+05:30",
-      "publishedLabel": "25 Dec, 10:54 PM IST",
-      "score": 10,
+      "publishedIso": "2026-12-28T06:30:26+05:30",
+      "publishedLabel": "28 Dec, 6:30 AM IST",
+      "score": 9,
       "sources": [
         {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-          "publishedIso": "2026-12-25T22:54:24+05:30",
-          "publishedLabel": "25 Dec, 10:54 PM IST"
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/india-eu-free-trade-agreement-2026-legal-services-11023252/",
+          "publishedIso": "2026-12-28T06:30:26+05:30",
+          "publishedLabel": "28 Dec, 6:30 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "584ff8e4b03c",
+      "title": "Once upon an energy crisis, from which ordinary Indians were shielded",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-28T06:15:57+05:30",
+      "publishedLabel": "28 Dec, 6:15 AM IST",
+      "score": 9,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/india-energy-security-strait-of-hormuz-global-oil-crisis-11023224/",
+          "publishedIso": "2026-12-28T06:15:57+05:30",
+          "publishedLabel": "28 Dec, 6:15 AM IST"
         }
       ]
     },
@@ -533,166 +685,74 @@
       ]
     },
     {
-      "id": "079794908ee2",
-      "title": "On Vajpayee’s birth anniversary, recalling his landmark visits to improve India-China ties",
+      "id": "4037c4fa6819",
+      "title": "The privacy gap behind December’s wrapped gifts from our most used apps",
       "deck": null,
       "paper": "GS-2",
-      "topic": "International Relations",
+      "topic": "Polity & Governance",
       "tags": [
-        "Explained"
+        "Editorial"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-25T15:25:19+05:30",
-      "publishedLabel": "25 Dec, 3:25 PM IST",
+      "publishedIso": "2026-12-27T00:32:17+05:30",
+      "publishedLabel": "27 Dec, 12:32 AM IST",
       "score": 9,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-history/vajpayee-birth-anniversary-china-relations-11020628/",
-          "publishedIso": "2026-12-25T15:25:19+05:30",
-          "publishedLabel": "25 Dec, 3:25 PM IST"
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/the-privacy-gap-behind-decembers-wrapped-gifts-from-our-most-used-apps-11022145/",
+          "publishedIso": "2026-12-27T00:32:17+05:30",
+          "publishedLabel": "27 Dec, 12:32 AM IST"
         }
       ]
     },
     {
-      "id": "7889ce60ce9e",
-      "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
-      "deck": "Tamil Nadu suffered a huge deficit in the rainfall during the Northeast monsoon, which ordinarily yields about 50% of the State’s annual rainfall",
-      "paper": "GS-1",
-      "topic": "Geography & Hazards",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-27T21:49:33+05:30",
-      "publishedLabel": "27 Dec, 9:49 PM IST",
-      "score": 7,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
-          "publishedIso": "2026-12-27T21:49:33+05:30",
-          "publishedLabel": "27 Dec, 9:49 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "4bf0ba261bc4",
-      "title": "US warship near Cuba, Trump’s warnings: Why tensions between the countries are rising",
+      "id": "aa809915a3b0",
+      "title": "Madras High Court is right. Backwardness must be established on its own merits, not assumed",
       "deck": null,
       "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-27T13:34:59+05:30",
-      "publishedLabel": "27 Dec, 1:34 PM IST",
-      "score": 7,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/us-warship-cuba-trump-warning-tensions-11022692/",
-          "publishedIso": "2026-12-27T13:34:59+05:30",
-          "publishedLabel": "27 Dec, 1:34 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "dbd4bbcc6ede",
-      "title": "Which are India’s earthworms? Lack of DNA data leaves them unmapped",
-      "deck": "Knowing which species of earthworms are present on farmland could help experts say which tillage and crop residue management practices could encourage them to alleviate water scarcity or a lack of soil nutrients",
-      "paper": "GS-3",
-      "topic": "Agriculture & Rural",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-27T10:15:51+05:30",
-      "publishedLabel": "27 Dec, 10:15 AM IST",
-      "score": 7,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Environment",
-          "url": "https://www.thehindu.com/sci-tech/science/which-are-indias-earthworms-lack-of-dna-data-leaves-them-unmapped/article71851517.ece",
-          "publishedIso": "2026-12-27T10:15:51+05:30",
-          "publishedLabel": "27 Dec, 10:15 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "2b95068b9710",
-      "title": "Women teachers need a cloud and a classroom of their own",
-      "deck": null,
-      "paper": "GS-1",
-      "topic": "Society & Demographics",
+      "topic": "Judiciary & Constitution",
       "tags": [
         "Editorial"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-27T06:40:42+05:30",
-      "publishedLabel": "27 Dec, 6:40 AM IST",
-      "score": 7,
+      "publishedIso": "2026-12-26T18:57:55+05:30",
+      "publishedLabel": "26 Dec, 6:57 PM IST",
+      "score": 9,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/women-teachers-need-a-cloud-and-a-classroom-of-their-own-11022258/",
-          "publishedIso": "2026-12-27T06:40:42+05:30",
-          "publishedLabel": "27 Dec, 6:40 AM IST"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDZNQWFQanh5NndxY1lORE1DVF9aanB5UHlBRjVJRVJJSmtNMDNYb3lDWi1EMHZ1b0M2a1hmOHdVZDlJTHY0Ynl5WHBkemo3ZjQ3VG5GRGZybDdIanA2MmxmZVVxSll0TGN3MmN6S1M2VU9fR193YnhrX3d0Q3lYSTFBNWo1U1hmMHVaOTNiSlZ1VWJ0OS12MmRiTUtPeGxDUWhtc183Z1ZkWmNl0gGzAUFVX3lxTE00WGJ5QVZvX0cwNHRjNUtGZU80Sk52a0NjZzctNFhENmltYXdyTlN4THUwMzI0M2hnMGE1X2p4eHdJVGNsSGg0bVRSeEQ5T1FSUUNCM1lmd19GLXhJeGE2bkNZLURtSC1ERk1zLXFnVVU1bE1sdGRjeFVpSlE2NVM0RFZORHZNemNveUVLN3FpV3BhVUdhV3RwTk5hUHBkYjV0dVBfN2FJWlYzTVp3ZjdCVFJn?oc=5",
+          "publishedIso": "2026-12-26T18:57:55+05:30",
+          "publishedLabel": "26 Dec, 6:57 PM IST"
         }
       ]
     },
     {
-      "id": "640ea0a64753",
-      "title": "Discoms are eyeing stock market listings: Can this fix their financial woes?",
+      "id": "905797904b85",
+      "title": "India’s growth holds up in 2026, but key challenges lie ahead",
       "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
       "tags": [
         "Explained"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-26T17:47:14+05:30",
-      "publishedLabel": "26 Dec, 5:47 PM IST",
+      "publishedIso": "2026-12-28T07:15:50+05:30",
+      "publishedLabel": "28 Dec, 7:15 AM IST",
       "score": 7,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-economics/india-discom-ipo-listing-power-distribution-privatisation-11021948/",
-          "publishedIso": "2026-12-26T17:47:14+05:30",
-          "publishedLabel": "26 Dec, 5:47 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "95b9744f5720",
-      "title": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
-      "deck": "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea.",
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-26T08:02:54+05:30",
-      "publishedLabel": "26 Dec, 8:02 AM IST",
-      "score": 7,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Environment",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
-          "publishedIso": "2026-12-26T08:02:54+05:30",
-          "publishedLabel": "26 Dec, 8:02 AM IST"
+          "url": "https://indianexpress.com/article/explained/explained-economics/india-economy-outlook-growth-prospects-and-key-challenges-11023280/",
+          "publishedIso": "2026-12-28T07:15:50+05:30",
+          "publishedLabel": "28 Dec, 7:15 AM IST"
         }
       ]
     }

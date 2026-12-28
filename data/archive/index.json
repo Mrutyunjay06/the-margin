@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-27T23:32:22.779525+05:30",
+  "updatedAt": "2026-12-28T12:09:53.406842+05:30",
   "retentionDays": 14,
   "dates": [
+    {
+      "date": "2026-12-28",
+      "label": "28 Dec 2026",
+      "editionLabel": "28 Dec 2026 · 12:09 PM IST",
+      "total": 30,
+      "mustRead": 12,
+      "triage_mode": "rules",
+      "generated_at_ist": "28 Dec 2026, 12:09 PM IST"
+    },
     {
       "date": "2026-12-27",
       "label": "27 Dec 2026",
