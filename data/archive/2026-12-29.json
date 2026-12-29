@@ -1,9 +1,9 @@
 {
-  "editionLabel": "29 Dec 2026 · 3:54 AM IST",
+  "editionLabel": "29 Dec 2026 · 12:41 PM IST",
   "editionDate": "2026-12-29",
-  "generatedAt": "2026-12-29T03:54:09.954951+05:30",
-  "generated_at_ist": "29 Dec 2026, 03:54 AM IST",
-  "updatedTimeIst": "3:54 AM IST",
+  "generatedAt": "2026-12-29T12:41:19.369257+05:30",
+  "generated_at_ist": "29 Dec 2026, 12:41 PM IST",
+  "updatedTimeIst": "12:41 PM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -13,77 +13,20 @@
   "stats": {
     "total": 30,
     "mustRead": 10,
-    "mergedDuplicates": 4,
-    "withTheHindu": 17,
-    "withIndianExpress": 17,
-    "withDeck": 17,
-    "ieDirectResolved": 17,
-    "ieGnewsAttempted": 17,
+    "mergedDuplicates": 2,
+    "withTheHindu": 19,
+    "withIndianExpress": 13,
+    "withDeck": 19,
+    "ieDirectResolved": 0,
+    "ieGnewsAttempted": 0,
     "byPaper": {
-      "GS-2": 15,
       "GS-3": 12,
-      "GS-1": 2,
-      "GS-4": 1
+      "GS-2": 15,
+      "GS-4": 1,
+      "GS-1": 2
     }
   },
   "stories": [
-    {
-      "id": "6ff7528b62a5",
-      "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference?",
-      "deck": "‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-28T19:54:54+05:30",
-      "publishedLabel": "28 Dec, 7:54 PM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-bangladesh-return-extradition-problems-politics-11024564/",
-          "publishedIso": "2026-12-28T19:54:54+05:30",
-          "publishedLabel": "28 Dec, 7:54 PM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
-          "publishedIso": "2026-12-28T21:59:21+05:30",
-          "publishedLabel": "28 Dec, 9:59 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "b74446373e65",
-      "title": "Rajya Sabha clears Railways Amendment Bill",
-      "deck": "Railway Minister Ashwini Vaishnaw says the Bill is for financing new types of transportation systems, such as high-speed railway, and for ensuring the safety of passengers and Railways’ property",
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-28T23:05:06+05:30",
-      "publishedLabel": "28 Dec, 11:05 PM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece",
-          "publishedIso": "2026-12-28T23:05:06+05:30",
-          "publishedLabel": "28 Dec, 11:05 PM IST"
-        }
-      ]
-    },
     {
       "id": "d5060137e21c",
       "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
@@ -92,7 +35,7 @@
       "topic": "Economy & RBI",
       "tags": [
         "Must-Read",
-        "Explained"
+        "Prelims"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-28T20:33:12+05:30",
@@ -135,6 +78,55 @@
       ]
     },
     {
+      "id": "638a3e4ecb55",
+      "title": "ICJ 2026: verdicts, opinions and pending disputes",
+      "deck": "International Court of Justice found Myanmar responsible for genocide and said right to strike is protected under ILO conventions; cases involving Israel, Ecuador, Iran, Ukraine, and others remain pending, with deadlines stretching into 2029",
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-29T04:13:43+05:30",
+      "publishedLabel": "29 Dec, 4:13 AM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece",
+          "publishedIso": "2026-12-29T04:13:43+05:30",
+          "publishedLabel": "29 Dec, 4:13 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "c5adc45d7e4a",
+      "title": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist?",
+      "deck": null,
+      "paper": "GS-4",
+      "topic": "Ethics & Governance",
+      "tags": [
+        "Must-Read",
+        "Explained"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-28T07:00:52+05:30",
+      "publishedLabel": "28 Dec, 7:00 AM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/china-corruption-xi-jinping-persistence-reason-criticism-11022992/",
+          "publishedIso": "2026-12-28T07:00:52+05:30",
+          "publishedLabel": "28 Dec, 7:00 AM IST"
+        }
+      ]
+    },
+    {
       "id": "d1a02b4c6afc",
       "title": "A cow protection Bill that misses the bigger picture",
       "deck": "Karnataka’s Bill needs scientific thinking, practical reforms and farmer-centric safeguards",
@@ -145,8 +137,8 @@
         "Editorial"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-29T00:17:23+05:30",
-      "publishedLabel": "29 Dec, 12:17 AM IST",
+      "publishedIso": "2026-12-29T07:38:21+05:30",
+      "publishedLabel": "29 Dec, 7:38 AM IST",
       "score": 11,
       "sources": [
         {
@@ -154,8 +146,8 @@
           "name": "The Hindu",
           "section": "Lead",
           "url": "https://www.thehindu.com/opinion/lead/a-cow-protection-bill-that-misses-the-bigger-picture/article71865937.ece",
-          "publishedIso": "2026-12-29T00:17:23+05:30",
-          "publishedLabel": "29 Dec, 12:17 AM IST"
+          "publishedIso": "2026-12-29T07:38:21+05:30",
+          "publishedLabel": "29 Dec, 7:38 AM IST"
         }
       ]
     },
@@ -164,10 +156,9 @@
       "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
       "deck": "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases",
       "paper": "GS-3",
-      "topic": "Science & Tech",
+      "topic": "Economy & RBI",
       "tags": [
-        "Must-Read",
-        "Prelims"
+        "Must-Read"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-28T19:16:55+05:30",
@@ -209,6 +200,30 @@
       ]
     },
     {
+      "id": "ef85eccf384f",
+      "title": "GST amendments passed: Officials’ arrest powers scrapped, offences decriminalised",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-29T06:39:11+05:30",
+      "publishedLabel": "29 Dec, 6:39 AM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/gst-amendments-passed-officials-arrest-powers-scrapped-offences-decriminalised-11024841/",
+          "publishedIso": "2026-12-29T06:39:11+05:30",
+          "publishedLabel": "29 Dec, 6:39 AM IST"
+        }
+      ]
+    },
+    {
       "id": "c028f5f45df5",
       "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
       "deck": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
@@ -242,8 +257,8 @@
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-28T21:48:20+05:30",
-      "publishedLabel": "28 Dec, 9:48 PM IST",
+      "publishedIso": "2026-12-29T12:31:33+05:30",
+      "publishedLabel": "29 Dec, 12:31 PM IST",
       "score": 9,
       "sources": [
         {
@@ -251,122 +266,160 @@
           "name": "The Hindu",
           "section": "International",
           "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
-          "publishedIso": "2026-12-28T21:48:20+05:30",
-          "publishedLabel": "28 Dec, 9:48 PM IST"
+          "publishedIso": "2026-12-29T12:31:33+05:30",
+          "publishedLabel": "29 Dec, 12:31 PM IST"
         }
       ]
     },
     {
-      "id": "0ca33ae5112a",
-      "title": "Winter Session of Parliament Day 5 updates: Not ashamed to be called 'vanvasi', says Minister Oram; Rahul Gandhi accuses Modi government of attacking Adivasi rights",
-      "deck": "Speaking during the Lok Sabha discussion on tribal rights, Rahul Gandhi said the term 'Adivasi' recognised them as the original inhabitants of the country, while the use of 'Vanvasi' diminished that identity",
+      "id": "6ff7528b62a5",
+      "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference?",
+      "deck": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
       "paper": "GS-2",
-      "topic": "Polity & Federalism",
+      "topic": "International Relations",
       "tags": [
-        "Must-Read"
+        "Explained"
       ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-29T01:07:36+05:30",
-      "publishedLabel": "29 Dec, 1:07 AM IST",
-      "score": 21,
+      "priority": "standard",
+      "publishedIso": "2026-12-28T19:54:54+05:30",
+      "publishedLabel": "28 Dec, 7:54 PM IST",
+      "score": 16,
       "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-          "publishedIso": "2026-12-29T01:07:36+05:30",
-          "publishedLabel": "29 Dec, 1:07 AM IST"
-        },
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/rahul-gandhi-adivasi-vanvasi-parliament-bjp-counter-tribal-rights-lok-sabha-11024262/",
-          "publishedIso": "2026-12-28T16:59:52+05:30",
-          "publishedLabel": "28 Dec, 4:59 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "f45afd333567",
-      "title": "Sheikh Hasina arrives in Kolkata, heads for Petrapole border: Awami League leader",
-      "deck": "Security has been tightened along the India-Bangladesh border at Petrapole in West Bengal's North 24 Parganas district following the announcement, with the BSF intensifying surveillance and deploying additional personnel",
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-28T10:30:49+05:30",
-      "publishedLabel": "28 Dec, 10:30 AM IST",
-      "score": 14,
-      "sources": [
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-bangladesh-return-extradition-problems-politics-11024564/",
+          "publishedIso": "2026-12-28T19:54:54+05:30",
+          "publishedLabel": "28 Dec, 7:54 PM IST"
+        },
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "International",
-          "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece",
-          "publishedIso": "2026-12-28T10:30:49+05:30",
-          "publishedLabel": "28 Dec, 10:30 AM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-bengal-petrapole-border-security-suvendu-adhikari-11023307/",
-          "publishedIso": "2026-12-28T05:30:25+05:30",
-          "publishedLabel": "28 Dec, 5:30 AM IST"
+          "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+          "publishedIso": "2026-12-29T12:39:31+05:30",
+          "publishedLabel": "29 Dec, 12:39 PM IST"
         }
       ]
     },
     {
-      "id": "0df2f4e66f7c",
-      "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
-      "deck": "Cultural organisation erects stage in Petrapole for Sheikh Hasina’s address; Awami League yet to confirm if it will take place",
+      "id": "87928c7e5393",
+      "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
+      "deck": "‘It is only a matter of time; I will return to Bangladesh. Inshallah, I will come again,’ Ms. Hasina says, after a confrontation with a hostile mob gathered beyond the closed gates of the Bangladesh side of the border crossing",
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-27T15:31:25+05:30",
-      "publishedLabel": "27 Dec, 3:31 PM IST",
+      "publishedIso": "2026-12-28T21:59:21+05:30",
+      "publishedLabel": "28 Dec, 9:59 PM IST",
       "score": 11,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "International",
-          "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-          "publishedIso": "2026-12-27T15:31:25+05:30",
-          "publishedLabel": "27 Dec, 3:31 PM IST"
+          "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+          "publishedIso": "2026-12-28T21:59:21+05:30",
+          "publishedLabel": "28 Dec, 9:59 PM IST"
         },
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "India",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-took-special-flight-from-delhi-to-kolkata-on-way-to-petrapole-border-in-a-chopper-11023533/1",
-          "publishedIso": "2026-12-28T08:55:42+05:30",
-          "publishedLabel": "28 Dec, 8:55 AM IST"
+          "url": "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-border-return-india-extradition-11024768/",
+          "publishedIso": "2026-12-29T05:20:07+05:30",
+          "publishedLabel": "29 Dec, 5:20 AM IST"
         }
       ]
     },
     {
-      "id": "11c34b790b6b",
-      "title": "Congress flags Madras HC judge’s remarks on reservation, seeks CJI’s intervention",
-      "deck": "AICC general secretary K.C. Venugopal expresses hope that steps will be taken to curb such statements which he says could damage the credibility of the judicial system",
+      "id": "f3a98332e6ac",
+      "title": "Winter Session of Parliament Day 6 LIVE updates: Disaster preparedness measures led to sharp decline in deaths, says Nityanand Rai",
+      "deck": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
       "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
+      "topic": "Polity & Federalism",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-29T00:10:50+05:30",
-      "publishedLabel": "29 Dec, 12:10 AM IST",
-      "score": 15,
+      "publishedIso": "2026-12-29T12:38:30+05:30",
+      "publishedLabel": "29 Dec, 12:38 PM IST",
+      "score": 21,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "National",
-          "url": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece",
-          "publishedIso": "2026-12-29T00:10:50+05:30",
-          "publishedLabel": "29 Dec, 12:10 AM IST"
+          "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+          "publishedIso": "2026-12-29T12:38:30+05:30",
+          "publishedLabel": "29 Dec, 12:38 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "2bee4498bfe8",
+      "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+      "deck": "Banks were also asked to implement guidelines issued through various advisories of the government and the Reserve Bank of India (RBI) to safeguard banking services from cyber attacks, the Finance Ministry said in a statement",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-29T06:11:04+05:30",
+      "publishedLabel": "29 Dec, 6:11 AM IST",
+      "score": 16,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Economy",
+          "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+          "publishedIso": "2026-12-29T06:11:04+05:30",
+          "publishedLabel": "29 Dec, 6:11 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "04f3380e0929",
+      "title": "Why Amritpal Singh was refused custody parole to attend Parliament, but Engineer Rashid was allowed",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-29T10:29:11+05:30",
+      "publishedLabel": "29 Dec, 10:29 AM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-law/amritpal-singh-custody-parole-engineer-rashid-parliament-explained-11025060/",
+          "publishedIso": "2026-12-29T10:29:11+05:30",
+          "publishedLabel": "29 Dec, 10:29 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "aef9e4b80795",
+      "title": "Motor Vehicles Amendment Bill proposes points system to check offences, warning for 1st speed breach",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-29T05:30:19+05:30",
+      "publishedLabel": "29 Dec, 5:30 AM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/motor-vehicles-amendment-bill-2026-nitin-gadkari-11024826/",
+          "publishedIso": "2026-12-29T05:30:19+05:30",
+          "publishedLabel": "29 Dec, 5:30 AM IST"
         }
       ]
     },
@@ -389,28 +442,6 @@
           "url": "https://www.thehindu.com/news/international/political-parties-criticise-india-for-facilitating-hasinas-attempt-to-enter-bangladesh-bnp/article71866237.ece",
           "publishedIso": "2026-12-28T22:26:49+05:30",
           "publishedLabel": "28 Dec, 10:26 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "6512459a7538",
-      "title": "Faster payouts, e-hearings: What the new Highways Amendment Bill proposes",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-28T19:57:05+05:30",
-      "publishedLabel": "28 Dec, 7:57 PM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Economy",
-          "url": "https://indianexpress.com/article/business/faster-payouts-electronic-hearings-highways-amendment-bill-proposes-2026-11024549/",
-          "publishedIso": "2026-12-28T19:57:05+05:30",
-          "publishedLabel": "28 Dec, 7:57 PM IST"
         }
       ]
     },
@@ -481,50 +512,68 @@
       ]
     },
     {
-      "id": "d3b2e38baea0",
-      "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
+      "id": "5f552c2f7dd4",
+      "title": "Rajya Sabha passes Bill to boost rail safety, provide legal framework for high-speed trains",
       "deck": null,
       "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [
-        "Explained"
-      ],
+      "topic": "Polity & Governance",
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-26T16:01:14+05:30",
-      "publishedLabel": "26 Dec, 4:01 PM IST",
-      "score": 13,
+      "publishedIso": "2026-12-29T05:33:18+05:30",
+      "publishedLabel": "29 Dec, 5:33 AM IST",
+      "score": 14,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-history/jinnah-150-birth-anniversary-pakistan-founder-facts-myths-11021863/",
-          "publishedIso": "2026-12-26T16:01:14+05:30",
-          "publishedLabel": "26 Dec, 4:01 PM IST"
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/rajya-sabha-passes-bill-to-boost-rail-safety-provide-legal-framework-for-high-speed-trains-11024832/",
+          "publishedIso": "2026-12-29T05:33:18+05:30",
+          "publishedLabel": "29 Dec, 5:33 AM IST"
         }
       ]
     },
     {
-      "id": "c5adc45d7e4a",
-      "title": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist?",
-      "deck": null,
-      "paper": "GS-4",
-      "topic": "Ethics & Governance",
-      "tags": [
-        "Explained"
-      ],
+      "id": "b813e1cb2d16",
+      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+      "deck": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-28T07:00:52+05:30",
-      "publishedLabel": "28 Dec, 7:00 AM IST",
+      "publishedIso": "2026-12-28T20:32:03+05:30",
+      "publishedLabel": "28 Dec, 8:32 PM IST",
       "score": 12,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/china-corruption-xi-jinping-persistence-reason-criticism-11022992/",
-          "publishedIso": "2026-12-28T07:00:52+05:30",
-          "publishedLabel": "28 Dec, 7:00 AM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+          "publishedIso": "2026-12-28T20:32:03+05:30",
+          "publishedLabel": "28 Dec, 8:32 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "4f21bfef6bf3",
+      "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+      "deck": "U.S. news outlet Axios reported that the U.S. President warned Republican lawmakers about the bill, saying it would spark a feud with Beijing that could lead to an invasion of Taiwan, the self-ruled democracy that China claims as part of its territory",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-28T14:40:28+05:30",
+      "publishedLabel": "28 Dec, 2:40 PM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
+          "publishedIso": "2026-12-28T14:40:28+05:30",
+          "publishedLabel": "28 Dec, 2:40 PM IST"
         }
       ]
     },
@@ -599,30 +648,6 @@
       ]
     },
     {
-      "id": "9e1cf54d5a02",
-      "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-27T19:59:00+05:30",
-      "publishedLabel": "27 Dec, 7:59 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/",
-          "publishedIso": "2026-12-27T19:59:00+05:30",
-          "publishedLabel": "27 Dec, 7:59 PM IST"
-        }
-      ]
-    },
-    {
       "id": "6d386463069b",
       "title": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers",
       "deck": null,
@@ -647,26 +672,26 @@
       ]
     },
     {
-      "id": "8331479030f0",
-      "title": "In 2026, the glacier had the last word",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & Policy",
+      "id": "fd1b0c753e60",
+      "title": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+      "deck": "Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
       "tags": [
-        "Editorial"
+        "Explained"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-28T06:22:54+05:30",
-      "publishedLabel": "28 Dec, 6:22 AM IST",
+      "publishedIso": "2026-12-29T12:16:26+05:30",
+      "publishedLabel": "29 Dec, 12:16 PM IST",
       "score": 10,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/in-2026-the-glacier-had-the-last-word-11023227/",
-          "publishedIso": "2026-12-28T06:22:54+05:30",
-          "publishedLabel": "28 Dec, 6:22 AM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece",
+          "publishedIso": "2026-12-29T12:16:26+05:30",
+          "publishedLabel": "29 Dec, 12:16 PM IST"
         }
       ]
     },
@@ -693,74 +718,26 @@
       ]
     },
     {
-      "id": "b025111e8d13",
-      "title": "Keeping Sheikh Hasina out will not bring Bangladesh together",
+      "id": "b12790aeb63d",
+      "title": "Why Pakistan banned Al Jazeera: The trouble began well before Reko Diq attack",
       "deck": null,
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
-        "Editorial"
+        "Explained"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-28T18:25:03+05:30",
-      "publishedLabel": "28 Dec, 6:25 PM IST",
+      "publishedIso": "2026-12-27T18:21:10+05:30",
+      "publishedLabel": "27 Dec, 6:21 PM IST",
       "score": 9,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/keeping-sheikh-hasina-out-will-not-bring-bangladesh-together-11024387/",
-          "publishedIso": "2026-12-28T18:25:03+05:30",
-          "publishedLabel": "28 Dec, 6:25 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "4dbb60dcdfbf",
-      "title": "Tribal society will be empowered through dialogue, not conflict",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Social Justice & Welfare",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-28T17:19:52+05:30",
-      "publishedLabel": "28 Dec, 5:19 PM IST",
-      "score": 9,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/tribal-society-will-be-empowered-through-dialogue-not-conflict-11024277/",
-          "publishedIso": "2026-12-28T17:19:52+05:30",
-          "publishedLabel": "28 Dec, 5:19 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "da8cef8970ec",
-      "title": "The legal services gap in the trade deal",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-28T06:30:26+05:30",
-      "publishedLabel": "28 Dec, 6:30 AM IST",
-      "score": 9,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/india-eu-free-trade-agreement-2026-legal-services-11023252/",
-          "publishedIso": "2026-12-28T06:30:26+05:30",
-          "publishedLabel": "28 Dec, 6:30 AM IST"
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/why-pakistan-banned-al-jazeera-reko-diq-rules-11022973/",
+          "publishedIso": "2026-12-27T18:21:10+05:30",
+          "publishedLabel": "27 Dec, 6:21 PM IST"
         }
       ]
     }
