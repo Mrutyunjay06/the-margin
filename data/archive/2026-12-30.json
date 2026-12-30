@@ -1,9 +1,9 @@
 {
-  "editionLabel": "30 Dec 2026 · 1:25 AM IST",
+  "editionLabel": "30 Dec 2026 · 12:02 PM IST",
   "editionDate": "2026-12-30",
-  "generatedAt": "2026-12-30T01:25:25.636645+05:30",
-  "generated_at_ist": "30 Dec 2026, 01:25 AM IST",
-  "updatedTimeIst": "1:25 AM IST",
+  "generatedAt": "2026-12-30T12:02:54.187638+05:30",
+  "generated_at_ist": "30 Dec 2026, 12:02 PM IST",
+  "updatedTimeIst": "12:02 PM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -14,49 +14,47 @@
     "total": 30,
     "mustRead": 10,
     "mergedDuplicates": 3,
-    "withTheHindu": 19,
-    "withIndianExpress": 14,
-    "withDeck": 19,
-    "ieDirectResolved": 14,
-    "ieGnewsAttempted": 14,
+    "withTheHindu": 17,
+    "withIndianExpress": 16,
+    "withDeck": 17,
+    "ieDirectResolved": 16,
+    "ieGnewsAttempted": 16,
     "byPaper": {
-      "GS-2": 16,
-      "GS-3": 11,
-      "GS-4": 2,
-      "GS-1": 1
+      "GS-2": 15,
+      "GS-3": 14,
+      "GS-4": 1
     }
   },
   "stories": [
     {
-      "id": "69d200f077e3",
-      "title": "Coming of age: on the three GST amendment Bills",
-      "deck": "The three amendment Bills help transform GST into what it was meant to be",
+      "id": "f3e6eb0390e7",
+      "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+      "deck": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies",
       "paper": "GS-2",
       "topic": "Polity & Governance",
       "tags": [
-        "Must-Read",
-        "Editorial"
+        "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T00:11:49+05:30",
-      "publishedLabel": "30 Dec, 12:11 AM IST",
-      "score": 18,
+      "publishedIso": "2026-12-30T05:28:08+05:30",
+      "publishedLabel": "30 Dec, 5:28 AM IST",
+      "score": 19,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
-          "publishedIso": "2026-12-30T00:11:49+05:30",
-          "publishedLabel": "30 Dec, 12:11 AM IST"
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
+          "publishedIso": "2026-12-30T05:28:08+05:30",
+          "publishedLabel": "30 Dec, 5:28 AM IST"
         },
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "India",
-          "url": "https://indianexpress.com/article/india/gst-amendments-passed-officials-arrest-powers-scrapped-offences-decriminalised-11024841/",
-          "publishedIso": "2026-12-29T06:39:11+05:30",
-          "publishedLabel": "29 Dec, 6:39 AM IST"
+          "url": "https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/",
+          "publishedIso": "2026-12-30T05:15:11+05:30",
+          "publishedLabel": "30 Dec, 5:15 AM IST"
         }
       ]
     },
@@ -101,8 +99,7 @@
       "paper": "GS-3",
       "topic": "Economy & RBI",
       "tags": [
-        "Must-Read",
-        "Prelims"
+        "Must-Read"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-28T20:33:12+05:30",
@@ -120,27 +117,27 @@
       ]
     },
     {
-      "id": "b816ab699844",
-      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
-      "deck": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance...",
+      "id": "07126a2c8452",
+      "title": "A landmark 2027 awaits Supreme Court, and so do tests on liberty, religion",
+      "deck": null,
       "paper": "GS-2",
       "topic": "Judiciary & Constitution",
       "tags": [
         "Must-Read",
-        "Editorial"
+        "Explained"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-29T22:05:39+05:30",
-      "publishedLabel": "29 Dec, 10:05 PM IST",
-      "score": 17,
+      "publishedIso": "2026-12-30T06:05:31+05:30",
+      "publishedLabel": "30 Dec, 6:05 AM IST",
+      "score": 16,
       "sources": [
         {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
-          "publishedIso": "2026-12-29T22:05:39+05:30",
-          "publishedLabel": "29 Dec, 10:05 PM IST"
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-law/supreme-court-2026-yearender-2027-nagarathna-sabarimala-waqf-delimitation-11026065/",
+          "publishedIso": "2026-12-30T06:05:31+05:30",
+          "publishedLabel": "30 Dec, 6:05 AM IST"
         }
       ]
     },
@@ -170,50 +167,76 @@
       ]
     },
     {
-      "id": "f3e6eb0390e7",
-      "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
-      "deck": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies",
+      "id": "8313fd2d89db",
+      "title": "In climate crisis, an opportunity for India to take the lead",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T06:20:54+05:30",
+      "publishedLabel": "30 Dec, 6:20 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/paris-agreement-10-years-india-climate-action-11026144/",
+          "publishedIso": "2026-12-30T06:20:54+05:30",
+          "publishedLabel": "30 Dec, 6:20 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "fdab0eeed224",
+      "title": "Rajya Sabha clears GI Bill; producers get direct rights, permanent tags",
+      "deck": null,
       "paper": "GS-2",
       "topic": "Polity & Governance",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-29T23:58:14+05:30",
-      "publishedLabel": "29 Dec, 11:58 PM IST",
+      "publishedIso": "2026-12-30T05:05:53+05:30",
+      "publishedLabel": "30 Dec, 5:05 AM IST",
       "score": 14,
       "sources": [
         {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
-          "publishedIso": "2026-12-29T23:58:14+05:30",
-          "publishedLabel": "29 Dec, 11:58 PM IST"
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/gi-amendment-bill-2026-rajya-sabha-piyush-goyal-11026295/",
+          "publishedIso": "2026-12-30T05:05:53+05:30",
+          "publishedLabel": "30 Dec, 5:05 AM IST"
         }
       ]
     },
     {
-      "id": "638a3e4ecb55",
-      "title": "ICJ 2026: verdicts, opinions and pending disputes",
-      "deck": "International Court of Justice found Myanmar responsible for genocide and said right to strike is protected under ILO conventions; cases involving Israel, Ecuador, Iran, Ukraine, and others remain pending, with deadlines stretching into 2029",
+      "id": "69d200f077e3",
+      "title": "Coming of age: on the three GST amendment Bills",
+      "deck": "The three amendment Bills help transform GST into what it was meant to be",
       "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
+      "topic": "Polity & Governance",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Editorial"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-29T04:13:43+05:30",
-      "publishedLabel": "29 Dec, 4:13 AM IST",
+      "publishedIso": "2026-12-30T00:11:49+05:30",
+      "publishedLabel": "30 Dec, 12:11 AM IST",
       "score": 13,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece",
-          "publishedIso": "2026-12-29T04:13:43+05:30",
-          "publishedLabel": "29 Dec, 4:13 AM IST"
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
+          "publishedIso": "2026-12-30T00:11:49+05:30",
+          "publishedLabel": "30 Dec, 12:11 AM IST"
         }
       ]
     },
@@ -243,59 +266,78 @@
       ]
     },
     {
-      "id": "b11117f4d7b0",
-      "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-      "deck": "Responding to Dhaka’s request for extradition, India says the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will",
+      "id": "7a3ff0ed6c5d",
+      "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+      "deck": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-28T21:41:47+05:30",
-      "publishedLabel": "28 Dec, 9:41 PM IST",
+      "publishedIso": "2026-12-29T12:39:31+05:30",
+      "publishedLabel": "29 Dec, 12:39 PM IST",
       "score": 11,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "International",
-          "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-          "publishedIso": "2026-12-28T21:41:47+05:30",
-          "publishedLabel": "28 Dec, 9:41 PM IST"
+          "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+          "publishedIso": "2026-12-29T12:39:31+05:30",
+          "publishedLabel": "29 Dec, 12:39 PM IST"
         },
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/sheikh-hasina-came-into-india-legally-request-bangladesh-government-mea-11025828/",
-          "publishedIso": "2026-12-29T18:35:49+05:30",
-          "publishedLabel": "29 Dec, 6:35 PM IST"
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/bangladesh-violence-sheikh-hasina-awami-league-dhaka-tarique-rahman-11025046/",
+          "publishedIso": "2026-12-29T10:23:07+05:30",
+          "publishedLabel": "29 Dec, 10:23 AM IST"
         }
       ]
     },
     {
-      "id": "28fa77a8a4bb",
-      "title": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
-      "deck": "Wheat, mustard and lentil crops may be hit this Rabi season with very strong El Niño conditions likely to persist till March-May 2027, the government informed Parliament",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-29T23:21:43+05:30",
-      "publishedLabel": "29 Dec, 11:21 PM IST",
-      "score": 20,
+      "id": "279715cec0e5",
+      "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+      "deck": "The intrusion took place on December 24 and 25 and involved versions of Gemini 4 Hydrogen and Gemini 4 Carbon, according to a blog post by the company",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T04:52:23+05:30",
+      "publishedLabel": "30 Dec, 4:52 AM IST",
+      "score": 19,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-          "publishedIso": "2026-12-29T23:21:43+05:30",
-          "publishedLabel": "29 Dec, 11:21 PM IST"
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
+          "publishedIso": "2026-12-30T04:52:23+05:30",
+          "publishedLabel": "30 Dec, 4:52 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "4e32062316a5",
+      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+      "deck": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T09:38:52+05:30",
+      "publishedLabel": "30 Dec, 9:38 AM IST",
+      "score": 18,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Economy",
+          "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+          "publishedIso": "2026-12-30T09:38:52+05:30",
+          "publishedLabel": "30 Dec, 9:38 AM IST"
         }
       ]
     },
@@ -346,26 +388,48 @@
       ]
     },
     {
-      "id": "47ce7566f2fd",
-      "title": "DRDO successfully tests advanced Pinaka long-range guided rocket at maximum range",
-      "deck": "Major step towards Aatmanirbharta: Defence Minister Rajnath Singh congratulates DRDO, the Indian Army, and the industry on the successful demonstration",
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [
-        "Prelims"
-      ],
+      "id": "202bfe9d5c9f",
+      "title": "China blames Taiwan for betraying its own interests over U.S. chip bill",
+      "deck": "Beijing has opposed the legislation that U.S. President Trump said he will allow to become law without his signature, saying that would disrupt the global semiconductor industry and warned it would take countermeasures ⁠if implemented",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-29T23:10:09+05:30",
-      "publishedLabel": "29 Dec, 11:10 PM IST",
+      "publishedIso": "2026-12-30T10:50:27+05:30",
+      "publishedLabel": "30 Dec, 10:50 AM IST",
       "score": 15,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket-at-maximum-range/article71869755.ece",
-          "publishedIso": "2026-12-29T23:10:09+05:30",
-          "publishedLabel": "29 Dec, 11:10 PM IST"
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
+          "publishedIso": "2026-12-30T10:50:27+05:30",
+          "publishedLabel": "30 Dec, 10:50 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "198a2244deb6",
+      "title": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T10:47:56+05:30",
+      "publishedLabel": "30 Dec, 10:47 AM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-law/motor-vehicles-amendment-bill-speeding-licence-fines-11026260/",
+          "publishedIso": "2026-12-30T10:47:56+05:30",
+          "publishedLabel": "30 Dec, 10:47 AM IST"
         }
       ]
     },
@@ -443,9 +507,7 @@
       "deck": null,
       "paper": "GS-2",
       "topic": "Polity & Governance",
-      "tags": [
-        "Explained"
-      ],
+      "tags": [],
       "priority": "standard",
       "publishedIso": "2026-12-28T19:57:05+05:30",
       "publishedLabel": "28 Dec, 7:57 PM IST",
@@ -498,32 +560,10 @@
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
+          "section": "Sci-Tech",
           "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
           "publishedIso": "2026-12-28T11:54:03+05:30",
           "publishedLabel": "28 Dec, 11:54 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "9326b1eaeeaf",
-      "title": "Rajya Sabha clears Bill on protecting GI products against imitation",
-      "deck": "Trinamool Congress MP Menaka Guruswamy said that the bill has no provision on quality control and the country’s farmers and producers will lose the premium on GI tag products",
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T23:17:46+05:30",
-      "publishedLabel": "29 Dec, 11:17 PM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-on-protecting-gi-products-against-imitation/article71870082.ece",
-          "publishedIso": "2026-12-29T23:17:46+05:30",
-          "publishedLabel": "29 Dec, 11:17 PM IST"
         }
       ]
     },
@@ -574,26 +614,24 @@
       ]
     },
     {
-      "id": "d3b2e38baea0",
-      "title": "Jinnah at 150: Four questions about the man who founded Pakistan",
+      "id": "5f552c2f7dd4",
+      "title": "Rajya Sabha passes Bill to boost rail safety, provide legal framework for high-speed trains",
       "deck": null,
       "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [
-        "Explained"
-      ],
+      "topic": "Polity & Governance",
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-27T21:18:00+05:30",
-      "publishedLabel": "27 Dec, 9:18 PM IST",
-      "score": 13,
+      "publishedIso": "2026-12-29T05:33:18+05:30",
+      "publishedLabel": "29 Dec, 5:33 AM IST",
+      "score": 14,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-history/jinnah-150-birth-anniversary-pakistan-founder-facts-myths-11021863/",
-          "publishedIso": "2026-12-27T21:18:00+05:30",
-          "publishedLabel": "27 Dec, 9:18 PM IST"
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/rajya-sabha-passes-bill-to-boost-rail-safety-provide-legal-framework-for-high-speed-trains-11024832/",
+          "publishedIso": "2026-12-29T05:33:18+05:30",
+          "publishedLabel": "29 Dec, 5:33 AM IST"
         }
       ]
     },
@@ -616,28 +654,6 @@
           "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
           "publishedIso": "2026-12-28T20:32:03+05:30",
           "publishedLabel": "28 Dec, 8:32 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "4f21bfef6bf3",
-      "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
-      "deck": "U.S. news outlet Axios reported that the U.S. President warned Republican lawmakers about the bill, saying it would spark a feud with Beijing that could lead to an invasion of Taiwan, the self-ruled democracy that China claims as part of its territory",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-28T14:40:28+05:30",
-      "publishedLabel": "28 Dec, 2:40 PM IST",
-      "score": 12,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
-          "publishedIso": "2026-12-28T14:40:28+05:30",
-          "publishedLabel": "28 Dec, 2:40 PM IST"
         }
       ]
     },
@@ -666,6 +682,52 @@
       ]
     },
     {
+      "id": "6ce980ccf58e",
+      "title": "Power cuts loom in Summer of ’27 as coal stocks fall, energy storage lags",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T07:45:35+05:30",
+      "publishedLabel": "30 Dec, 7:45 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-economics/india-power-shortage-summer-2027-coal-stocks-energy-storage-11026099/",
+          "publishedIso": "2026-12-30T07:45:35+05:30",
+          "publishedLabel": "30 Dec, 7:45 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "635435232d1a",
+      "title": "ECI directs agencies to keep strict vigilance against flow of money, drugs, other inducements during Punjab polls",
+      "deck": "Chief Election Commissioner Gyanesh Kumar, accompanied by Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi, arrived in Chandigarh on Tuesday (December 29, 2026) on a two-day visit to review Punjab poll preparedness",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T00:09:21+05:30",
+      "publishedLabel": "30 Dec, 12:09 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/punjab/eci-directs-agencies-to-keep-strict-vigilance-against-flow-of-money-drugs-other-inducements-during-punjab-polls/article71870121.ece",
+          "publishedIso": "2026-12-30T00:09:21+05:30",
+          "publishedLabel": "30 Dec, 12:09 AM IST"
+        }
+      ]
+    },
+    {
       "id": "2a74d701f217",
       "title": "Stuck in Iran, why Trump opened new front in Cuba: Drones, dictatorship, and Donroe",
       "deck": null,
@@ -686,78 +748,6 @@
           "url": "https://indianexpress.com/article/explained/explained-global/cuba-us-strike-drones-dictatorship-donroe-trump-factors-11024116/",
           "publishedIso": "2026-12-28T15:48:47+05:30",
           "publishedLabel": "28 Dec, 3:48 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "69bb2642e2ed",
-      "title": "Open up conversation on online safety, freedom",
-      "deck": null,
-      "paper": "GS-1",
-      "topic": "History & Society",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-28T06:00:16+05:30",
-      "publishedLabel": "28 Dec, 6:00 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/india-online-safety-regulations-cybercrime-digital-fraud-11023214/",
-          "publishedIso": "2026-12-28T06:00:16+05:30",
-          "publishedLabel": "28 Dec, 6:00 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "9e1cf54d5a02",
-      "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI?",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-27T19:59:00+05:30",
-      "publishedLabel": "27 Dec, 7:59 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-ai/de-claude-backlash-anthropic-ai-research-restrictions-11018484/",
-          "publishedIso": "2026-12-27T19:59:00+05:30",
-          "publishedLabel": "27 Dec, 7:59 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "57ada2c0439a",
-      "title": "Real test of public health is political accountability",
-      "deck": null,
-      "paper": "GS-4",
-      "topic": "Ethics & Governance",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T18:21:05+05:30",
-      "publishedLabel": "29 Dec, 6:21 PM IST",
-      "score": 10,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/real-test-of-public-health-is-political-accountability-11025791/",
-          "publishedIso": "2026-12-29T18:21:05+05:30",
-          "publishedLabel": "29 Dec, 6:21 PM IST"
         }
       ]
     }
