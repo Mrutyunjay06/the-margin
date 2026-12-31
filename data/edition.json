@@ -1,11 +1,11 @@
 {
-  "editionLabel": "31 Dec 2026 · 12:58 AM IST",
+  "editionLabel": "31 Dec 2026 · 11:55 AM IST",
   "editionDate": "2026-12-31",
-  "generatedAt": "2026-12-31T00:58:35.415954+05:30",
-  "generated_at_ist": "31 Dec 2026, 12:58 AM IST",
-  "updatedTimeIst": "12:58 AM IST",
-  "triage_mode": "rules",
-  "triage_model": "",
+  "generatedAt": "2026-12-31T11:55:24.683745+05:30",
+  "generated_at_ist": "31 Dec 2026, 11:55 AM IST",
+  "updatedTimeIst": "11:55 AM IST",
+  "triage_mode": "ai",
+  "triage_model": "gemini-3.5-flash-lite",
   "sources": [
     "The Hindu",
     "The Indian Express"
@@ -13,74 +13,131 @@
   "stats": {
     "total": 30,
     "mustRead": 12,
-    "mergedDuplicates": 4,
-    "withTheHindu": 17,
+    "mergedDuplicates": 5,
+    "withTheHindu": 18,
     "withIndianExpress": 17,
-    "withDeck": 16,
+    "withDeck": 17,
     "ieDirectResolved": 17,
     "ieGnewsAttempted": 17,
     "byPaper": {
-      "GS-2": 16,
-      "GS-3": 14
+      "GS-3": 15,
+      "GS-2": 15
     }
   },
   "stories": [
     {
-      "id": "1e5a6d421a6e",
-      "title": "Parliament adjourns after one of its shortest winter sessions",
-      "deck": "Lok Sabha passes seven Bills and Rajya Sabha eight; Rijiju says Congress on ‘anarchy’ path; Gogoi asks why key issues were ignored",
+      "id": "fa1d00216772",
+      "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T21:28:50+05:30",
+      "publishedLabel": "30 Dec, 9:28 PM IST",
+      "score": 24,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
+          "publishedIso": "2026-12-30T21:28:50+05:30",
+          "publishedLabel": "30 Dec, 9:28 PM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Economy",
+          "url": "https://indianexpress.com/article/business/cyber-threats-ai-driven-attacks-pose-fresh-risks-to-financial-stability-rbi-11027317/",
+          "publishedIso": "2026-12-30T19:42:07+05:30",
+          "publishedLabel": "30 Dec, 7:42 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "78cb1becb95b",
+      "title": "Sine die, Private Members’ Bills, and more: All that happened in Parliament’s winter session",
+      "deck": "Important Bills should not be pushed through without deliberation",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [
+        "Must-Read",
+        "Editorial",
+        "Explained"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T17:41:24+05:30",
+      "publishedLabel": "30 Dec, 5:41 PM IST",
+      "score": 20,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-politics/parliament-winter-session-adjournment-sine-die-terms-bills-passed-11027120/",
+          "publishedIso": "2026-12-30T17:41:24+05:30",
+          "publishedLabel": "30 Dec, 5:41 PM IST"
+        },
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece",
+          "publishedIso": "2026-12-30T23:58:34+05:30",
+          "publishedLabel": "30 Dec, 11:58 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "57eac2142f80",
+      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+      "deck": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
       "paper": "GS-2",
       "topic": "Polity & Federalism",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T22:34:14+05:30",
-      "publishedLabel": "30 Dec, 10:34 PM IST",
-      "score": 21,
+      "publishedIso": "2026-12-31T06:48:39+05:30",
+      "publishedLabel": "31 Dec, 6:48 AM IST",
+      "score": 16,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "National",
-          "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
-          "publishedIso": "2026-12-30T22:34:14+05:30",
-          "publishedLabel": "30 Dec, 10:34 PM IST"
+          "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+          "publishedIso": "2026-12-31T06:48:39+05:30",
+          "publishedLabel": "31 Dec, 6:48 AM IST"
         },
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "India",
-          "url": "https://indianexpress.com/article/india/lok-sabha-winter-session-2026-productivity-bills-passed-11026703/",
-          "publishedIso": "2026-12-30T12:41:27+05:30",
-          "publishedLabel": "30 Dec, 12:41 PM IST"
+          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
+          "publishedIso": "2026-12-31T05:20:07+05:30",
+          "publishedLabel": "31 Dec, 5:20 AM IST"
         }
       ]
     },
     {
-      "id": "6ff7528b62a5",
-      "title": "Sheikh Hasina wants to return; Bangladesh wants her extradited. What is the difference?",
+      "id": "20321b2976d0",
+      "title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
       "deck": "India should not be seen as helping Hasina’s political agenda in Bangladesh",
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [
         "Must-Read",
-        "Explained",
         "Editorial"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-28T19:54:54+05:30",
-      "publishedLabel": "28 Dec, 7:54 PM IST",
-      "score": 16,
+      "publishedIso": "2026-12-30T00:12:25+05:30",
+      "publishedLabel": "30 Dec, 12:12 AM IST",
+      "score": 14,
       "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-bangladesh-return-extradition-problems-politics-11024564/",
-          "publishedIso": "2026-12-28T19:54:54+05:30",
-          "publishedLabel": "28 Dec, 7:54 PM IST"
-        },
         {
           "code": "TH",
           "name": "The Hindu",
@@ -88,30 +145,6 @@
           "url": "https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece",
           "publishedIso": "2026-12-30T00:12:25+05:30",
           "publishedLabel": "30 Dec, 12:12 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "e4191a7761fb",
-      "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
-      "deck": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T09:29:21+05:30",
-      "publishedLabel": "30 Dec, 9:29 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
-          "publishedIso": "2026-12-30T09:29:21+05:30",
-          "publishedLabel": "30 Dec, 9:29 AM IST"
         },
         {
           "code": "IE",
@@ -124,268 +157,16 @@
       ]
     },
     {
-      "id": "7a3ff0ed6c5d",
-      "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
-      "deck": "The Awami League party's announcement last week about Sheikh Hasina's planned return triggered unrest in the country, with clashes, arson and vandalism in several districts that claimed at least 14 lives over the past three days",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-29T12:39:31+05:30",
-      "publishedLabel": "29 Dec, 12:39 PM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
-          "publishedIso": "2026-12-29T12:39:31+05:30",
-          "publishedLabel": "29 Dec, 12:39 PM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/bangladesh-violence-sheikh-hasina-awami-league-dhaka-tarique-rahman-11025046/",
-          "publishedIso": "2026-12-29T10:23:07+05:30",
-          "publishedLabel": "29 Dec, 10:23 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "553c393c3c9f",
-      "title": "Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T19:42:07+05:30",
-      "publishedLabel": "30 Dec, 7:42 PM IST",
-      "score": 20,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Economy",
-          "url": "https://indianexpress.com/article/business/cyber-threats-ai-driven-attacks-pose-fresh-risks-to-financial-stability-rbi-11027317/",
-          "publishedIso": "2026-12-30T19:42:07+05:30",
-          "publishedLabel": "30 Dec, 7:42 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "371e0060eda7",
-      "title": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
-      "deck": "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T19:02:14+05:30",
-      "publishedLabel": "30 Dec, 7:02 PM IST",
-      "score": 20,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
-          "publishedIso": "2026-12-30T19:02:14+05:30",
-          "publishedLabel": "30 Dec, 7:02 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "b88269c217c5",
-      "title": "Parliament passes Railways (Amendment) Bill, Minister Ashwini Vaishnaw rejects privatisation concern",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T05:15:11+05:30",
-      "publishedLabel": "30 Dec, 5:15 AM IST",
-      "score": 20,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/",
-          "publishedIso": "2026-12-30T05:15:11+05:30",
-          "publishedLabel": "30 Dec, 5:15 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "a5f7c1444002",
-      "title": "Congress urges Tribal Affairs Ministry to seek review of Supreme Court verdict on Forest Rights Act",
-      "deck": "The judgment has given a restrictive interpretation to the definition of forest dwellers under the Forest Rights Act, 2006, the Congress party says",
-      "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T21:57:44+05:30",
-      "publishedLabel": "30 Dec, 9:57 PM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/congress-urges-tribal-affairs-ministry-to-seek-review-of-supreme-court-verdict-on-forest-rights-act/article71873355.ece",
-          "publishedIso": "2026-12-30T21:57:44+05:30",
-          "publishedLabel": "30 Dec, 9:57 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "fa1d00216772",
-      "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T21:28:50+05:30",
-      "publishedLabel": "30 Dec, 9:28 PM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
-          "publishedIso": "2026-12-30T21:28:50+05:30",
-          "publishedLabel": "30 Dec, 9:28 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "279715cec0e5",
-      "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
-      "deck": "The intrusion took place on December 24 and 25 and involved versions of Gemini 4 Hydrogen and Gemini 4 Carbon, according to a blog post by the company",
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T04:52:23+05:30",
-      "publishedLabel": "30 Dec, 4:52 AM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Sci-Tech",
-          "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
-          "publishedIso": "2026-12-30T04:52:23+05:30",
-          "publishedLabel": "30 Dec, 4:52 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "d5060137e21c",
-      "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
-      "deck": "An RBI report has called on banks to adopt post-quantum cryptography by 2029 to guard against the threat posed by quantum computers; the Controller of Certifying Authorities has directed that all new electronic signature certificates use longer keys as an interim security measure",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Must-Read",
-        "Prelims"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-28T20:33:12+05:30",
-      "publishedLabel": "28 Dec, 8:33 PM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Sci-Tech",
-          "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
-          "publishedIso": "2026-12-28T20:33:12+05:30",
-          "publishedLabel": "28 Dec, 8:33 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "d9aec139c141",
-      "title": "J&K High Court allows L-G, Centre as parties in petitions challenging nominations of members to Assembly",
-      "deck": "Referring to the Civil Miscellaneous filed by the Lieutenant-Governor and the Union of India, a division bench, comprising Justices Dr. Pushpendra Singh Bhati and Moksha Khajuria Kazmi, held that their impleadment as parties to the present proceedings are allowed",
-      "paper": "GS-2",
-      "topic": "Judiciary & Constitution",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T22:20:18+05:30",
-      "publishedLabel": "30 Dec, 10:20 PM IST",
-      "score": 18,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/jk-high-court-allows-l-g-centre-as-parties-in-petitionschallenging-nominations-of-members-to-assembly/article71873529.ece",
-          "publishedIso": "2026-12-30T22:20:18+05:30",
-          "publishedLabel": "30 Dec, 10:20 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "4e32062316a5",
-      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
-      "deck": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T09:38:52+05:30",
-      "publishedLabel": "30 Dec, 9:38 AM IST",
-      "score": 18,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
-          "publishedIso": "2026-12-30T09:38:52+05:30",
-          "publishedLabel": "30 Dec, 9:38 AM IST"
-        }
-      ]
-    },
-    {
       "id": "32622de149f6",
       "title": "Can J&K’s Lieutenant-Governor make rules without the President’s authorisation? What the law says",
       "deck": null,
       "paper": "GS-2",
       "topic": "Polity & Federalism",
       "tags": [
+        "Must-Read",
         "Explained"
       ],
-      "priority": "standard",
+      "priority": "must-read",
       "publishedIso": "2026-12-30T15:34:56+05:30",
       "publishedLabel": "30 Dec, 3:34 PM IST",
       "score": 16,
@@ -407,9 +188,10 @@
       "paper": "GS-2",
       "topic": "Judiciary & Constitution",
       "tags": [
+        "Must-Read",
         "Explained"
       ],
-      "priority": "standard",
+      "priority": "must-read",
       "publishedIso": "2026-12-30T06:05:31+05:30",
       "publishedLabel": "30 Dec, 6:05 AM IST",
       "score": 16,
@@ -421,6 +203,296 @@
           "url": "https://indianexpress.com/article/explained/explained-law/supreme-court-2026-yearender-2027-nagarathna-sabarimala-waqf-delimitation-11026065/",
           "publishedIso": "2026-12-30T06:05:31+05:30",
           "publishedLabel": "30 Dec, 6:05 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "caf8dca2033f",
+      "title": "Govt to release GDP ‘back series’: Why recalculating old growth rates matters",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read",
+        "Explained"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-29T16:25:25+05:30",
+      "publishedLabel": "29 Dec, 4:25 PM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-economics/what-is-gdp-back-series-india-gdp-growth-data-11025527/",
+          "publishedIso": "2026-12-29T16:25:25+05:30",
+          "publishedLabel": "29 Dec, 4:25 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "5fcbe0ec4f07",
+      "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+      "deck": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T16:53:03+05:30",
+      "publishedLabel": "30 Dec, 4:53 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+          "publishedIso": "2026-12-30T16:53:03+05:30",
+          "publishedLabel": "30 Dec, 4:53 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "8313fd2d89db",
+      "title": "In climate crisis, an opportunity for India to take the lead",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T06:20:54+05:30",
+      "publishedLabel": "30 Dec, 6:20 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/paris-agreement-10-years-india-climate-action-11026144/",
+          "publishedIso": "2026-12-30T06:20:54+05:30",
+          "publishedLabel": "30 Dec, 6:20 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "fdab0eeed224",
+      "title": "Rajya Sabha clears GI Bill; producers get direct rights, permanent tags",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T05:05:53+05:30",
+      "publishedLabel": "30 Dec, 5:05 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/gi-amendment-bill-2026-rajya-sabha-piyush-goyal-11026295/",
+          "publishedIso": "2026-12-30T05:05:53+05:30",
+          "publishedLabel": "30 Dec, 5:05 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "69d200f077e3",
+      "title": "Coming of age: on the three GST amendment Bills",
+      "deck": "The three amendment Bills help transform GST into what it was meant to be",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T00:11:49+05:30",
+      "publishedLabel": "30 Dec, 12:11 AM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
+          "publishedIso": "2026-12-30T00:11:49+05:30",
+          "publishedLabel": "30 Dec, 12:11 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "6ce980ccf58e",
+      "title": "Power cuts loom in Summer of ’27 as coal stocks fall, energy storage lags",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & Policy",
+      "tags": [
+        "Must-Read",
+        "Explained"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T07:45:35+05:30",
+      "publishedLabel": "30 Dec, 7:45 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-economics/india-power-shortage-summer-2027-coal-stocks-energy-storage-11026099/",
+          "publishedIso": "2026-12-30T07:45:35+05:30",
+          "publishedLabel": "30 Dec, 7:45 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "feba2eef6b5b",
+      "title": "Trump strikes Cuba, can Congress tame him?",
+      "deck": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and in furtherance of the United States’ national security.”",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T06:00:41+05:30",
+      "publishedLabel": "30 Dec, 6:00 AM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/us-strikes-cuba-sovereignty-donald-trump-11026118/",
+          "publishedIso": "2026-12-30T06:00:41+05:30",
+          "publishedLabel": "30 Dec, 6:00 AM IST"
+        },
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
+          "publishedIso": "2026-12-31T07:18:08+05:30",
+          "publishedLabel": "31 Dec, 7:18 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "371e0060eda7",
+      "title": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
+      "deck": "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T19:02:14+05:30",
+      "publishedLabel": "30 Dec, 7:02 PM IST",
+      "score": 20,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
+          "publishedIso": "2026-12-30T19:02:14+05:30",
+          "publishedLabel": "30 Dec, 7:02 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "b88269c217c5",
+      "title": "Parliament passes Railways (Amendment) Bill, Minister Ashwini Vaishnaw rejects privatisation concern",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T05:15:11+05:30",
+      "publishedLabel": "30 Dec, 5:15 AM IST",
+      "score": 20,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/",
+          "publishedIso": "2026-12-30T05:15:11+05:30",
+          "publishedLabel": "30 Dec, 5:15 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "279715cec0e5",
+      "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+      "deck": "The intrusion took place on December 24 and 25 and involved versions of Gemini 4 Hydrogen and Gemini 4 Carbon, according to a blog post by the company",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T04:52:23+05:30",
+      "publishedLabel": "30 Dec, 4:52 AM IST",
+      "score": 19,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
+          "publishedIso": "2026-12-30T04:52:23+05:30",
+          "publishedLabel": "30 Dec, 4:52 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "90f95d3903e6",
+      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+      "deck": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-31T10:09:52+05:30",
+      "publishedLabel": "31 Dec, 10:09 AM IST",
+      "score": 18,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
+          "publishedIso": "2026-12-31T10:09:52+05:30",
+          "publishedLabel": "31 Dec, 10:09 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "4e32062316a5",
+      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+      "deck": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T09:38:52+05:30",
+      "publishedLabel": "30 Dec, 9:38 AM IST",
+      "score": 18,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Economy",
+          "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+          "publishedIso": "2026-12-30T09:38:52+05:30",
+          "publishedLabel": "30 Dec, 9:38 AM IST"
         }
       ]
     },
@@ -454,9 +526,7 @@
       "deck": "Banks were also asked to implement guidelines issued through various advisories of the government and the Reserve Bank of India (RBI) to safeguard banking services from cyber attacks, the Finance Ministry said in a statement",
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [
-        "Prelims"
-      ],
+      "tags": [],
       "priority": "standard",
       "publishedIso": "2026-12-29T06:11:04+05:30",
       "publishedLabel": "29 Dec, 6:11 AM IST",
@@ -491,30 +561,6 @@
           "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
           "publishedIso": "2026-12-30T21:05:26+05:30",
           "publishedLabel": "30 Dec, 9:05 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "904570d825db",
-      "title": "Parliament adjourns sine die, saw 154 Private Members’ Bills in a day: A guide to these terms",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T17:41:24+05:30",
-      "publishedLabel": "30 Dec, 5:41 PM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-politics/parliament-winter-session-adjournment-sine-die-terms-bills-passed-11027120/",
-          "publishedIso": "2026-12-30T17:41:24+05:30",
-          "publishedLabel": "30 Dec, 5:41 PM IST"
         }
       ]
     },
@@ -587,38 +633,12 @@
       ]
     },
     {
-      "id": "caf8dca2033f",
-      "title": "Govt to release GDP ‘back series’: Why recalculating old growth rates matters",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T16:25:25+05:30",
-      "publishedLabel": "29 Dec, 4:25 PM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-economics/what-is-gdp-back-series-india-gdp-growth-data-11025527/",
-          "publishedIso": "2026-12-29T16:25:25+05:30",
-          "publishedLabel": "29 Dec, 4:25 PM IST"
-        }
-      ]
-    },
-    {
       "id": "737ab8595d6c",
       "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
       "deck": "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit growth, pushing banks to increasingly rely on certificates of deposit (CDs) to bridge the funding gap.",
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [
-        "Prelims"
-      ],
+      "tags": [],
       "priority": "standard",
       "publishedIso": "2026-12-29T15:45:38+05:30",
       "publishedLabel": "29 Dec, 3:45 PM IST",
@@ -659,116 +679,90 @@
       ]
     },
     {
-      "id": "aef9e4b80795",
-      "title": "Motor Vehicles Amendment Bill proposes points system to check offences, warning for 1st speed breach",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
+      "id": "6c80d2e7ab3a",
+      "title": "Four Indian sanctuaries under threat: the ground reality",
+      "deck": "As India’s wildlife reserves face threats such as infrastructure and invasive species, Magazine looks at the ground reality at four of them",
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-29T05:30:19+05:30",
-      "publishedLabel": "29 Dec, 5:30 AM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/motor-vehicles-amendment-bill-2026-nitin-gadkari-11024826/",
-          "publishedIso": "2026-12-29T05:30:19+05:30",
-          "publishedLabel": "29 Dec, 5:30 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "06d10b948146",
-      "title": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
-      "deck": "With AI-driven threats and increasingly sophisticated cyberattacks, cybersecurity is emerging as a critical priority for financial regulators and the banking industry.",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [
-        "Prelims"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-28T19:17:00+05:30",
-      "publishedLabel": "28 Dec, 7:17 PM IST",
-      "score": 15,
+      "publishedIso": "2026-12-31T08:18:32+05:30",
+      "publishedLabel": "31 Dec, 8:18 AM IST",
+      "score": 14,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/loan-app-fraud-surges-rbi-cancels-licences-of-eight-nbfcs-fm-informs-parliament/article71865183.ece",
-          "publishedIso": "2026-12-28T19:17:00+05:30",
-          "publishedLabel": "28 Dec, 7:17 PM IST"
+          "section": "Environment",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/india-wildlife-sanctuaries-under-threat-shettihalli-kaziranga-sahyadri-melghat-pench-bor-lohit-river-basin-wild-again-2027/article71867560.ece",
+          "publishedIso": "2026-12-31T08:18:32+05:30",
+          "publishedLabel": "31 Dec, 8:18 AM IST"
         }
       ]
     },
     {
-      "id": "8313fd2d89db",
-      "title": "In climate crisis, an opportunity for India to take the lead",
+      "id": "1099a55bc348",
+      "title": "Parliament Winter Session ends: Lok Sabha sees 141% productivity, RS 119%",
       "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-31T04:43:07+05:30",
+      "publishedLabel": "31 Dec, 4:43 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/parliament-winter-session-2026-adjourned-bills-passed-11027642/",
+          "publishedIso": "2026-12-31T04:43:07+05:30",
+          "publishedLabel": "31 Dec, 4:43 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "efb0b730dcbb",
+      "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+      "deck": "According to data presented to the committee by the Indian Bureau of Mines (IBM), twelve states cumulatively detected 62,960 cases of illegal mining in fiscal year 2025-26",
       "paper": "GS-3",
       "topic": "Environment & Climate",
-      "tags": [
-        "Editorial"
-      ],
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-30T06:20:54+05:30",
-      "publishedLabel": "30 Dec, 6:20 AM IST",
+      "publishedIso": "2026-12-29T22:12:35+05:30",
+      "publishedLabel": "29 Dec, 10:12 PM IST",
       "score": 14,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/paris-agreement-10-years-india-climate-action-11026144/",
-          "publishedIso": "2026-12-30T06:20:54+05:30",
-          "publishedLabel": "30 Dec, 6:20 AM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Economy",
+          "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+          "publishedIso": "2026-12-29T22:12:35+05:30",
+          "publishedLabel": "29 Dec, 10:12 PM IST"
         }
       ]
     },
     {
-      "id": "fdab0eeed224",
-      "title": "Rajya Sabha clears GI Bill; producers get direct rights, permanent tags",
+      "id": "ad6aea2f00bc",
+      "title": "BJP received Rs 2,400 crore in donations in 2025-26: Election Commission report",
       "deck": null,
       "paper": "GS-2",
-      "topic": "Polity & Governance",
+      "topic": "Polity & Federalism",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-30T05:05:53+05:30",
-      "publishedLabel": "30 Dec, 5:05 AM IST",
-      "score": 14,
+      "publishedIso": "2026-12-31T02:57:47+05:30",
+      "publishedLabel": "31 Dec, 2:57 AM IST",
+      "score": 11,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "India",
-          "url": "https://indianexpress.com/article/india/gi-amendment-bill-2026-rajya-sabha-piyush-goyal-11026295/",
-          "publishedIso": "2026-12-30T05:05:53+05:30",
-          "publishedLabel": "30 Dec, 5:05 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "5f552c2f7dd4",
-      "title": "Rajya Sabha passes Bill to boost rail safety, provide legal framework for high-speed trains",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T05:33:18+05:30",
-      "publishedLabel": "29 Dec, 5:33 AM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/rajya-sabha-passes-bill-to-boost-rail-safety-provide-legal-framework-for-high-speed-trains-11024832/",
-          "publishedIso": "2026-12-29T05:33:18+05:30",
-          "publishedLabel": "29 Dec, 5:33 AM IST"
+          "url": "https://indianexpress.com/article/india/bjp-received-rs-2400-crore-in-donations-in-2025-26-election-commission-report-11027608/",
+          "publishedIso": "2026-12-31T02:57:47+05:30",
+          "publishedLabel": "31 Dec, 2:57 AM IST"
         }
       ]
     }
