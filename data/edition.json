@@ -1,9 +1,9 @@
 {
-  "editionLabel": "31 Dec 2026 · 11:55 AM IST",
-  "editionDate": "2026-12-31",
-  "generatedAt": "2026-12-31T11:55:24.683745+05:30",
-  "generated_at_ist": "31 Dec 2026, 11:55 AM IST",
-  "updatedTimeIst": "11:55 AM IST",
+  "editionLabel": "01 Jan 2027 · 1:18 AM IST",
+  "editionDate": "2027-01-01",
+  "generatedAt": "2027-01-01T01:18:21.983424+05:30",
+  "generated_at_ist": "01 Jan 2027, 01:18 AM IST",
+  "updatedTimeIst": "1:18 AM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -12,40 +12,40 @@
   ],
   "stats": {
     "total": 30,
-    "mustRead": 12,
-    "mergedDuplicates": 5,
+    "mustRead": 10,
+    "mergedDuplicates": 6,
     "withTheHindu": 18,
-    "withIndianExpress": 17,
+    "withIndianExpress": 18,
     "withDeck": 17,
-    "ieDirectResolved": 17,
-    "ieGnewsAttempted": 17,
+    "ieDirectResolved": 18,
+    "ieGnewsAttempted": 18,
     "byPaper": {
-      "GS-3": 15,
-      "GS-2": 15
+      "GS-3": 16,
+      "GS-2": 14
     }
   },
   "stories": [
     {
-      "id": "fa1d00216772",
-      "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
-      "deck": null,
+      "id": "371e0060eda7",
+      "title": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
+      "deck": "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets",
       "paper": "GS-3",
       "topic": "Economy & RBI",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T21:28:50+05:30",
-      "publishedLabel": "30 Dec, 9:28 PM IST",
-      "score": 24,
+      "publishedIso": "2026-12-30T19:02:14+05:30",
+      "publishedLabel": "30 Dec, 7:02 PM IST",
+      "score": 25,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "Business",
-          "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
-          "publishedIso": "2026-12-30T21:28:50+05:30",
-          "publishedLabel": "30 Dec, 9:28 PM IST"
+          "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
+          "publishedIso": "2026-12-30T19:02:14+05:30",
+          "publishedLabel": "30 Dec, 7:02 PM IST"
         },
         {
           "code": "IE",
@@ -92,38 +92,6 @@
       ]
     },
     {
-      "id": "57eac2142f80",
-      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
-      "deck": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-31T06:48:39+05:30",
-      "publishedLabel": "31 Dec, 6:48 AM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
-          "publishedIso": "2026-12-31T06:48:39+05:30",
-          "publishedLabel": "31 Dec, 6:48 AM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
-          "publishedIso": "2026-12-31T05:20:07+05:30",
-          "publishedLabel": "31 Dec, 5:20 AM IST"
-        }
-      ]
-    },
-    {
       "id": "20321b2976d0",
       "title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
       "deck": "India should not be seen as helping Hasina’s political agenda in Bangladesh",
@@ -153,6 +121,31 @@
           "url": "https://indianexpress.com/article/world/bangladesh-nationwide-security-operation-army-deployed-sheikh-hasina-failed-return-violence-11027225/",
           "publishedIso": "2026-12-30T20:24:16+05:30",
           "publishedLabel": "30 Dec, 8:24 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "9264ac78613b",
+      "title": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Judiciary & Constitution",
+      "tags": [
+        "Must-Read",
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-31T05:20:07+05:30",
+      "publishedLabel": "31 Dec, 5:20 AM IST",
+      "score": 16,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
+          "publishedIso": "2026-12-31T05:20:07+05:30",
+          "publishedLabel": "31 Dec, 5:20 AM IST"
         }
       ]
     },
@@ -207,6 +200,30 @@
       ]
     },
     {
+      "id": "6c10346fcfde",
+      "title": "China to proceed with Brahmaputra mega dam despite new concerns",
+      "deck": "Dubbed the ‘project of the century’ by Beijing, it has been included in China’s 15th Five-Year Plan for renewable energy; of concern to India is the impact it could have downstream, particularly in the aftermath of the recent devastating flash flood along the Nepal-China border",
+      "paper": "GS-3",
+      "topic": "Security & Defence",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T17:13:46+05:30",
+      "publishedLabel": "30 Dec, 5:13 PM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece",
+          "publishedIso": "2026-12-30T17:13:46+05:30",
+          "publishedLabel": "30 Dec, 5:13 PM IST"
+        }
+      ]
+    },
+    {
       "id": "caf8dca2033f",
       "title": "Govt to release GDP ‘back series’: Why recalculating old growth rates matters",
       "deck": null,
@@ -232,62 +249,14 @@
       ]
     },
     {
-      "id": "5fcbe0ec4f07",
-      "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
-      "deck": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T16:53:03+05:30",
-      "publishedLabel": "30 Dec, 4:53 PM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Sci-Tech",
-          "url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
-          "publishedIso": "2026-12-30T16:53:03+05:30",
-          "publishedLabel": "30 Dec, 4:53 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "8313fd2d89db",
-      "title": "In climate crisis, an opportunity for India to take the lead",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [
-        "Must-Read",
-        "Editorial"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T06:20:54+05:30",
-      "publishedLabel": "30 Dec, 6:20 AM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/paris-agreement-10-years-india-climate-action-11026144/",
-          "publishedIso": "2026-12-30T06:20:54+05:30",
-          "publishedLabel": "30 Dec, 6:20 AM IST"
-        }
-      ]
-    },
-    {
       "id": "fdab0eeed224",
       "title": "Rajya Sabha clears GI Bill; producers get direct rights, permanent tags",
       "deck": null,
       "paper": "GS-2",
       "topic": "Polity & Governance",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Prelims"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-30T05:05:53+05:30",
@@ -305,52 +274,34 @@
       ]
     },
     {
-      "id": "69d200f077e3",
-      "title": "Coming of age: on the three GST amendment Bills",
-      "deck": "The three amendment Bills help transform GST into what it was meant to be",
+      "id": "6be323a2008f",
+      "title": "Justice Sharma takes charge of Delimitation Commission; Congress calls exercise ‘pre-cooked’",
+      "deck": "Leader of the Opposition Rahul Gandhi said Narendra Modi and Amit Shah ‘already have the Delimitation Commission’s report ready’ and CEC Gyanesh Kumar ‘will implement a roadmap designed to ensure a BJP win’",
       "paper": "GS-2",
-      "topic": "Polity & Governance",
+      "topic": "Polity & Federalism",
       "tags": [
-        "Must-Read",
-        "Editorial"
+        "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T00:11:49+05:30",
-      "publishedLabel": "30 Dec, 12:11 AM IST",
-      "score": 13,
+      "publishedIso": "2026-12-31T21:37:24+05:30",
+      "publishedLabel": "31 Dec, 9:37 PM IST",
+      "score": 12,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
-          "publishedIso": "2026-12-30T00:11:49+05:30",
-          "publishedLabel": "30 Dec, 12:11 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "6ce980ccf58e",
-      "title": "Power cuts loom in Summer of ’27 as coal stocks fall, energy storage lags",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & Policy",
-      "tags": [
-        "Must-Read",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T07:45:35+05:30",
-      "publishedLabel": "30 Dec, 7:45 AM IST",
-      "score": 11,
-      "sources": [
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece",
+          "publishedIso": "2026-12-31T21:37:24+05:30",
+          "publishedLabel": "31 Dec, 9:37 PM IST"
+        },
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-economics/india-power-shortage-summer-2027-coal-stocks-energy-storage-11026099/",
-          "publishedIso": "2026-12-30T07:45:35+05:30",
-          "publishedLabel": "30 Dec, 7:45 AM IST"
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/justice-satish-chandra-sharma-takes-charge-as-chairman-of-delimitation-commission-cec-gyanesh-kumar-11028025/",
+          "publishedIso": "2026-12-31T12:44:45+05:30",
+          "publishedLabel": "31 Dec, 12:44 PM IST"
         }
       ]
     },
@@ -387,24 +338,32 @@
       ]
     },
     {
-      "id": "371e0060eda7",
-      "title": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
-      "deck": "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "id": "e4c49a564c5f",
+      "title": "Bangladesh police halt Islamist march toward Indian mission in Dhaka",
+      "deck": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
+      "paper": "GS-2",
+      "topic": "International Relations",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-30T19:02:14+05:30",
-      "publishedLabel": "30 Dec, 7:02 PM IST",
-      "score": 20,
+      "publishedIso": "2026-12-31T22:20:12+05:30",
+      "publishedLabel": "31 Dec, 10:20 PM IST",
+      "score": 11,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
-          "publishedIso": "2026-12-30T19:02:14+05:30",
-          "publishedLabel": "30 Dec, 7:02 PM IST"
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+          "publishedIso": "2026-12-31T22:20:12+05:30",
+          "publishedLabel": "31 Dec, 10:20 PM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/dhaka-bangladesh-police-halt-islami-andolan-march-indian-high-commission-sheikh-hasina-protest-11028587/",
+          "publishedIso": "2026-12-31T20:38:43+05:30",
+          "publishedLabel": "31 Dec, 8:38 PM IST"
         }
       ]
     },
@@ -431,6 +390,28 @@
       ]
     },
     {
+      "id": "fa1d00216772",
+      "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T21:28:50+05:30",
+      "publishedLabel": "30 Dec, 9:28 PM IST",
+      "score": 19,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
+          "publishedIso": "2026-12-30T21:28:50+05:30",
+          "publishedLabel": "30 Dec, 9:28 PM IST"
+        }
+      ]
+    },
+    {
       "id": "279715cec0e5",
       "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
       "deck": "The intrusion took place on December 24 and 25 and involved versions of Gemini 4 Hydrogen and Gemini 4 Carbon, according to a blog post by the company",
@@ -453,28 +434,6 @@
       ]
     },
     {
-      "id": "90f95d3903e6",
-      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
-      "deck": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-31T10:09:52+05:30",
-      "publishedLabel": "31 Dec, 10:09 AM IST",
-      "score": 18,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "National",
-          "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
-          "publishedIso": "2026-12-31T10:09:52+05:30",
-          "publishedLabel": "31 Dec, 10:09 AM IST"
-        }
-      ]
-    },
-    {
       "id": "4e32062316a5",
       "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
       "deck": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
@@ -482,8 +441,8 @@
       "topic": "Economy & RBI",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-30T09:38:52+05:30",
-      "publishedLabel": "30 Dec, 9:38 AM IST",
+      "publishedIso": "2026-12-30T21:21:24+05:30",
+      "publishedLabel": "30 Dec, 9:21 PM IST",
       "score": 18,
       "sources": [
         {
@@ -491,8 +450,8 @@
           "name": "The Hindu",
           "section": "Economy",
           "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
-          "publishedIso": "2026-12-30T09:38:52+05:30",
-          "publishedLabel": "30 Dec, 9:38 AM IST"
+          "publishedIso": "2026-12-30T21:21:24+05:30",
+          "publishedLabel": "30 Dec, 9:21 PM IST"
         }
       ]
     },
@@ -521,28 +480,6 @@
       ]
     },
     {
-      "id": "2bee4498bfe8",
-      "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
-      "deck": "Banks were also asked to implement guidelines issued through various advisories of the government and the Reserve Bank of India (RBI) to safeguard banking services from cyber attacks, the Finance Ministry said in a statement",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T06:11:04+05:30",
-      "publishedLabel": "29 Dec, 6:11 AM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
-          "publishedIso": "2026-12-29T06:11:04+05:30",
-          "publishedLabel": "29 Dec, 6:11 AM IST"
-        }
-      ]
-    },
-    {
       "id": "1d94de43a62d",
       "title": "Govt. expenditure on solar energy development rises while wind and hydro spends fall",
       "deck": "Solar capacity added between April and November in the current fiscal until November 30 has increased while that of wind and hydropower has declined.",
@@ -561,50 +498,6 @@
           "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
           "publishedIso": "2026-12-30T21:05:26+05:30",
           "publishedLabel": "30 Dec, 9:05 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "6c10346fcfde",
-      "title": "China to proceed with Brahmaputra mega dam despite new concerns",
-      "deck": "Dubbed the ‘project of the century’ by Beijing, it has been included in China’s 15th Five-Year Plan for renewable energy; of concern to India is the impact it could have downstream, particularly in the aftermath of the recent devastating flash flood along the Nepal-China border",
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T17:13:46+05:30",
-      "publishedLabel": "30 Dec, 5:13 PM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece",
-          "publishedIso": "2026-12-30T17:13:46+05:30",
-          "publishedLabel": "30 Dec, 5:13 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "202bfe9d5c9f",
-      "title": "China blames Taiwan for betraying its own interests over U.S. chip bill",
-      "deck": "Beijing has opposed the legislation that U.S. President Trump said he will allow to become law without his signature, saying that would disrupt the global semiconductor industry and warned it would take countermeasures ⁠if implemented",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T10:50:27+05:30",
-      "publishedLabel": "30 Dec, 10:50 AM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/article71871361.ece",
-          "publishedIso": "2026-12-30T10:50:27+05:30",
-          "publishedLabel": "30 Dec, 10:50 AM IST"
         }
       ]
     },
@@ -655,30 +548,6 @@
       ]
     },
     {
-      "id": "04f3380e0929",
-      "title": "Why Amritpal Singh was refused custody parole to attend Parliament, but Engineer Rashid was allowed",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T10:29:11+05:30",
-      "publishedLabel": "29 Dec, 10:29 AM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-law/amritpal-singh-custody-parole-engineer-rashid-parliament-explained-11025060/",
-          "publishedIso": "2026-12-29T10:29:11+05:30",
-          "publishedLabel": "29 Dec, 10:29 AM IST"
-        }
-      ]
-    },
-    {
       "id": "6c80d2e7ab3a",
       "title": "Four Indian sanctuaries under threat: the ground reality",
       "deck": "As India’s wildlife reserves face threats such as infrastructure and invasive species, Magazine looks at the ground reality at four of them",
@@ -686,8 +555,8 @@
       "topic": "Environment & Climate",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-31T08:18:32+05:30",
-      "publishedLabel": "31 Dec, 8:18 AM IST",
+      "publishedIso": "2026-12-31T13:19:19+05:30",
+      "publishedLabel": "31 Dec, 1:19 PM IST",
       "score": 14,
       "sources": [
         {
@@ -695,8 +564,8 @@
           "name": "The Hindu",
           "section": "Environment",
           "url": "https://www.thehindu.com/sci-tech/energy-and-environment/india-wildlife-sanctuaries-under-threat-shettihalli-kaziranga-sahyadri-melghat-pench-bor-lohit-river-basin-wild-again-2027/article71867560.ece",
-          "publishedIso": "2026-12-31T08:18:32+05:30",
-          "publishedLabel": "31 Dec, 8:18 AM IST"
+          "publishedIso": "2026-12-31T13:19:19+05:30",
+          "publishedLabel": "31 Dec, 1:19 PM IST"
         }
       ]
     },
@@ -723,6 +592,52 @@
       ]
     },
     {
+      "id": "5fcbe0ec4f07",
+      "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+      "deck": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T16:53:03+05:30",
+      "publishedLabel": "30 Dec, 4:53 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece",
+          "publishedIso": "2026-12-30T16:53:03+05:30",
+          "publishedLabel": "30 Dec, 4:53 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "8313fd2d89db",
+      "title": "In climate crisis, an opportunity for India to take the lead",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T06:20:54+05:30",
+      "publishedLabel": "30 Dec, 6:20 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/paris-agreement-10-years-india-climate-action-11026144/",
+          "publishedIso": "2026-12-30T06:20:54+05:30",
+          "publishedLabel": "30 Dec, 6:20 AM IST"
+        }
+      ]
+    },
+    {
       "id": "efb0b730dcbb",
       "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
       "deck": "According to data presented to the committee by the Indian Bureau of Mines (IBM), twelve states cumulatively detected 62,960 cases of illegal mining in fiscal year 2025-26",
@@ -745,24 +660,116 @@
       ]
     },
     {
-      "id": "ad6aea2f00bc",
-      "title": "BJP received Rs 2,400 crore in donations in 2025-26: Election Commission report",
-      "deck": null,
+      "id": "599368034f78",
+      "title": "Taken by storm: On Jammu and Kashmir and climate change",
+      "deck": "J&K should prepare for cascading risks due to climate change",
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-29T14:26:50+05:30",
+      "publishedLabel": "29 Dec, 2:26 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/taken-by-storm-on-jammu-and-kashmir-and-climate-change/article71865301.ece",
+          "publishedIso": "2026-12-29T14:26:50+05:30",
+          "publishedLabel": "29 Dec, 2:26 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "69d200f077e3",
+      "title": "Coming of age: on the three GST amendment Bills",
+      "deck": "The three amendment Bills help transform GST into what it was meant to be",
       "paper": "GS-2",
-      "topic": "Polity & Federalism",
+      "topic": "Polity & Governance",
+      "tags": [
+        "Editorial"
+      ],
+      "priority": "standard",
+      "publishedIso": "2026-12-30T00:11:49+05:30",
+      "publishedLabel": "30 Dec, 12:11 AM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
+          "publishedIso": "2026-12-30T00:11:49+05:30",
+          "publishedLabel": "30 Dec, 12:11 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "24c22b4bf749",
+      "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+      "deck": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+      "paper": "GS-2",
+      "topic": "International Relations",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-31T02:57:47+05:30",
-      "publishedLabel": "31 Dec, 2:57 AM IST",
+      "publishedIso": "2026-12-31T15:15:03+05:30",
+      "publishedLabel": "31 Dec, 3:15 PM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+          "publishedIso": "2026-12-31T15:15:03+05:30",
+          "publishedLabel": "31 Dec, 3:15 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "5aff447081af",
+      "title": "Cyberattacks put India’s banking system on edge as RBI flags emerging risks",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-31T21:52:22+05:30",
+      "publishedLabel": "31 Dec, 9:52 PM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Economy",
+          "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/",
+          "publishedIso": "2026-12-31T21:52:22+05:30",
+          "publishedLabel": "31 Dec, 9:52 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "bbbd15b79dc6",
+      "title": "‘We hardly have 19,000 employees…’: Why ISRO chief believes private participation is must",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-31T19:24:23+05:30",
+      "publishedLabel": "31 Dec, 7:24 PM IST",
       "score": 11,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "India",
-          "url": "https://indianexpress.com/article/india/bjp-received-rs-2400-crore-in-donations-in-2025-26-election-commission-report-11027608/",
-          "publishedIso": "2026-12-31T02:57:47+05:30",
-          "publishedLabel": "31 Dec, 2:57 AM IST"
+          "url": "https://indianexpress.com/article/india/isro-will-not-be-privatised-but-private-sector-vital-to-build-thousands-of-satellites-chief-v-narayanan-11028594/",
+          "publishedIso": "2026-12-31T19:24:23+05:30",
+          "publishedLabel": "31 Dec, 7:24 PM IST"
         }
       ]
     }
