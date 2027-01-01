@@ -1,9 +1,9 @@
 {
-  "editionLabel": "01 Jan 2027 · 1:18 AM IST",
+  "editionLabel": "01 Jan 2027 · 12:27 PM IST",
   "editionDate": "2027-01-01",
-  "generatedAt": "2027-01-01T01:18:21.983424+05:30",
-  "generated_at_ist": "01 Jan 2027, 01:18 AM IST",
-  "updatedTimeIst": "1:18 AM IST",
+  "generatedAt": "2027-01-01T12:27:26.864337+05:30",
+  "generated_at_ist": "01 Jan 2027, 12:27 PM IST",
+  "updatedTimeIst": "12:27 PM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -12,13 +12,13 @@
   ],
   "stats": {
     "total": 30,
-    "mustRead": 10,
-    "mergedDuplicates": 6,
+    "mustRead": 11,
+    "mergedDuplicates": 5,
     "withTheHindu": 18,
-    "withIndianExpress": 18,
+    "withIndianExpress": 17,
     "withDeck": 17,
-    "ieDirectResolved": 18,
-    "ieGnewsAttempted": 18,
+    "ieDirectResolved": 17,
+    "ieGnewsAttempted": 17,
     "byPaper": {
       "GS-3": 16,
       "GS-2": 14
@@ -32,7 +32,8 @@
       "paper": "GS-3",
       "topic": "Economy & RBI",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Prelims"
       ],
       "priority": "must-read",
       "publishedIso": "2026-12-30T19:02:14+05:30",
@@ -92,35 +93,26 @@
       ]
     },
     {
-      "id": "20321b2976d0",
-      "title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
-      "deck": "India should not be seen as helping Hasina’s political agenda in Bangladesh",
+      "id": "8f7bc539e0c5",
+      "title": "President gives assent to National Anti-Doping (Amendment) Bill; supply of PEDs criminalised",
+      "deck": "The Presidential assent came on Thursday (December 31, 2026), stated a Gazette notification by the central government",
       "paper": "GS-2",
-      "topic": "International Relations",
+      "topic": "Polity & Governance",
       "tags": [
-        "Must-Read",
-        "Editorial"
+        "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T00:12:25+05:30",
-      "publishedLabel": "30 Dec, 12:12 AM IST",
-      "score": 14,
+      "publishedIso": "2027-01-01T09:16:34+05:30",
+      "publishedLabel": "01 Jan, 9:16 AM IST",
+      "score": 19,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece",
-          "publishedIso": "2026-12-30T00:12:25+05:30",
-          "publishedLabel": "30 Dec, 12:12 AM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/bangladesh-nationwide-security-operation-army-deployed-sheikh-hasina-failed-return-violence-11027225/",
-          "publishedIso": "2026-12-30T20:24:16+05:30",
-          "publishedLabel": "30 Dec, 8:24 PM IST"
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece",
+          "publishedIso": "2027-01-01T09:16:34+05:30",
+          "publishedLabel": "01 Jan, 9:16 AM IST"
         }
       ]
     },
@@ -200,32 +192,8 @@
       ]
     },
     {
-      "id": "6c10346fcfde",
-      "title": "China to proceed with Brahmaputra mega dam despite new concerns",
-      "deck": "Dubbed the ‘project of the century’ by Beijing, it has been included in China’s 15th Five-Year Plan for renewable energy; of concern to India is the impact it could have downstream, particularly in the aftermath of the recent devastating flash flood along the Nepal-China border",
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T17:13:46+05:30",
-      "publishedLabel": "30 Dec, 5:13 PM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece",
-          "publishedIso": "2026-12-30T17:13:46+05:30",
-          "publishedLabel": "30 Dec, 5:13 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "caf8dca2033f",
-      "title": "Govt to release GDP ‘back series’: Why recalculating old growth rates matters",
+      "id": "c56854498811",
+      "title": "GDP back series: How, and why, growth data going back to 1950 was revised",
       "deck": null,
       "paper": "GS-3",
       "topic": "Economy & RBI",
@@ -234,24 +202,49 @@
         "Explained"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-29T16:25:25+05:30",
-      "publishedLabel": "29 Dec, 4:25 PM IST",
+      "publishedIso": "2027-01-01T06:07:02+05:30",
+      "publishedLabel": "01 Jan, 6:07 AM IST",
       "score": 15,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
           "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-economics/what-is-gdp-back-series-india-gdp-growth-data-11025527/",
-          "publishedIso": "2026-12-29T16:25:25+05:30",
-          "publishedLabel": "29 Dec, 4:25 PM IST"
+          "url": "https://indianexpress.com/article/explained/explained-economics/india-gdp-back-series-historical-growth-data-1950-revision-explained-11028669/",
+          "publishedIso": "2027-01-01T06:07:02+05:30",
+          "publishedLabel": "01 Jan, 6:07 AM IST"
         }
       ]
     },
     {
-      "id": "fdab0eeed224",
-      "title": "Rajya Sabha clears GI Bill; producers get direct rights, permanent tags",
-      "deck": null,
+      "id": "1be5be744c20",
+      "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+      "deck": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Must-Read",
+        "Prelims"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2027-01-01T11:41:55+05:30",
+      "publishedLabel": "01 Jan, 11:41 AM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+          "publishedIso": "2027-01-01T11:41:55+05:30",
+          "publishedLabel": "01 Jan, 11:41 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "ac6f26c4f4df",
+      "title": "Railways (Amendment) Act gets presidential assent",
+      "deck": "The law provides a legal framework for construction, operation, maintenance, financing, safety and dispute resolution of high-speed railway systems and punishment for damaging railway property",
       "paper": "GS-2",
       "topic": "Polity & Governance",
       "tags": [
@@ -259,94 +252,139 @@
         "Prelims"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T05:05:53+05:30",
-      "publishedLabel": "30 Dec, 5:05 AM IST",
+      "publishedIso": "2027-01-01T10:15:49+05:30",
+      "publishedLabel": "01 Jan, 10:15 AM IST",
       "score": 14,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/gi-amendment-bill-2026-rajya-sabha-piyush-goyal-11026295/",
-          "publishedIso": "2026-12-30T05:05:53+05:30",
-          "publishedLabel": "30 Dec, 5:05 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "6be323a2008f",
-      "title": "Justice Sharma takes charge of Delimitation Commission; Congress calls exercise ‘pre-cooked’",
-      "deck": "Leader of the Opposition Rahul Gandhi said Narendra Modi and Amit Shah ‘already have the Delimitation Commission’s report ready’ and CEC Gyanesh Kumar ‘will implement a roadmap designed to ensure a BJP win’",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-31T21:37:24+05:30",
-      "publishedLabel": "31 Dec, 9:37 PM IST",
-      "score": 12,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "National",
-          "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece",
-          "publishedIso": "2026-12-31T21:37:24+05:30",
-          "publishedLabel": "31 Dec, 9:37 PM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/justice-satish-chandra-sharma-takes-charge-as-chairman-of-delimitation-commission-cec-gyanesh-kumar-11028025/",
-          "publishedIso": "2026-12-31T12:44:45+05:30",
-          "publishedLabel": "31 Dec, 12:44 PM IST"
+          "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece",
+          "publishedIso": "2027-01-01T10:15:49+05:30",
+          "publishedLabel": "01 Jan, 10:15 AM IST"
         }
       ]
     },
     {
-      "id": "feba2eef6b5b",
-      "title": "Trump strikes Cuba, can Congress tame him?",
-      "deck": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States’ interests both at home and abroad and in furtherance of the United States’ national security.”",
+      "id": "157443dc57a2",
+      "title": "A test of transparency: on the Delimitation Commission",
+      "deck": "Delimitation Commission must adopt a participative approach",
       "paper": "GS-2",
-      "topic": "International Relations",
+      "topic": "Polity & Federalism",
       "tags": [
+        "Must-Read",
         "Editorial"
       ],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T06:00:41+05:30",
-      "publishedLabel": "30 Dec, 6:00 AM IST",
-      "score": 12,
+      "priority": "must-read",
+      "publishedIso": "2027-01-01T00:17:11+05:30",
+      "publishedLabel": "01 Jan, 12:17 AM IST",
+      "score": 10,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
+          "code": "TH",
+          "name": "The Hindu",
           "section": "Editorial",
-          "url": "https://indianexpress.com/article/opinion/editorials/us-strikes-cuba-sovereignty-donald-trump-11026118/",
-          "publishedIso": "2026-12-30T06:00:41+05:30",
-          "publishedLabel": "30 Dec, 6:00 AM IST"
-        },
+          "url": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece",
+          "publishedIso": "2027-01-01T00:17:11+05:30",
+          "publishedLabel": "01 Jan, 12:17 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "b1310fd5364c",
+      "title": "Medical education expanding, MBBS seats rise from 51,000 to 1.41 lakh in 12 years: Nadda",
+      "deck": "The Union Health Minister told the Rajya Sabha that only about 200 of 1.41 lakh seats were vacant, as Minister of State Anupriya Patel said full immunisation coverage had risen to 98%",
+      "paper": "GS-2",
+      "topic": "Social Justice & Welfare",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T10:10:29+05:30",
+      "publishedLabel": "30 Dec, 10:10 AM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Sci-Tech",
+          "url": "https://www.thehindu.com/news/national/medical-education-expanding-mbbs-seats-rise-from-51000-to-141-lakh-in-12-years-nadda/article71868301.ece",
+          "publishedIso": "2026-12-30T10:10:29+05:30",
+          "publishedLabel": "30 Dec, 10:10 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "8e5836422bf3",
+      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "deck": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T10:53:16+05:30",
+      "publishedLabel": "01 Jan, 10:53 AM IST",
+      "score": 14,
+      "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "International",
-          "url": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
-          "publishedIso": "2026-12-31T07:18:08+05:30",
-          "publishedLabel": "31 Dec, 7:18 AM IST"
+          "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+          "publishedIso": "2027-01-01T10:53:16+05:30",
+          "publishedLabel": "01 Jan, 10:53 AM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/us-canada-trade-war-trump-hit-35-percent-tariff-hike-latest-11028884/",
+          "publishedIso": "2027-01-01T06:27:16+05:30",
+          "publishedLabel": "01 Jan, 6:27 AM IST"
         }
       ]
     },
     {
-      "id": "e4c49a564c5f",
-      "title": "Bangladesh police halt Islamist march toward Indian mission in Dhaka",
+      "id": "9aad8179c7a0",
+      "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+      "deck": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T08:46:11+05:30",
+      "publishedLabel": "01 Jan, 8:46 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+          "publishedIso": "2027-01-01T08:46:11+05:30",
+          "publishedLabel": "01 Jan, 8:46 AM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/bangladesh-nationwide-security-operation-army-deployed-sheikh-hasina-failed-return-violence-11027225/",
+          "publishedIso": "2026-12-30T20:24:16+05:30",
+          "publishedLabel": "30 Dec, 8:24 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "0cfae10559bb",
+      "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
       "deck": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
       "paper": "GS-2",
       "topic": "International Relations",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-31T22:20:12+05:30",
-      "publishedLabel": "31 Dec, 10:20 PM IST",
+      "publishedIso": "2027-01-01T08:37:38+05:30",
+      "publishedLabel": "01 Jan, 8:37 AM IST",
       "score": 11,
       "sources": [
         {
@@ -354,8 +392,8 @@
           "name": "The Hindu",
           "section": "International",
           "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
-          "publishedIso": "2026-12-31T22:20:12+05:30",
-          "publishedLabel": "31 Dec, 10:20 PM IST"
+          "publishedIso": "2027-01-01T08:37:38+05:30",
+          "publishedLabel": "01 Jan, 8:37 AM IST"
         },
         {
           "code": "IE",
@@ -368,34 +406,14 @@
       ]
     },
     {
-      "id": "b88269c217c5",
-      "title": "Parliament passes Railways (Amendment) Bill, Minister Ashwini Vaishnaw rejects privatisation concern",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T05:15:11+05:30",
-      "publishedLabel": "30 Dec, 5:15 AM IST",
-      "score": 20,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/railways-amendment-bill-2026-lok-sabha-passed-ashwini-vaishnaw-11026276/",
-          "publishedIso": "2026-12-30T05:15:11+05:30",
-          "publishedLabel": "30 Dec, 5:15 AM IST"
-        }
-      ]
-    },
-    {
       "id": "fa1d00216772",
       "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
       "deck": null,
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "standard",
       "publishedIso": "2026-12-30T21:28:50+05:30",
       "publishedLabel": "30 Dec, 9:28 PM IST",
@@ -412,34 +430,14 @@
       ]
     },
     {
-      "id": "279715cec0e5",
-      "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
-      "deck": "The intrusion took place on December 24 and 25 and involved versions of Gemini 4 Hydrogen and Gemini 4 Carbon, according to a blog post by the company",
-      "paper": "GS-3",
-      "topic": "Science & Tech",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T04:52:23+05:30",
-      "publishedLabel": "30 Dec, 4:52 AM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Sci-Tech",
-          "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
-          "publishedIso": "2026-12-30T04:52:23+05:30",
-          "publishedLabel": "30 Dec, 4:52 AM IST"
-        }
-      ]
-    },
-    {
       "id": "4e32062316a5",
       "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
       "deck": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "standard",
       "publishedIso": "2026-12-30T21:21:24+05:30",
       "publishedLabel": "30 Dec, 9:21 PM IST",
@@ -456,26 +454,24 @@
       ]
     },
     {
-      "id": "63ab1e3d240b",
-      "title": "How the Czech Republic could boost India’s defence manufacturing push",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Security & Defence",
-      "tags": [
-        "Explained"
-      ],
+      "id": "fce863394286",
+      "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
+      "deck": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-29T16:36:25+05:30",
-      "publishedLabel": "29 Dec, 4:36 PM IST",
-      "score": 16,
+      "publishedIso": "2027-01-01T08:04:27+05:30",
+      "publishedLabel": "01 Jan, 8:04 AM IST",
+      "score": 15,
       "sources": [
         {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-global/czech-republic-india-defence-manufacturing-push-11025594/",
-          "publishedIso": "2026-12-29T16:36:25+05:30",
-          "publishedLabel": "29 Dec, 4:36 PM IST"
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
+          "publishedIso": "2027-01-01T08:04:27+05:30",
+          "publishedLabel": "01 Jan, 8:04 AM IST"
         }
       ]
     },
@@ -526,24 +522,26 @@
       ]
     },
     {
-      "id": "737ab8595d6c",
-      "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
-      "deck": "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit growth, pushing banks to increasingly rely on certificates of deposit (CDs) to bridge the funding gap.",
+      "id": "136dec0ddd04",
+      "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+      "deck": "A key highlight is the revamped customer liability framework under the Responsible Business Conduct Third Amendment Directions, 2026",
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-29T15:45:38+05:30",
-      "publishedLabel": "29 Dec, 3:45 PM IST",
-      "score": 15,
+      "publishedIso": "2027-01-01T01:51:38+05:30",
+      "publishedLabel": "01 Jan, 1:51 AM IST",
+      "score": 14,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
           "section": "Economy",
-          "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
-          "publishedIso": "2026-12-29T15:45:38+05:30",
-          "publishedLabel": "29 Dec, 3:45 PM IST"
+          "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+          "publishedIso": "2027-01-01T01:51:38+05:30",
+          "publishedLabel": "01 Jan, 1:51 AM IST"
         }
       ]
     },
@@ -553,7 +551,9 @@
       "deck": "As India’s wildlife reserves face threats such as infrastructure and invasive species, Magazine looks at the ground reality at four of them",
       "paper": "GS-3",
       "topic": "Environment & Climate",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "standard",
       "publishedIso": "2026-12-31T13:19:19+05:30",
       "publishedLabel": "31 Dec, 1:19 PM IST",
@@ -597,7 +597,9 @@
       "deck": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
       "paper": "GS-3",
       "topic": "Science & Tech",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "standard",
       "publishedIso": "2026-12-30T16:53:03+05:30",
       "publishedLabel": "30 Dec, 4:53 PM IST",
@@ -614,131 +616,65 @@
       ]
     },
     {
-      "id": "8313fd2d89db",
-      "title": "In climate crisis, an opportunity for India to take the lead",
-      "deck": null,
+      "id": "649fac55ee35",
+      "title": "RBI imposes fine on Belagavi DCC Bank, cites director-related loans, real estate project",
+      "deck": "The penalty underscores the regulator’s continuing scrutiny of co-operative banks’ compliance with statutory lending norms, particularly those relating to loans to directors and exposure to the commercial real estate sector",
       "paper": "GS-3",
-      "topic": "Environment & Climate",
+      "topic": "Economy & RBI",
       "tags": [
-        "Editorial"
+        "Prelims"
       ],
       "priority": "standard",
-      "publishedIso": "2026-12-30T06:20:54+05:30",
-      "publishedLabel": "30 Dec, 6:20 AM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/paris-agreement-10-years-india-climate-action-11026144/",
-          "publishedIso": "2026-12-30T06:20:54+05:30",
-          "publishedLabel": "30 Dec, 6:20 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "efb0b730dcbb",
-      "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
-      "deck": "According to data presented to the committee by the Indian Bureau of Mines (IBM), twelve states cumulatively detected 62,960 cases of illegal mining in fiscal year 2025-26",
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T22:12:35+05:30",
-      "publishedLabel": "29 Dec, 10:12 PM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-          "publishedIso": "2026-12-29T22:12:35+05:30",
-          "publishedLabel": "29 Dec, 10:12 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "599368034f78",
-      "title": "Taken by storm: On Jammu and Kashmir and climate change",
-      "deck": "J&K should prepare for cascading risks due to climate change",
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-29T14:26:50+05:30",
-      "publishedLabel": "29 Dec, 2:26 PM IST",
-      "score": 14,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/taken-by-storm-on-jammu-and-kashmir-and-climate-change/article71865301.ece",
-          "publishedIso": "2026-12-29T14:26:50+05:30",
-          "publishedLabel": "29 Dec, 2:26 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "69d200f077e3",
-      "title": "Coming of age: on the three GST amendment Bills",
-      "deck": "The three amendment Bills help transform GST into what it was meant to be",
-      "paper": "GS-2",
-      "topic": "Polity & Governance",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T00:11:49+05:30",
-      "publishedLabel": "30 Dec, 12:11 AM IST",
+      "publishedIso": "2027-01-01T10:27:40+05:30",
+      "publishedLabel": "01 Jan, 10:27 AM IST",
       "score": 13,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece",
-          "publishedIso": "2026-12-30T00:11:49+05:30",
-          "publishedLabel": "30 Dec, 12:11 AM IST"
+          "section": "National",
+          "url": "https://www.thehindu.com/news/national/karnataka/rbi-imposes-fine-on-belagavi-dcc-bank-cites-director-related-loans-real-estate-project/article71876951.ece",
+          "publishedIso": "2027-01-01T10:27:40+05:30",
+          "publishedLabel": "01 Jan, 10:27 AM IST"
         }
       ]
     },
     {
-      "id": "24c22b4bf749",
-      "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
-      "deck": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-31T15:15:03+05:30",
-      "publishedLabel": "31 Dec, 3:15 PM IST",
-      "score": 12,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
-          "publishedIso": "2026-12-31T15:15:03+05:30",
-          "publishedLabel": "31 Dec, 3:15 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "5aff447081af",
-      "title": "Cyberattacks put India’s banking system on edge as RBI flags emerging risks",
+      "id": "0080f0b7bc88",
+      "title": "Amid rising cyberattacks, why banks might opt for cyber insurance in 2027",
       "deck": null,
       "paper": "GS-3",
       "topic": "Economy & RBI",
-      "tags": [],
+      "tags": [
+        "Explained"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-31T21:52:22+05:30",
-      "publishedLabel": "31 Dec, 9:52 PM IST",
+      "publishedIso": "2027-01-01T06:46:44+05:30",
+      "publishedLabel": "01 Jan, 6:46 AM IST",
+      "score": 12,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-economics/cyber-insurance-banks-bfsi-coverage-premiums-cyberattacks-ai-11028644/",
+          "publishedIso": "2027-01-01T06:46:44+05:30",
+          "publishedLabel": "01 Jan, 6:46 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "62f6034eab23",
+      "title": "Tech issues put India’s banking system on edge as RBI flags emerging risks",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [
+        "Prelims"
+      ],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T11:08:39+05:30",
+      "publishedLabel": "01 Jan, 11:08 AM IST",
       "score": 11,
       "sources": [
         {
@@ -746,8 +682,54 @@
           "name": "The Indian Express",
           "section": "Economy",
           "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/",
-          "publishedIso": "2026-12-31T21:52:22+05:30",
-          "publishedLabel": "31 Dec, 9:52 PM IST"
+          "publishedIso": "2027-01-01T11:08:39+05:30",
+          "publishedLabel": "01 Jan, 11:08 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "92d3800b9c33",
+      "title": "Government reviews export incentive schemes to address fiscal, compliance flaws",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T07:50:06+05:30",
+      "publishedLabel": "01 Jan, 7:50 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Economy",
+          "url": "https://indianexpress.com/article/business/government-export-incentive-schemes-fiscal-compliance-flaws-11029046/",
+          "publishedIso": "2027-01-01T07:50:06+05:30",
+          "publishedLabel": "01 Jan, 7:50 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "0d510d3c2047",
+      "title": "Google Gemini hack: What happens when AI companies lose control of their most powerful models?",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T05:55:25+05:30",
+      "publishedLabel": "01 Jan, 5:55 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-ai/google-gemini-hack-ai-model-weights-security-explained-11028658/",
+          "publishedIso": "2027-01-01T05:55:25+05:30",
+          "publishedLabel": "01 Jan, 5:55 AM IST"
         }
       ]
     },
@@ -757,7 +739,9 @@
       "deck": null,
       "paper": "GS-3",
       "topic": "Science & Tech",
-      "tags": [],
+      "tags": [
+        "Prelims"
+      ],
       "priority": "standard",
       "publishedIso": "2026-12-31T19:24:23+05:30",
       "publishedLabel": "31 Dec, 7:24 PM IST",
@@ -770,6 +754,28 @@
           "url": "https://indianexpress.com/article/india/isro-will-not-be-privatised-but-private-sector-vital-to-build-thousands-of-satellites-chief-v-narayanan-11028594/",
           "publishedIso": "2026-12-31T19:24:23+05:30",
           "publishedLabel": "31 Dec, 7:24 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "8020bda506a2",
+      "title": "Telangana Assembly adopts resolution against delimitation: ‘Southern states will face injustice’",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2026-12-31T04:56:00+05:30",
+      "publishedLabel": "31 Dec, 4:56 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/telangana-assembly-resolution-delimitation-act-revanth-reddy-107th-amendment-11026775/",
+          "publishedIso": "2026-12-31T04:56:00+05:30",
+          "publishedLabel": "31 Dec, 4:56 AM IST"
         }
       ]
     }
