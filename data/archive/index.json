@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-02T01:18:53.869388+05:30",
+  "updatedAt": "2027-01-02T11:51:20.676371+05:30",
   "retentionDays": 14,
   "dates": [
     {
       "date": "2027-01-02",
       "label": "02 Jan 2027",
-      "editionLabel": "02 Jan 2027 · 1:18 AM IST",
+      "editionLabel": "02 Jan 2027 · 11:51 AM IST",
       "total": 30,
       "mustRead": 10,
       "triage_mode": "ai",
-      "generated_at_ist": "02 Jan 2027, 01:18 AM IST"
+      "generated_at_ist": "02 Jan 2027, 11:51 AM IST"
     },
     {
       "date": "2027-01-01",

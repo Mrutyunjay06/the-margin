@@ -1,9 +1,9 @@
 {
-  "editionLabel": "02 Jan 2027 · 1:18 AM IST",
+  "editionLabel": "02 Jan 2027 · 11:51 AM IST",
   "editionDate": "2027-01-02",
-  "generatedAt": "2027-01-02T01:18:53.869388+05:30",
-  "generated_at_ist": "02 Jan 2027, 01:18 AM IST",
-  "updatedTimeIst": "1:18 AM IST",
+  "generatedAt": "2027-01-02T11:51:20.676371+05:30",
+  "generated_at_ist": "02 Jan 2027, 11:51 AM IST",
+  "updatedTimeIst": "11:51 AM IST",
   "triage_mode": "ai",
   "triage_model": "gemini-3.5-flash-lite",
   "sources": [
@@ -13,138 +13,65 @@
   "stats": {
     "total": 30,
     "mustRead": 10,
-    "mergedDuplicates": 7,
-    "withTheHindu": 19,
-    "withIndianExpress": 18,
-    "withDeck": 18,
-    "ieDirectResolved": 18,
-    "ieGnewsAttempted": 18,
+    "mergedDuplicates": 4,
+    "withTheHindu": 17,
+    "withIndianExpress": 17,
+    "withDeck": 17,
+    "ieDirectResolved": 17,
+    "ieGnewsAttempted": 17,
     "byPaper": {
-      "GS-3": 20,
-      "GS-2": 10
+      "GS-2": 10,
+      "GS-3": 20
     }
   },
   "stories": [
     {
-      "id": "371e0060eda7",
-      "title": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
-      "deck": "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "id": "aa4b254e47ba",
+      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "deck": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European markets? What happened during the Rajya Sabha debate? What happens next?",
+      "paper": "GS-2",
+      "topic": "Polity & Governance",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Explained"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T19:02:14+05:30",
-      "publishedLabel": "30 Dec, 7:02 PM IST",
-      "score": 25,
+      "publishedIso": "2027-01-02T10:37:30+05:30",
+      "publishedLabel": "02 Jan, 10:37 AM IST",
+      "score": 21,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
-          "publishedIso": "2026-12-30T19:02:14+05:30",
-          "publishedLabel": "30 Dec, 7:02 PM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Economy",
-          "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/",
-          "publishedIso": "2026-12-31T21:52:22+05:30",
-          "publishedLabel": "31 Dec, 9:52 PM IST"
+          "section": "National",
+          "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+          "publishedIso": "2027-01-02T10:37:30+05:30",
+          "publishedLabel": "02 Jan, 10:37 AM IST"
         }
       ]
     },
     {
-      "id": "9264ac78613b",
-      "title": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
-      "deck": "Delimitation Commission must adopt a participative approach",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
+      "id": "014f7f218778",
+      "title": "Tracking change and growth through a new GDP series",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
       "tags": [
         "Must-Read",
         "Editorial"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-31T05:20:07+05:30",
-      "publishedLabel": "31 Dec, 5:20 AM IST",
-      "score": 21,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
-          "publishedIso": "2026-12-31T05:20:07+05:30",
-          "publishedLabel": "31 Dec, 5:20 AM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece",
-          "publishedIso": "2027-01-01T00:17:11+05:30",
-          "publishedLabel": "01 Jan, 12:17 AM IST"
-        }
-      ]
-    },
-    {
-      "id": "78cb1becb95b",
-      "title": "Sine die, Private Members’ Bills, and more: All that happened in Parliament’s winter session",
-      "deck": "Important Bills should not be pushed through without deliberation",
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Must-Read",
-        "Editorial",
-        "Explained"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2026-12-30T17:41:24+05:30",
-      "publishedLabel": "30 Dec, 5:41 PM IST",
-      "score": 20,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-politics/parliament-winter-session-adjournment-sine-die-terms-bills-passed-11027120/",
-          "publishedIso": "2026-12-30T17:41:24+05:30",
-          "publishedLabel": "30 Dec, 5:41 PM IST"
-        },
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Editorial",
-          "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece",
-          "publishedIso": "2026-12-30T23:58:34+05:30",
-          "publishedLabel": "30 Dec, 11:58 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "10b81e44ab95",
-      "title": "255 iron and steel plants get emission targets; 745 firms under carbon market",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Environment & Climate",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
-      "publishedIso": "2027-01-01T15:48:14+05:30",
-      "publishedLabel": "01 Jan, 3:48 PM IST",
+      "publishedIso": "2027-01-02T07:00:04+05:30",
+      "publishedLabel": "02 Jan, 7:00 AM IST",
       "score": 15,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/india-binding-carbon-targets-255-steel-plants-ccts-11029538/",
-          "publishedIso": "2027-01-01T15:48:14+05:30",
-          "publishedLabel": "01 Jan, 3:48 PM IST"
+          "section": "Editorial",
+          "url": "https://indianexpress.com/article/opinion/editorials/tracking-change-and-growth-through-a-new-gdp-series-11029981/",
+          "publishedIso": "2027-01-02T07:00:04+05:30",
+          "publishedLabel": "02 Jan, 7:00 AM IST"
         }
       ]
     },
@@ -174,50 +101,100 @@
       ]
     },
     {
-      "id": "93c3c8e9f609",
-      "title": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
-      "deck": "While some tax experts said that revenue from imports outpacing domestic revenue was a concern, others said that domestic revenue itself showcases economic strength",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
+      "id": "b89ce56dbec2",
+      "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; IRGC says attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
+      "deck": "Iran to strike U.S., Israeli interests across region and beyond, says security chief Mohsen Rezaei; Iran calls for emergency UN security council meeting",
+      "paper": "GS-2",
+      "topic": "International Relations",
       "tags": [
         "Must-Read"
       ],
       "priority": "must-read",
-      "publishedIso": "2027-01-01T17:33:00+05:30",
-      "publishedLabel": "01 Jan, 5:33 PM IST",
+      "publishedIso": "2027-01-02T10:27:01+05:30",
+      "publishedLabel": "02 Jan, 10:27 AM IST",
       "score": 14,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
-          "publishedIso": "2027-01-01T17:33:00+05:30",
-          "publishedLabel": "01 Jan, 5:33 PM IST"
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+          "publishedIso": "2027-01-02T10:27:01+05:30",
+          "publishedLabel": "02 Jan, 10:27 AM IST"
         }
       ]
     },
     {
-      "id": "f3ae2affe398",
-      "title": "Global coastal cities could face multiple climate extremes together by 2100: Study",
-      "deck": "‘Cities have long been vulnerable to extreme weather events, but our results show that in the next few decades they will be where several climate extremes converge at once,’ says lead researcher Timon McPhearson, a professor in New York University’s department of environmental studies",
+      "id": "a2c949293264",
+      "title": "AI advances spur faster shift to quantum-safe encryption; India to drop P-256 from Jan 1",
+      "deck": "Three types need immediate action; India’s December 8 order bars P-256 keys in new digital signature certificates",
       "paper": "GS-3",
-      "topic": "Environment & Climate",
+      "topic": "Science & Tech",
       "tags": [
-        "Must-Read"
+        "Must-Read",
+        "Prelims"
       ],
       "priority": "must-read",
-      "publishedIso": "2026-12-30T15:02:06+05:30",
-      "publishedLabel": "30 Dec, 3:02 PM IST",
-      "score": 12,
+      "publishedIso": "2027-01-01T16:38:05+05:30",
+      "publishedLabel": "01 Jan, 4:38 PM IST",
+      "score": 13,
       "sources": [
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "Environment",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/global-coastal-cities-could-face-multiple-climate-extremes-together-by-2100-study/article71872048.ece",
-          "publishedIso": "2026-12-30T15:02:06+05:30",
-          "publishedLabel": "30 Dec, 3:02 PM IST"
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/Industry/ai-advances-spur-faster-shift-to-quantum-safe-encryption-india-to-drop-p-256-from-jan-1/article71876401.ece",
+          "publishedIso": "2027-01-01T16:38:05+05:30",
+          "publishedLabel": "01 Jan, 4:38 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "ed45aff46a18",
+      "title": "Chill and fog: On the winter session of Parliament",
+      "deck": "Important Bills should not be pushed through without deliberation",
+      "paper": "GS-2",
+      "topic": "Polity & Federalism",
+      "tags": [
+        "Must-Read",
+        "Editorial"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2026-12-30T23:58:34+05:30",
+      "publishedLabel": "30 Dec, 11:58 PM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Editorial",
+          "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece",
+          "publishedIso": "2026-12-30T23:58:34+05:30",
+          "publishedLabel": "30 Dec, 11:58 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "743f52dee4e3",
+      "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+      "deck": "There is a ‘50-50, maybe 70-30’ chance two top Iranian officials, including the Supreme Leader, were killed, says Trump",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2027-01-02T09:40:05+05:30",
+      "publishedLabel": "02 Jan, 9:40 AM IST",
+      "score": 10,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+          "publishedIso": "2027-01-02T09:40:05+05:30",
+          "publishedLabel": "02 Jan, 9:40 AM IST"
         }
       ]
     },
@@ -280,10 +257,42 @@
         {
           "code": "TH",
           "name": "The Hindu",
-          "section": "International",
+          "section": "Sci-Tech",
           "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
           "publishedIso": "2026-12-31T15:15:03+05:30",
           "publishedLabel": "31 Dec, 3:15 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "e5bfb1c61c6d",
+      "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "deck": "The fresh conflict, triggered after U.S. and Israel’s renewed strikes on Iran, has posed critical questions on the Iran’s new Supreme Leader Mojtaba Khamenei",
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Must-Read"
+      ],
+      "priority": "must-read",
+      "publishedIso": "2027-01-02T09:19:48+05:30",
+      "publishedLabel": "02 Jan, 9:19 AM IST",
+      "score": 15,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "International",
+          "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
+          "publishedIso": "2027-01-02T09:19:48+05:30",
+          "publishedLabel": "02 Jan, 9:19 AM IST"
+        },
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "World",
+          "url": "https://indianexpress.com/article/world/us-israel-iran-strike-supreme-leader-mojtaba-khamenei-assssination-attack-latest-11030129/",
+          "publishedIso": "2027-01-02T07:17:25+05:30",
+          "publishedLabel": "02 Jan, 7:17 AM IST"
         }
       ]
     },
@@ -293,10 +302,8 @@
       "deck": "Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country",
       "paper": "GS-2",
       "topic": "International Relations",
-      "tags": [
-        "Must-Read"
-      ],
-      "priority": "must-read",
+      "tags": [],
+      "priority": "standard",
       "publishedIso": "2027-01-01T22:23:02+05:30",
       "publishedLabel": "01 Jan, 10:23 PM IST",
       "score": 11,
@@ -316,36 +323,6 @@
           "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-new-year-greetings-narendra-modi-2027-india-ties-reset-sheikh-hasina-11029608/0/",
           "publishedIso": "2027-01-01T17:16:58+05:30",
           "publishedLabel": "01 Jan, 5:16 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "0cfae10559bb",
-      "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
-      "deck": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
-      "paper": "GS-2",
-      "topic": "International Relations",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2027-01-01T08:37:38+05:30",
-      "publishedLabel": "01 Jan, 8:37 AM IST",
-      "score": 11,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
-          "publishedIso": "2027-01-01T08:37:38+05:30",
-          "publishedLabel": "01 Jan, 8:37 AM IST"
-        },
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "World",
-          "url": "https://indianexpress.com/article/world/dhaka-bangladesh-police-halt-islami-andolan-march-indian-high-commission-sheikh-hasina-protest-11028587/",
-          "publishedIso": "2026-12-31T20:38:43+05:30",
-          "publishedLabel": "31 Dec, 8:38 PM IST"
         }
       ]
     },
@@ -396,50 +373,6 @@
       ]
     },
     {
-      "id": "fa1d00216772",
-      "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
-      "deck": null,
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T21:28:50+05:30",
-      "publishedLabel": "30 Dec, 9:28 PM IST",
-      "score": 19,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Business",
-          "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
-          "publishedIso": "2026-12-30T21:28:50+05:30",
-          "publishedLabel": "30 Dec, 9:28 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "4e32062316a5",
-      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
-      "deck": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T21:21:24+05:30",
-      "publishedLabel": "30 Dec, 9:21 PM IST",
-      "score": 18,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
-          "publishedIso": "2026-12-30T21:21:24+05:30",
-          "publishedLabel": "30 Dec, 9:21 PM IST"
-        }
-      ]
-    },
-    {
       "id": "087609eddb46",
       "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80%",
       "deck": null,
@@ -462,48 +395,24 @@
       ]
     },
     {
-      "id": "ea56b56c8b78",
-      "title": "Iran to host regional summit as U.S. weighs new attacks",
-      "deck": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
-      "paper": "GS-2",
-      "topic": "International Relations",
+      "id": "10b81e44ab95",
+      "title": "255 iron and steel plants get emission targets; 745 firms under carbon market",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Environment & Climate",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2027-01-01T15:24:04+05:30",
-      "publishedLabel": "01 Jan, 3:24 PM IST",
-      "score": 16,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "International",
-          "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
-          "publishedIso": "2027-01-01T15:24:04+05:30",
-          "publishedLabel": "01 Jan, 3:24 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "32622de149f6",
-      "title": "Can J&K’s Lieutenant-Governor make rules without the President’s authorisation? What the law says",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Explained"
-      ],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T15:34:56+05:30",
-      "publishedLabel": "30 Dec, 3:34 PM IST",
-      "score": 16,
+      "publishedIso": "2027-01-01T15:48:14+05:30",
+      "publishedLabel": "01 Jan, 3:48 PM IST",
+      "score": 15,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "Explained",
-          "url": "https://indianexpress.com/article/explained/explained-law/j-k-lg-powers-president-authorisation-high-court-11026913/",
-          "publishedIso": "2026-12-30T15:34:56+05:30",
-          "publishedLabel": "30 Dec, 3:34 PM IST"
+          "section": "India",
+          "url": "https://indianexpress.com/article/india/india-binding-carbon-targets-255-steel-plants-ccts-11029538/",
+          "publishedIso": "2027-01-01T15:48:14+05:30",
+          "publishedLabel": "01 Jan, 3:48 PM IST"
         }
       ]
     },
@@ -530,28 +439,6 @@
       ]
     },
     {
-      "id": "1d94de43a62d",
-      "title": "Govt. expenditure on solar energy development rises while wind and hydro spends fall",
-      "deck": "Solar capacity added between April and November in the current fiscal until November 30 has increased while that of wind and hydropower has declined.",
-      "paper": "GS-3",
-      "topic": "Economy & RBI",
-      "tags": [],
-      "priority": "standard",
-      "publishedIso": "2026-12-30T21:05:26+05:30",
-      "publishedLabel": "30 Dec, 9:05 PM IST",
-      "score": 15,
-      "sources": [
-        {
-          "code": "TH",
-          "name": "The Hindu",
-          "section": "Economy",
-          "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
-          "publishedIso": "2026-12-30T21:05:26+05:30",
-          "publishedLabel": "30 Dec, 9:05 PM IST"
-        }
-      ]
-    },
-    {
       "id": "81d6c6ea59aa",
       "title": "Nameri wetland restoration raises hopes for Assam’s white-winged wood duck",
       "deck": "Forest Minister Jayanta Mallabaruah says critically endangered State bird recorded at restored and newly created wetlands in Nameri National Park, including Nilamani Beel within about four months of its creation",
@@ -570,6 +457,28 @@
           "url": "https://www.thehindu.com/news/national/assam/nameri-wetland-restoration-raises-hopes-for-assams-white-winged-wood-duck/article71880169.ece",
           "publishedIso": "2027-01-01T19:53:16+05:30",
           "publishedLabel": "01 Jan, 7:53 PM IST"
+        }
+      ]
+    },
+    {
+      "id": "93c3c8e9f609",
+      "title": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+      "deck": "While some tax experts said that revenue from imports outpacing domestic revenue was a concern, others said that domestic revenue itself showcases economic strength",
+      "paper": "GS-3",
+      "topic": "Economy & RBI",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T17:33:00+05:30",
+      "publishedLabel": "01 Jan, 5:33 PM IST",
+      "score": 14,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Economy",
+          "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+          "publishedIso": "2027-01-01T17:33:00+05:30",
+          "publishedLabel": "01 Jan, 5:33 PM IST"
         }
       ]
     },
@@ -640,24 +549,48 @@
       ]
     },
     {
-      "id": "1099a55bc348",
-      "title": "Parliament Winter Session ends: Lok Sabha sees 141% productivity, RS 119%",
+      "id": "e17a05624721",
+      "title": "As BRICS chair, India put people at the centre",
       "deck": null,
       "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [],
+      "topic": "International Relations",
+      "tags": [
+        "Editorial"
+      ],
       "priority": "standard",
-      "publishedIso": "2026-12-31T04:43:07+05:30",
-      "publishedLabel": "31 Dec, 4:43 AM IST",
-      "score": 14,
+      "publishedIso": "2027-01-02T07:00:03+05:30",
+      "publishedLabel": "02 Jan, 7:00 AM IST",
+      "score": 13,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/parliament-winter-session-2026-adjourned-bills-passed-11027642/",
-          "publishedIso": "2026-12-31T04:43:07+05:30",
-          "publishedLabel": "31 Dec, 4:43 AM IST"
+          "section": "Columns",
+          "url": "https://indianexpress.com/article/opinion/columns/as-brics-chair-india-put-people-at-the-centre-11029980/",
+          "publishedIso": "2027-01-02T07:00:03+05:30",
+          "publishedLabel": "02 Jan, 7:00 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "742266fb7fbe",
+      "title": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+      "deck": "The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030. Partnerships with Google in Visakhapatnam and Jabil for AI hardware will be key to realising the ambition",
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T22:19:34+05:30",
+      "publishedLabel": "01 Jan, 10:19 PM IST",
+      "score": 13,
+      "sources": [
+        {
+          "code": "TH",
+          "name": "The Hindu",
+          "section": "Business",
+          "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+          "publishedIso": "2027-01-01T22:19:34+05:30",
+          "publishedLabel": "01 Jan, 10:19 PM IST"
         }
       ]
     },
@@ -708,6 +641,78 @@
       ]
     },
     {
+      "id": "ded150c61917",
+      "title": "Trump cites declassified intelligence to renew war with Iran. What does it reveal, including about India?",
+      "deck": null,
+      "paper": "GS-2",
+      "topic": "International Relations",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2027-01-02T11:28:36+05:30",
+      "publishedLabel": "02 Jan, 11:28 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-global/trump-iran-war-declassified-us-intelligence-india-explained-11030377/",
+          "publishedIso": "2027-01-02T11:28:36+05:30",
+          "publishedLabel": "02 Jan, 11:28 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "7260a2dfae0e",
+      "title": "Tech outlook for 2027: As AI agents go mainstream, you’ll need to prove you are human",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2027-01-02T06:00:06+05:30",
+      "publishedLabel": "02 Jan, 6:00 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-sci-tech/tech-in-2027-prediction-ai-agents-price-smartphones-11029760/",
+          "publishedIso": "2027-01-02T06:00:06+05:30",
+          "publishedLabel": "02 Jan, 6:00 AM IST"
+        }
+      ]
+    },
+    {
+      "id": "1cc21fbac02f",
+      "title": "Cancer vaccines, gene therapy, AI: The big healthcare advances in India in 2026",
+      "deck": null,
+      "paper": "GS-3",
+      "topic": "Science & Tech",
+      "tags": [
+        "Explained"
+      ],
+      "priority": "standard",
+      "publishedIso": "2027-01-01T06:20:36+05:30",
+      "publishedLabel": "01 Jan, 6:20 AM IST",
+      "score": 11,
+      "sources": [
+        {
+          "code": "IE",
+          "name": "The Indian Express",
+          "section": "Explained",
+          "url": "https://indianexpress.com/article/explained/explained-health/health-in-2026-tech-is-changing-medicine-but-indians-need-to-change-their-lifestyle-11028689/",
+          "publishedIso": "2027-01-01T06:20:36+05:30",
+          "publishedLabel": "01 Jan, 6:20 AM IST"
+        }
+      ]
+    },
+    {
       "id": "0d510d3c2047",
       "title": "Google Gemini hack: What happens when AI companies lose control of their most powerful models?",
       "deck": null,
@@ -732,48 +737,24 @@
       ]
     },
     {
-      "id": "bbbd15b79dc6",
-      "title": "‘We hardly have 19,000 employees…’: Why ISRO chief believes private participation is must",
+      "id": "62f6034eab23",
+      "title": "Tech issues put India’s banking system on edge as RBI flags emerging risks",
       "deck": null,
       "paper": "GS-3",
-      "topic": "Science & Tech",
+      "topic": "Economy & RBI",
       "tags": [],
       "priority": "standard",
-      "publishedIso": "2026-12-31T19:24:23+05:30",
-      "publishedLabel": "31 Dec, 7:24 PM IST",
+      "publishedIso": "2026-12-31T21:52:22+05:30",
+      "publishedLabel": "31 Dec, 9:52 PM IST",
       "score": 11,
       "sources": [
         {
           "code": "IE",
           "name": "The Indian Express",
-          "section": "India",
-          "url": "https://indianexpress.com/article/india/isro-will-not-be-privatised-but-private-sector-vital-to-build-thousands-of-satellites-chief-v-narayanan-11028594/",
-          "publishedIso": "2026-12-31T19:24:23+05:30",
-          "publishedLabel": "31 Dec, 7:24 PM IST"
-        }
-      ]
-    },
-    {
-      "id": "1cd95ba32217",
-      "title": "Delimitation Commission must be judged by its work – not Rahul Gandhi and Congress biases",
-      "deck": null,
-      "paper": "GS-2",
-      "topic": "Polity & Federalism",
-      "tags": [
-        "Editorial"
-      ],
-      "priority": "standard",
-      "publishedIso": "2027-01-01T16:32:40+05:30",
-      "publishedLabel": "01 Jan, 4:32 PM IST",
-      "score": 10,
-      "sources": [
-        {
-          "code": "IE",
-          "name": "The Indian Express",
-          "section": "Columns",
-          "url": "https://indianexpress.com/article/opinion/columns/delimitation-commission-rahul-gandhi-congress-biases11029557-11029557/",
-          "publishedIso": "2027-01-01T16:32:40+05:30",
-          "publishedLabel": "01 Jan, 4:32 PM IST"
+          "section": "Economy",
+          "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/",
+          "publishedIso": "2026-12-31T21:52:22+05:30",
+          "publishedLabel": "31 Dec, 9:52 PM IST"
         }
       ]
     }
